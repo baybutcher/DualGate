@@ -1,0 +1,2665 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>O aplikaci</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Verze {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Autoři a součásti</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Zkratky</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Kliknutí vlevo na touchpad — levý dotyk
+Kliknutí vpravo — pravý dotyk
+Kliknutí dvěma prsty — vícedotyk
+Kliknutí nahoře — horní dotyk
+PS + Options nebo podržení PS na 10 sekund — odpojení ovladače (jen Bluetooth)
+Dotyk touchpadu + PS — vypnutí pohybu myši (klikání dál funguje)
+Kliknutí vpravo dole — pravé tlačítko
+Dva prsty nahoru/dolů* — posouvání
+Klepnutí a podržení* — tažení levým tlačítkem
+Přejetí dvěma prsty vlevo nebo vpravo* — změna profilu
+
+* Pokud je zapnuto</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Pod licencí GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Zdrojový kód</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Aplikace</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Žádné přidané programy</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Při spuštění s Windows se zobrazí jen ikona v oznamovací oblasti, bez okna</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Zavírací tlačítko skryje okno do oznamovací oblasti</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Připojte ovladač přes USB nebo Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Ovladače</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Odpojit ovladač</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Ukončit</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Barva světelné lišty</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Nastavení se nepodařilo načíst: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Protokol je prázdný</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Protokol uložen: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Minimalizovat do oznamovací oblasti</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Práh, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Otevřít složku programu</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Vyšší než normální</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Vysoká</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normální</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normální</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normální</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Reálný čas</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Nenalezeny žádné profily</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Typ slotu</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Vyberte program k úpravě</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Prázdné</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Všechny monitory</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Aktualizace</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Adresa</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Odpojit Bluetooth po připojení přes USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Přejetí dvěma prsty vlevo nebo vpravo</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>O virtuálních ovladačích</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Ano</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Ne</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Později</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Zap.</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Vyp.</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Ovladač</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Ovladač je nyní skrytý přes HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>Seznam HidHide se nepodařilo změnit. Zavřete jeho okno a ovladač znovu připojte</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Ovladače systému</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Nebyl nalezen systémový ovladač virtuálních gamepadů. Nainstalujte usbip-win2 nebo ViGEmBus, aby se odemkly ostatní karty.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Systémový ovladač virtuálních gamepadů není nainstalován. Virtuální ovladače nebudou fungovat</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Nepodařilo se přihlásit k oznámením o zařízeních</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Nepodařilo se přihlásit k oznámením o napájení</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Restartujte DualGate, aby se změna projevila</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Složka nenalezena: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Je dostupná verze {0}</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Otevřít stránku vydání</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Kam ukládat nastavení a profily?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Nastavení bylo nalezeno vedle programu i v AppData. Vyberte, které použít.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Virtuální Xbox 360 a DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Skryje skutečný ovladač před hrami, aby se vstup nezdvojoval</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Virtuální klávesnice a myš pro hry, které ignorují běžnou emulaci</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Nainstalováno</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Nenainstalováno</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Nainstalovat</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Přeinstalovat</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Služba je zastavena</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Spusťte ji, aby se zobrazily ovladače</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Sloty lze měnit, když služba běží</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Typ zařízení</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Možnosti ovladače</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Připojte ovladač, chcete-li změnit jeho možnosti</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Samostatně</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Spojené</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Levý</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Pravý</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Více ovladačů</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Procenta baterie</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Pulzování</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Pulzování</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Název obsahuje neplatné znaky</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Tento název už existuje</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Šablony</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Nový profil</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Akce pro {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Vyberte akci</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Kliknutí touchpadu</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Myš</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Myš</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Absolutní myš</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Jiná klávesa</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Stiskněte klávesu…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Pohyb nahoru</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Pohyb dolů</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Pohyb vlevo</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Pohyb vpravo</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Levé tlačítko</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Prostřední tlačítko</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Pravé tlačítko</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4. tlačítko</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5. tlačítko</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Kolečko nahoru</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Kolečko dolů</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Citlivost</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Citlivost</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Nahrát</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Nahrát před „{0}“</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Zastavit nahrávání</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Tiskněte klávesy, tlačítka myši nad tímto polem nebo tlačítka ovladače</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Přepínání programů</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Ze souboru…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Zastavit vibrace</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Obnovit barvu lišty</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Žádné nahrané kroky</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Upravit krok</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Smazat krok</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Pauza, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Doba, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Při stisku</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Při uvolnění</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Podržet, sekundy</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Argumenty</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Barva při 0 %</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Barva při 100 %</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Zadejte název</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Vyberte aspoň jeden spouštěč</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Nahrajte makro</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Vyberte existující program</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Vyberte profil</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Vyberte klávesu</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Vyberte tlačítko pro návrat</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Vyberte, jak zobrazit nabití</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Barvy se musí lišit</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Žádné zvláštní akce</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Smazat „{0}“? Zmizí ze všech profilů.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Vynutit maximální výstup</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Obrátit</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Obrátit X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Obrátit Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Zaoblení</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Body křivky</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Otevřít editor křivky</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Práh odskoku</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Při slabé baterii</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Blikání</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Od nabití, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Barva blikání</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>nabíjí se</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Při nabíjení</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Duha</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Barva nabíjení</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Barva podle baterie</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Celý cyklus, s</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Sytost duhy, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Vyrovnání třesu</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Dvojité klepnutí</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Vpravo dole jako pravé tlačítko myši</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Předat kliknutí hře</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Na začátku vypnuto</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Otočení, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Minimální práh</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Trackball</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Tření</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Při držení vypnout obrácení</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Režim tlačítka touchpadu</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Kliknutí</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Dotyk</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Uvolnění</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Doba klepnutí, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Citlivost posouvání</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Přejetí nahoru</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Přejetí dolů</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Přejetí vlevo</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Přejetí vpravo</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Náklon nahoru</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Náklon dolů</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Náklon vlevo</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Náklon vpravo</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Výstupní páčka</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Levá páčka</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Pravá páčka</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Osy páčky</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Obě</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Vodorovná</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Svislá</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Minimum X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Minimum Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Svislé měřítko, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Maximální výstup, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Omezit maximální výstup</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Vyhlazování</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Způsob vyhlazování</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>Filtr 1€</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Vážený průměr</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Mezní frekvence, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Nižší je v klidu stabilnější, ale pohyb se trochu zpožďuje</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Odstraní drobný třes gyroskopu a akcelerometru</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Reakce na rychlý pohyb</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Vyšší snižuje zpoždění rychlých pohybů, ale přidává třes</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Váha vyhlazování</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Maximální zóna X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Maximální zóna Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Po uvolnění vrátit na střed</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Zapínací tlačítka</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Vždy zapnuto</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Tlačítka zapínají gyroskop</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Podmínka</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Stisknuta všechna</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Stisknuto kterékoli</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Volant</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Rozsah volantu, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Kalibrovat</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Kalibrace gyroskopu</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Před kalibrací položte ovladač na rovný povrch</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Vodorovný pohyb</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Otáčení</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Náklon do stran</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Mrtvá zóna X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Mrtvá zóna Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Zpoždění, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Potlačení zákmitů tlačítek, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Síla vibrací, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>Výkon vibrací DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Vybrat tlačítko jeho stiskem na ovladači</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Posun myši, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Svislé měřítko myši, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/s, posun {1:0.##} px/s</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Doba nečinnosti, minuty</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Nespouštět</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Nenastaveno</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Připojte ovladač a otevřete editor z jeho karty v části Ovladače</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Pohněte páčkou a pusťte ji. Až se zastaví, stiskněte Uložit: aplikace si zapamatuje odchylku od středu a odečte ji.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Zjištěný drift: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Současná tlačítka a nastavení profilu budou nahrazena</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Obrácené</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Otočit o 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Otočit o -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Směrový kříž</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Akční tlačítka</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Šipky</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} nahoru</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} dolů</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} vlevo</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} vpravo</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Pravý {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Šipka</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Tlačítka ovladače</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Kliknutím na prvek přiřadíte akci. Pravé tlačítko nabídne hotové sady</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Přiřazení</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Dvojitým kliknutím upravíte</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Přiřadit…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: vše najednou</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Zavřít editor bez uložení?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Gyroskop</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Akcelerometr</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Kalibrace gyroskopu…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Ovladač není připojen nebo je služba zastavena</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Prázdný profil</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Touchpad vlevo</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Touchpad vpravo</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Touchpad, dva prsty</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Touchpad, horní část</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Začátek dotyku</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Konec dotyku</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} nadoraz</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>Stisk {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: vnější prstenec</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Prst na touchpadu</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Dva prsty na touchpadu</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Klávesnice</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Pohyb myši</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Pauza {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Akce</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Zvláštní akce</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Program" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Klávesa</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Zakázáno</value>
+  </data>
+  <data name="DualSRumbleModeDisabled" xml:space="preserve">
+    <value>Zakázáno</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Jen jeden stupeň</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Citlivá spoušť</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Citlivá spoušť</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Střelba od boku</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Střelba od boku, jeden stupeň</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Úplný stisk</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Zpoždění {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Jen pro DualShock 3, který nemá plný gyroskop. Přepne virtuální ovladač na DualShock 4 a po uložení restartuje službu</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Název profilu</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Zvláštní akce</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Lehké</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Vytvořit</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Vytvořit</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Vytvořit</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>{0} se nepodařilo uložit</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Maximální</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Zastavit vibrace po, sekundy</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Myš řízená tlačítky a páčkami</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Jas</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Trvalý: virtuální ovladač zůstane v systému při změně profilu nebo odpojení gamepadu. Dynamický: odstraní se.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Číslo hráče (1–4), které hry vidí u virtuálního Xbox 360. DualShock 4 je nemá</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Test gamepadu</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Gamepad</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Gamepad</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Drift</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Zpoždění je vyšší než obvykle</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Tiskněte tlačítka a hýbejte páčkami</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Stisknuto: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Jak ho vidí systém</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Všechny gamepady ve Windows. Gamepad skrytý v HidHide vidí jen tam povolené programy.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>V systému nejsou žádné gamepady</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Skrytý</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Viditelný pro hry</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Neznámé: HidHide je zaneprázdněn</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Položte ovladač na rovný povrch a nedotýkejte se páček. Test 10 sekund zaznamenává jejich klidovou polohu.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Spustit test driftu</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Opakovat test</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Měření… zbývá {0} s. Nedotýkejte se páček.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Průměrný drift</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Největší drift</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Třes</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Nejvzdálenější bod</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Bez driftu</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Páčka se vrací na střed.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Mírný drift</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>To je běžné. Skryje ho mrtvá zóna několika procent.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Znatelný drift</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Postava se může hýbat sama. Zvětšete mrtvou zónu v profilu nebo páčku zkalibrujte.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Silný drift</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Páčka je daleko od středu. Pravděpodobně potřebuje vyčistit nebo vyměnit.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Páčka se hýbala</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Výsledek není přesný. Zopakujte test bez dotyku páček.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Levý motor</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Silné, pomalé vibrace</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Vnímejte levou rukojeť: tento motor třese pomalu a hluboce.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Pravý motor</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Slabé, rychlé vibrace</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Vnímejte pravou rukojeť: tento motor bzučí jemně a rychle.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Kliknutím na motor ho ucítíte samostatně, nebo stiskněte spoušť na něm zobrazenou.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Funguje</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Slabý</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Drnčí</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Nefunguje</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Oba motory fungují.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Hotovo. Výsledek je na kartách motorů.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Spustit kontrolu</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Motor {0} z {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Právě vibruje</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Co jste cítili?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Opakovat</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Zřetelné vibrace</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Sotva znatelné</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Drnčení nebo skřípání</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Nic</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Odpovídat můžete tlačítky ovladače.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Režim</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Režim</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Přepnout režim</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Stálé</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Rovnoměrné vibrace zvolené síly.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Pulzy</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Krátké dávky jedna za druhou.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Tlukot srdce</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Dva krátké údery a pauza.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Náběh</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Roste od nuly do zvolené síly: ukáže, kdy se motor roztočí nebo začne drnčet.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Vlevo a vpravo</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Motory běží střídavě.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Úder</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Prudký úder, který rychle odezní.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Zapnout vibrace</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Vypnout vibrace</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Posuvníky lze měnit i během vibrací. Po 30 sekundách se samy vypnou. L2 a R2 řídí své motory: čím silnější stisk, tím silnější vibrace.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Lehké vibrace</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Střední vibrace</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Silné vibrace</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Pokrytá plocha</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Prsty (nyní / max.)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Kliknutí</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Srovnat</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Brát současný směr jako přímý</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Naklánějte a otáčejte ovladač: model by měl opakovat vaše pohyby.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Ovladač leží v klidu. Gyroskop ukazuje {0:0.0} °/s, to je normální.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Ovladač leží v klidu, ale gyroskop ukazuje {0:0.0} °/s. Zkalibrujte ho.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Ovladač neposílá data o pohybu.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Odložte ovladač na několik sekund: gyroskop se zkalibruje sám.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Předklon</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Otočení</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Náklon</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Vlevo-vpravo (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Nahoru-dolů (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Dopředu-dozadu (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Celková</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Zobrazený ovladač</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Virtuální DualSense / Edge a další. Vyžaduje restart PC</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Odinstalovat</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Odinstalace…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Odinstalovat {0}? Otevře se jeho vlastní odinstalátor. Poté může být nutné restartovat Windows.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows nemá odinstalátor pro {0}: záznam mohl zmizet při aktualizaci systému. Stiskněte „Přeinstalovat“ a pak „Odinstalovat“.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Automaticky: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Ovladač virtuálního gamepadu</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Ovladač virtuálních Xbox 360 a DS4. Používá se: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Mikrofon</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Levé pádlo</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Pravé pádlo</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Vyžaduje ovladač usbip-win2. Bez něj se místo toho použije Xbox 360 nebo DualShock 4</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Haptika</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Adaptivní spouště</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Adaptivní spouště mají jen DualSense a DualSense Edge. Na jiných ovladačích tato nastavení nic nedělají</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Hry posílají efekty spouští jen na DualSense. Abyste je dostávali, vyberte v profilu virtuální DualSense. Efekty profilu fungují s jakýmkoli ovladačem</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Efekty ze hry</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Hry je posílají, když profil používá virtuální DualSense</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Když efekt nastaví hra i profil</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Přednost má hra</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Přednost má profil</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Spouště se třesou s vibracemi hry</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Jen R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Jen L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Spoušť se třese spolu s rukojeťmi silou silnějšího motoru. Po tu dobu to nahrazuje její efekt</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Obě spouště</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Hotový efekt</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Nevybráno</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Běžná zbraň</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Měkký odpor</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Tvrdý odpor</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Pistole</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Puška</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Kulomet</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Kulomet</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Povrch silnice</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Efekt</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Bez efektu</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Bez efektu</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Odpor</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Odpor</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Zbraň</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Zbraň</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Náběh</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Zachyceno ze hry</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Síla, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Začátek</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Konec</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Spustit test</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Zastavit test</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Spouště ovladače dostávají efekty z tabulky, i když se profil nepoužívá. Tlačítka a spouště přitom nic jiného nedělají</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Síla (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Síla na konci (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Síla zpětného rázu (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Frekvence, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Vyvolejte efekt ve hře a pak stiskněte tlačítko</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Převzít poslední efekt hry</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Hra zatím neposlala žádné efekty. Profil musí používat virtuální DualSense</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>HD vibrace přes zvuk</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Hry je posílají jako zvuk. DualSense ho přehraje přímo, ostatní ovladače použijí běžné motory</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Jemné běžné vibrace</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense přehrává dva tóny místo napodobování motorů</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Síla jemných vibrací, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Vibrace ze zvuku</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Ovladač vibruje s basy: výbuchy, motory, hudba. Funguje s jakýmkoli ovladačem</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Co poslouchat</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Všechny programy</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Aktivní okno</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Okno na celou obrazovku</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Méně dává oddělené údery, více souvislé dunění</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Když vibruje sama hra</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Mlčet</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Nahradit</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Stálé hučení</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Basy</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Zesílení úderů, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Veškerý zvuk</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Jen údery</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Frekvence do, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Plynulost, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Práh ticha, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Ze hry</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Ze zvuku</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Motory</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Chcete-li vidět efekty hry, vyberte v profilu virtuální DualSense</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Cval</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Vibrace</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Jiný efekt</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Nenastaveno</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Nastavuje hra</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Nastavuje profil</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Sleduje vibrace hry</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Podpora se zapne sama při prvním připojení ovladače. Vypněte ji, pokud ovladač řídí jiný program, například Steam</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Pokročilá nastavení</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Další složka s hrami. Knihovny Steam se najdou i bez ní</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Obrazovka, po které se pohybuje kurzor. Funguje, jen když je touchpad v profilu v režimu absolutní myši nebo je tato akce přiřazena páčce či tlačítku</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>hlavní</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC je síťový protokol hudebních a scénických programů. Umožňuje jinému programu tisknout tlačítka ovladače a přijímat jeho vstup</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Posílá gyroskop a tlačítka programům s podporou DSU (Cemuhook): emulátorům Cemu, Dolphin a Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>Herní mody pro DSX</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Mody pro aplikaci DSX řídí spouště a osvětlení. Spouště vyžadují DualSense, barva se mění i na DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Přijímat příkazy modů</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Stejný jako v modu, obvykle 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Připraveno na 127.0.0.1, port {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Port {0} používá jiný program, například DSX nebo jiná verze DS4Windows. Zavřete ho nebo zvolte jiné číslo</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Nastavuje mod</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Tento ovladač vždy začne s vybraným profilem, i když ho připojíte jako druhý nebo po jiném</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Skrýt ovladač</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Hry vidí jen virtuální ovladač, takže se vstup nezdvojuje</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Emulovaný ovladač</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Ovladač, který vidí hry. Ukládá se v profilu</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Bez emulace</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Vlastní osvětlení</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Barva jen pro tento ovladač místo barvy z profilu</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Upravit profil</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Červená</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Zelená</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Modrá</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Hotové barvy</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Vyberte programy, které potřebují vlastní profil</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Nenalezeny žádné nové programy</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows nedovolil tyto složky přečíst, programy v nich byly přeskočeny:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Skrýt</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Přidat programy připnuté v nabídce Start</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Stiskněte tlačítka na ovladači…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Nejprve připojte ovladač a spusťte službu.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Tlačítka vracející předchozí profil</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Tlačítka uvolňující klávesu</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Profil je aktivní, jen dokud jsou tlačítka držena</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Pro volant v části Gyroskop: střed, 90° vlevo a vpravo</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Položte ovladač na rovný povrch: drift se změří znovu</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Nenahráno</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Pro hry, které ignorují běžné stisky kláves</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Makro začne po uvolnění spouštěcích tlačítek</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Makra se stejnými tlačítky běží postupně, ne najednou</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Klávesy, které makro nechá stisknuté, zůstanou stisknuté i po jeho konci</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Dokud jsou spouštěcí tlačítka držena, makro začíná znovu</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Upravit</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Spustit makro</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Zastavit makro</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Přejděte do správného okna: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Svázat</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Páčky</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Spouště</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Najít</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Převzít</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Síla po dráze spouště</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: vlevo / vpravo</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: dopředu / dozadu</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Použít</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Typ křivky</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Obrátit vnější prstenec</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Zrychlení myši při rychlém pohybu</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Doba zpomalení, s</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Vodorovně</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Svisle</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Obě osy</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Který pohyb ovladače ho ovládá</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Vypnuto: tlačítka ho pozastaví</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Zapnout jedním stiskem</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Dalším stiskem vypnete. Tlačítko není třeba držet</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Naklánění ovladače otáčí volantem. Zvolte osu, na kterou se posílá</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Kalibrace volantu</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Pomalé pohyby, které se ignorují</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Zjemní malé pohyby, aby třes rukou nepřekážel</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Rychlost, při které se páčka začne hýbat</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Rychlost, při které je vychýlená naplno</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Nejmenší výchylka k překonání mrtvé zóny hry</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Pomalejší pohyby se nepočítají jako přejetí</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Při emulaci DualShock 4 nebo DualSense</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Krátké klepnutí stiskne levé tlačítko myši</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Páčka se po zvednutí prstu nevrátí hned</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Která část touchpadu odpovídá celé obrazovce</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Beze změny</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Barvy se střídají dokola</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Pomáhá, když opotřebované tlačítko stiskne dvakrát</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Použije se po uložení</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Spustit program</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Spolu s tímto profilem</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>Vibrace DualSense</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Který gamepad vidí hry. Použije se po uložení</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Nastavuje se přímo v gamepadu</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Barva se plynule mění s vybíjením baterie. Při duze její barvy blednou</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Mění profil a projeví se hned</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Test motorů</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Do dalšího stisku nebo uplynutí doby níže. Vyžaduje ovladač</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Silný</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Slabý</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Spouště virtuálního ovladače</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Bez modifikátoru</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — nyní {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Kurzor se pohybuje, dokud držíte tlačítko nebo páčku</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Místo na obrazovce</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>Kurzor sleduje polohu páčky</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Vibrace při držení tlačítka</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Silný motor, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Slabý motor, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Vyzkoušet</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Vyžaduje připojený ovladač</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Vibrovat</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Jiná barva při držení tlačítka</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Blikání</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — stálé světlo</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Makro světelné lišty</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Stisk přehraje nahrané barvy jednu po druhé</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Změnit citlivost myši</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Pro kurzor řízený tlačítky a páčkami, dokud držíte toto tlačítko</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Změnit</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Upravujete běžnou akci. Chcete-li přidat druhou, vyberte modifikátor: dokud je držen, běží místo běžné akce druhá.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>Upravujete akci pro {0}. Odstraníte ji tlačítkem „Výchozí“ a pak „Uložit“.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Přidat barvu</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>Klient konfigurace HidHide</value>
+  </data>
+  <data name="RenameProfile" xml:space="preserve">
+    <value>Přejmenovat</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>Emulovaný ovladač</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>Změny se projeví při připojení zařízení</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>O kolik nejméně se musí páčka v aktivní zóně pohnout, aby se změna zaznamenala. Pomáhá u opotřebovaných páček, které nedrží polohu. V jednotkách páčky.</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>Vždy vynutit maximální výstup. Hodí se při výstupu 100 % a k omezení hodnot na kruh</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>Někdy je dobré omezit nejvyšší hodnotu, kterou výstupní páčka posílá. Tato možnost zmenší konečný výsledek.</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>Vyrovnání určuje nejmenší hodnotu, která se pošle, jakmile osa opustí mrtvou zónu. Překoná tak mrtvou zónu samotné hry, u XInput obvykle asi 8000 (25 %). Bez něj byste museli páčku vychýlit za obě mrtvé zóny.</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>Nejmenší vypočtený pohyb, po kterém se pošle událost myši</value>
+  </data>
+  <data name="TouchpadRotationTooltip" xml:space="preserve">
+    <value>Otočí pohyb na touchpadu o zadaný úhel. Hodí se, když běžné přejetí nejde rovně. Od -180 do 180, výchozí 0.</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>Dá pohybu setrvačnost po zvednutí prstu: kurzor dojede dál, než dovoluje velikost touchpadu</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>Tření virtuálního trackballu. Čím menší, tím déle se kurzor pohybuje</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>Práh, při kterém se akce spustí</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>Akce vnějšího prstence běží před prahem a za ním se zastaví</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>Akce, která běží, když páčka překročí práh. Hodí se pro chůzi nebo běh. Obrácená běží až do prahu</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>O kolik nejméně se musí akcelerometr v aktivní zóně pohnout, aby se změna zaznamenala. V jednotkách akcelerometru.</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = po směru hodin. - = proti směru.
+
+Opraví směr páčky, pokud se palec při pohybu trochu odchyluje. Například při pohybu nahoru může palec uhýbat vpravo. Hodnota je oprava ve stupních, od -180 do 180. Výchozí je 0.</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>Zmenší velmi pomalé pohyby na touchpadu, aby kurzor neujížděl, když se prst skoro nehýbe</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>Frekvence dotazování DS4 přes BT</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>Funkce je vypnuta kvůli potížím s ovladačem. Doufáme v opravu v příští verzi.</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Použít i celkovou sílu vibrací</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>Přesné</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Původní</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Raději nezapínat: celková síla se sečte s vlastním nastavením DualSense</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Přesné: blíž k DualShock 4 a Xbox 360, doporučeno. Původní: pro starý firmware</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>Přijmout</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>Černá</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>Barevná</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Výchozí</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>Odpojit Bluetooth při zastavení</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>Dynamický</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>Blikat světelnou lištou při velkém zpoždění</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Ikona</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>Minimalizovat na hlavní panel</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>Minimalizovat na hlavní panel místo oznamovací oblasti</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Virtuální sloty</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Trvalý</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Připojit</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>U neznámých programů vrátit výchozí profil</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>Zobrazovat ladicí zprávy automatických profilů</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>Přepínat profily přejetím po touchpadu</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>Dočasně vypnout DualGate</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Odpojit</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>Bílá</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>Motiv aplikace</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>Kontrolovat každé</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>Vnější ovládání a sledování OSC</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>Zapnout řídicí server</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>Zpracovat zprávy sledování</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>Zapnout službu sledování</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>Podpora ovladačů DS4</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>Podpora ovladačů DualSense</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>Podpora ovladačů JoyCon</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Podpora ovladačů Switch Pro</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Kopie ovladače</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>Změní několik příznaků pro ovladače DS4 jiných výrobců než Sony. U některých kopií může opravit vibrace a osvětlení</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Tmavý</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>Dny</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>Možnosti zařízení</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>Podrobný protokol</value>
+  </data>
+  <data name="EnableVerboseLogTip" xml:space="preserve">
+    <value>Zobrazovat další zprávy při připojení gamepadu</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>Hodiny</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>Použít jinou složku Steam</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>Nástroje</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Spustit jako</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>Úloha</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>Obnovení po spánku</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>Podpora ovladačů DS3</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Zobrazit změnu profilu přes</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>Protokol + oznámení</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>Oznámení</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Světlý</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Jen analogově</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Jen tlačítka</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analog + tlačítka</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Mrtvá zóna</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Maximální zóna</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Vyrovnání mrtvé zóny</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Podle os</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Ovládání</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Kubická</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Tvar mrtvé zóny</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Zpomalující kubická</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Zpomalující kvadratická</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Zvýšená přesnost</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Lineární</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Maximální výstup</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Výstupní křivka</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Režim výstupu</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Kvadratická</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Kruhová</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Čtvercová páčka</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Svislé měřítko</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Potlačení odskoku páčky</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Doba potlačení odskoku</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Touchpad</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Funguje jen s ViGEmBus 1.17.333.0 nebo novějším</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Absolutní myš</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Možnosti absolutní myši</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Vnitřní poloměr</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Nahrát makro</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Vyberte modifikátor</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Zapnout LED Home</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Gyroskop dvojice z</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Režim spojení</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Režim LED Mute</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Režim LED hráče</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Směrová přejetí</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Povolit přepínání touchpadu</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Doplňky</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>Nadoraz</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Šumový filtr</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Ovládání (akcelerometr)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Silné</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Výška</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Zpoždění střelby od boku</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Odpojit při nečinnosti</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Světelná lišta</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Svázat profil s ovladačem</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Monitor absolutní myši</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Zapnout server</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Největší dráha</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Nejmenší násobek</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Nejmenší dráha</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Zrychlení myši</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Páčka jako myš</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Citlivost myši</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Násobek</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Ostatní</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Akce vnějšího prstence</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Práh vnějšího prstence</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Přímo</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Přidat vibraci</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Změnit barvu lišty</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>5. tlačítko myši</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>4. tlačítko myši</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Přidat pauzu</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Načíst šablonu</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Přehrát jednou</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Nahrávat zpoždění</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Opakovat při držení</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Uložit šablonu</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>K nahrávání použijte klávesnici, myš a ovladač 1</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Otočení</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Kód klávesy</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Vybraný profil</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>S modifikátorem</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Vracet na střed</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Test silného motoru</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Test slabého motoru</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Přepínač</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Dvoustupňová spoušť</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>Server UDP</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Nepřiřazeno</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Použít vyhlazování</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Šířka</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>Střed X</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Střed Y</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktivní</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Aktuální</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Vstup č.</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput č.</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Výstupní ovladač</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Požadovaný</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Složka programu</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Nastavení Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Zjistit baterii</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Odpojit Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Dvojí stisk</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Podržení</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Zachovat stav kláves</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Spustit program</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Načíst profil</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Makro nahráno</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Tlačítko s více akcemi</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>stiskem návratového tlačítka</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Stisknout/přepnout klávesu</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>uvolněním návratového tlačítka</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Opakovat při držení</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Spustit po uvolnění tlačítek</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Vyberte akci-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Kalibrovat volant gyroskopu</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Provádět postupně</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Jeden stisk</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Vrátit po uvolnění tlačítek</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Vypnout klávesu</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>světelnou lištou</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>oznámením</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Vlastní</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Podpora virtuálních ovladačů</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Rozšířená podpora</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[EXPERIMENTÁLNÍ] Simulovat gyroskop DS3</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Kalibrace páčky</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>Posun osy X</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Posun osy Y</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Kalibrovat páčku automaticky</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Priorita procesu</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Priorita reálného času vyžaduje spuštění aplikace jako správce.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Oznamovat změnu profilu</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Kalibrovat gyroskop</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Zrušit běžící makro</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Zda má toto makro zastavit to, které právě běží</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Exportovat akce</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Prohodit motory</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Všechny připojené ovladače budou odpojeny. Pokračovat?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Potvrdit...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Stahování *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Instalace...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Nepřiřazeno</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>*Profile name* nelze obnovit.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Smazat profil?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Použít v makru kódy kláves klávesnice</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Kalibrace emulace volantu</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Povolit přepínání funkce myši přes PS + kliknutí touchpadu.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Znovu zapnete přes PS + touchpad</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Klepnutím a podržením přetahujete, jednotlivá klepnutí mají malé zpoždění</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Nejlepší, když se pravá strana používá jako myš</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Akce s tímto názvem už existuje</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Zastavit</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>Spustit</value>
+  </data>
+  <data name="Log" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>Kontrola XInput</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="Accel" xml:space="preserve">
+    <value>Zrychlení</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Smazat</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Vymazat</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Práh otočky</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Doba otočky, s</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Nejmenší úhel, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Kalibrace otočky</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Vyberte, s čím nový profil začne</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Posílat do gamepadu osvětlení a vibrace. Vypněte, pokud to gamepad nepodporuje</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Posílat data do ovladače</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — nezastavovat automaticky</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Procházet</value>
+  </data>
+  <data name="TouchSlide" xml:space="preserve">
+    <value>Posun dotykem</value>
+  </data>
+  <data name="TouchTap" xml:space="preserve">
+    <value>Klepnutí</value>
+  </data>
+  <data name="TouchScroll" xml:space="preserve">
+    <value>Posouvání</value>
+  </data>
+  <data name="AddSteamGames" xml:space="preserve">
+    <value>Přidat hry ze Steamu</value>
+  </data>
+  <data name="AddDirectory" xml:space="preserve">
+    <value>Přidat složku</value>
+  </data>
+  <data name="BrowseOtherPrograms" xml:space="preserve">
+    <value>Vybrat jiné programy</value>
+  </data>
+  <data name="AutoProfPathTip" xml:space="preserve">
+    <value>Cesta procesu. ^ABC — shoda na začátku, ABC$ — na konci, *ABC — obsahuje</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>Titulek okna</value>
+  </data>
+  <data name="AutoProfTitleTip" xml:space="preserve">
+    <value>Titulek okna. ^ABC — shoda na začátku, ABC$ — na konci, *ABC — obsahuje</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Spouštět s Windows</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Spouštět minimalizovaně</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Při zavření minimalizovat</value>
+  </data>
+  <data name="ShowNotifications" xml:space="preserve">
+    <value>Zobrazovat oznámení</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Vlastní název exe</value>
+  </data>
+  <data name="CustomExeNameInfo" xml:space="preserve">
+    <value>Některé hry ignorují vstup DS4, když zjistí běžící DS4Windows.exe nebo InputMapper.exe. Pomůže přejmenovat DualGate.exe, aby kontrola hry neuspěla. Když zde zadáte vlastní název, DS4Updater bude aktualizovat i kopii s tímto názvem. Příponu vynechte.
+
+Příklad: whyme_DualGate</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Hledat aktualizace při spuštění</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Podpora ovladačů Xbox</value>
+  </data>
+</root>

@@ -1,0 +1,2597 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>このアプリについて</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>バージョン {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>作者とコンポーネント</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>タッチパッドの左側をクリック — 左タッチ
+右側をクリック — 右タッチ
+2本指でクリック — マルチタッチ
+上部をクリック — 上部タッチ
+PS + Options または PS を10秒長押し — コントローラーを切断（Bluetoothのみ）
+タッチパッドに触れる + PS — マウス移動をオフ（クリックは有効のまま）
+右下をクリック — 右クリック
+2本指で上下* — スクロール
+タップして長押し* — 左ボタンでドラッグ
+2本指で左右にスワイプ* — プロファイル切り替え
+
+* 有効な場合</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>GNU GPL v3 ライセンス</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>ソースコード</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>アプリ</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>プログラムは追加されていません</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Windows と同時に起動したときは、ウィンドウを開かずトレイアイコンのみ表示します</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>閉じるボタンでウィンドウをトレイに隠す</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>USB または Bluetooth でコントローラーを接続してください</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>コントローラー</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>コントローラーを切断</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>ライトバーの色</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>設定を読み込めませんでした: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>ログは空です</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>ログを保存しました: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>トレイに最小化</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>しきい値、ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>プログラムのフォルダーを開く</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>通常以上</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>通常</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>通常</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>通常</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>リアルタイム</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>プロファイルが見つかりません</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>スロットの種類</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>編集するプログラムを選択してください</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>すべてのモニター</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>アドレス</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>USB 接続時に Bluetooth を切断</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>2本指で左右にスワイプ</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>仮想コントローラーについて</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>はい</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>いいえ</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>後で</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>コントローラー</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>コントローラーは HidHide で非表示になりました: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>HidHide のリストを変更できませんでした。そのウィンドウを閉じて、コントローラーを接続し直してください</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>ドライバー</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>仮想コントローラーのドライバーが見つかりません。他のタブを使うには usbip-win2 または ViGEmBus をインストールしてください。</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>仮想コントローラーのドライバーがインストールされていません。仮想コントローラーは動作しません</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>デバイス通知を登録できませんでした</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>電源通知を登録できませんでした</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>変更を適用するには DualGate を再起動してください</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>フォルダーが見つかりません: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>バージョン {0} が利用できます</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>リリースページを開く</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>設定とプロファイルの保存場所は？</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>プログラムの隣と AppData の両方に設定が見つかりました。使う方を選んでください。</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>仮想 Xbox 360 と DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>入力が二重にならないよう、実際のコントローラーをゲームから隠します</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>通常のエミュレーションを無視するゲーム向けの仮想キーボードとマウス</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>インストール済み</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>未インストール</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>インストール</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>再インストール</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>サービスは停止中です</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>コントローラーを表示するには開始してください</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>スロットはサービスの動作中に変更できます</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>デバイスの種類</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>コントローラーのオプション</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>オプションを変更するにはコントローラーを接続してください</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>別々</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>結合</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>複数のコントローラー</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>バッテリー残量（%）</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>パルス</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>パルス</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>名前に使えない文字が含まれています</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>この名前は既に使われています</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>テンプレート</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>新しいプロファイル</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>{0} の動作</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>動作を選択</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>タッチパッドのクリック</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>マウス</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>マウス</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>絶対座標マウス</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>その他のキー</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>キーを押してください…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>下へ移動</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>左へ移動</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>右へ移動</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>左ボタン</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>中央ボタン</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>右ボタン</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>第4ボタン</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>第5ボタン</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>ホイール上</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>ホイール下</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>感度</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>感度</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>マクロ</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>マクロ</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>記録</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>「{0}」の前に記録</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>記録を停止</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>キー、この枠の上でのマウスボタン、またはコントローラーのボタンを押してください</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>プログラムの切り替え</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>ファイルから…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>振動を止める</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>ライトバーの色を戻す</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>記録された手順はありません</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>手順を編集</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>手順を削除</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>待機、ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>長さ、ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>押したとき</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>離したとき</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>長押し、秒</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>引数</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>0% のときの色</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>100% のときの色</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>名前を入力してください</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>トリガーを1つ以上選択してください</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>マクロを記録してください</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>存在するプログラムを選択してください</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>プロファイルを選択してください</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>キーを選択してください</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>解除用のトリガーを選択してください</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>残量の表示方法を選択してください</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>色は異なる必要があります</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>特殊動作はありません</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>「{0}」を削除しますか？すべてのプロファイルから消えます。</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>最大出力を強制</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>反転</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>X を反転</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Y を反転</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>丸み</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>カーブの点</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>カーブエディターを開く</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>跳ね返りのしきい値</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>バッテリー低下時</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>点滅</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>開始残量、%</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>点滅の色</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>充電中</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>充電中</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>レインボー</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>充電中の色</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>残量に応じた色</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>1周の時間、秒</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>レインボーの彩度、%</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>ふるえ補正</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>ダブルタップ</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>右下をマウスの右ボタンにする</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>クリックをゲームに渡す</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>起動時はオフ</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>回転、°</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>最小しきい値</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>トラックボール</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>摩擦</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>押している間は反転を解除</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>タッチパッドボタンのモード</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>クリック</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>タッチ</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>離す</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>タップ時間、ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>スクロール感度</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>上にスワイプ</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>下にスワイプ</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>左にスワイプ</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>右にスワイプ</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>上に傾ける</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>下に傾ける</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>左に傾ける</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>右に傾ける</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>出力スティック</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>左スティック</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>右スティック</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>スティックの軸</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>両方</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>X の最小値、%</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Y の最小値、%</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>垂直スケール、%</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>最大出力、%</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>最大出力を制限</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>スムージング</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>スムージング方式</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€ フィルター</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>加重平均</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>カットオフ周波数、Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>低いほど静止時に安定しますが、動きが少し遅れます</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>ジャイロと加速度センサーの細かなふるえを取り除きます</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>速い動きへの反応</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>高いほど速い動きの遅れは減りますが、ふるえが増えます</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>スムージングの重み</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>最大ゾーン X、%</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>最大ゾーン Y、%</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>離したら中央に戻す</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>有効化ボタン</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>常にオン</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>ボタンでジャイロをオンにする</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>条件</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>すべて押す</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>いずれかを押す</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>ハンドル</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>ハンドルの範囲、°</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>キャリブレーション</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>ジャイロのキャリブレーション</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>キャリブレーションの前にコントローラーを平らな場所に置いてください</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>水平の動き</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>回す</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>横に傾ける</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>デッドゾーン X、°/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>デッドゾーン Y、°/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>遅延、ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>ボタンの二重入力防止、ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>振動の強さ、%</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>DualSense の振動パワー</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>コントローラーのボタンを押して選択</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>マウスのオフセット、%</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>マウスの垂直スケール、%</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/秒、オフセット {1:0.##} px/秒</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>無操作の時間、分</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>起動しない</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>未設定</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>コントローラーを接続し、「コントローラー」タブのカードからエディターを開いてください</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>スティックを動かして離してください。止まったら「保存」を押すと、中央からのずれを記憶して差し引きます。</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>検出したドリフト: X {0}、Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>プロファイルの現在のボタンと設定は置き換えられます</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>反転中</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>90° 回転</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>-90° 回転</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>方向キー</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>アクションボタン</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>矢印キー</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} 上</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} 下</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} 左</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} 右</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>右 {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>矢印</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>コントローラーのボタン</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>項目をクリックして動作を割り当てます。右クリックで用意されたセットを選べます</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>割り当て</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>ダブルクリックで変更</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>割り当て…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: すべてまとめて</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>保存せずにエディターを閉じますか？</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>ジャイロ</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>加速度センサー</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>ジャイロをキャリブレーション中…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>コントローラーが接続されていないか、サービスが停止しています</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>空のプロファイル</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>タッチパッド左</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>タッチパッド右</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>タッチパッド2本指</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>タッチパッド上部</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>タッチ開始</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>タッチ終了</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} 全押し</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>{0} 押し込み</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: 外周リング</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>タッチパッドに指1本</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>タッチパッドに指2本</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>キーボード</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>マウスの移動</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>{0} ms 待機</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>動作</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>特殊動作</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>プログラム</value>
+  </data>
+  <data name="Program" xml:space="preserve">
+    <value>プログラム</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>プロファイル</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>キー</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>無効</value>
+  </data>
+  <data name="DualSRumbleModeDisabled" xml:space="preserve">
+    <value>無効</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>1段のみ</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>ヘアトリガー</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>ヘアトリガー</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>腰だめ撃ち</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>腰だめ撃ち、1段のみ</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>全押し</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>遅延 {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>完全なジャイロがない DualShock 3 専用です。仮想コントローラーを DualShock 4 に切り替え、保存後にサービスを再起動します</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>プロファイル名</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>特殊動作</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>弱</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>作成</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>作成</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>作成</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>{0} を保存できませんでした</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>振動を止めるまで、秒</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>ボタンとスティックで操作するマウス</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>明るさ</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>固定: プロファイルの変更やゲームパッドの切断後も仮想コントローラーが残ります。動的: 取り除かれます。</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>仮想 Xbox 360 でゲームに見えるプレイヤー番号（1～4）。DualShock 4 にはありません</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>ゲームパッドのテスト</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>ゲームパッド</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>ゲームパッド</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>ドリフト</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>遅延が通常より大きくなっています</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>ボタンを押し、スティックを動かしてください</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>押下中: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>システムからの見え方</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Windows にあるすべてのゲームパッドです。HidHide で隠したものは、そこで許可したプログラムにだけ見えます。</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>システムにゲームパッドがありません</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>ゲームから見える</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>不明: HidHide が使用中です</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>コントローラーを平らな場所に置き、スティックに触れないでください。10秒間、静止位置を記録します。</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>ドリフトテストを開始</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>もう一度テスト</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>測定中… 残り {0} 秒。スティックに触れないでください。</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>平均ドリフト</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>最大ドリフト</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>ふるえ</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>最も遠い点</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>ドリフトなし</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>スティックは中央に戻っています。</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>わずかなドリフト</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>よくあることです。数%のデッドゾーンで隠せます。</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>目立つドリフト</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>キャラクターが勝手に動くことがあります。プロファイルのデッドゾーンを広げるか、スティックをキャリブレーションしてください。</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>強いドリフト</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>スティックが中央から大きくずれています。清掃か交換が必要かもしれません。</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>スティックが動きました</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>結果は正確ではありません。スティックに触れずにもう一度テストしてください。</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>左モーター</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>強くゆっくりした振動</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>左グリップを感じてください。このモーターはゆっくり深く揺れます。</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>右モーター</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>弱く速い振動</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>右グリップを感じてください。このモーターは細かく速く震えます。</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>モーターをクリックすると個別に確かめられます。表示されているトリガーを押しても動きます。</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>弱い</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>異音あり</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>動かない</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>両方のモーターが動作しています。</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>完了。結果はモーターのカードに表示されています。</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>チェックを開始</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>モーター {0} / {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>振動中</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>何を感じましたか？</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>もう一度</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>はっきりした振動</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>かすかに感じる</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>異音やこすれ</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>何も感じない</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>コントローラーのボタンで答えられます。</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>モード</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>モード</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>モードを切り替え</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>一定</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>選んだ強さで一定に振動します。</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>パルス</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>短い振動が続きます。</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>鼓動</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>短い2回の拍と休止。</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>上昇</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>ゼロから選んだ強さまで上がります。モーターが回り始める点や異音が出る点がわかります。</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>左と右</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>モーターが交互に動きます。</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>衝撃</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>鋭い衝撃がすぐに消えます。</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>振動をオン</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>振動をオフ</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>振動中もスライダーを動かせます。30秒で自動的に止まります。L2 と R2 はそれぞれのモーターを動かし、強く押すほど強くなります。</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>弱い振動</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>中くらいの振動</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>強い振動</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>触れた範囲</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>指（現在 / 最大）</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>クリック</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>まっすぐにする</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>現在の向きを正面とする</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>コントローラーを傾けたり回したりしてください。モデルが同じ動きをするはずです。</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>コントローラーは静止しています。ジャイロは {0:0.0} °/s で、正常です。</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>コントローラーは静止していますが、ジャイロは {0:0.0} °/s です。キャリブレーションしてください。</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>コントローラーからモーションデータが届いていません。</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>コントローラーを数秒置いてください。ジャイロが自動でキャリブレーションされます。</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>ピッチ</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>ヨー</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>ロール</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>左右 (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>上下 (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>前後 (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>合計</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>表示するコントローラー</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>仮想 DualSense / Edge など。PC の再起動が必要です</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>アンインストール</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>アンインストール中…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>{0} をアンインストールしますか？専用のアンインストーラーが開きます。その後 Windows の再起動が必要になることがあります。</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows に {0} のアンインストーラーがありません。システム更新で項目が消えた可能性があります。「再インストール」を押してから「アンインストール」を押してください。</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>自動: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>仮想ゲームパッドのドライバー</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>仮想 Xbox 360 と DS4 のドライバー。使用中: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>マイク</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>左パドル</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>右パドル</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>usbip-win2 ドライバーが必要です。ない場合は Xbox 360 または DualShock 4 コントローラーになります</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>ハプティクス</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>アダプティブトリガー</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>アダプティブトリガーがあるのは DualSense と DualSense Edge だけです。他のコントローラーではこの設定は働きません</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>ゲームは DualSense にだけトリガー効果を送ります。受け取るにはプロファイルで仮想 DualSense を選んでください。プロファイルの効果はどの仮想コントローラーでも使えます</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>ゲームからの効果</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>プロファイルが仮想 DualSense を使うとき、ゲームが送ります</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>ゲームとプロファイルの両方に効果があるとき</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>ゲームを優先</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>プロファイルを優先</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>ゲームの振動に合わせてトリガーを震わせる</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>R2 のみ</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>L2 のみ</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>トリガーは強い方のモーターの強さでグリップと一緒に震えます。その間、トリガー自身の効果に代わります</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>両方のトリガー</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>用意された効果</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>未選択</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>標準的な武器</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>柔らかい抵抗</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>硬い抵抗</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>ピストル</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>ライフル</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>マシンガン</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>マシンガン</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>路面の感触</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>効果</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>効果なし</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>効果なし</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>抵抗</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>抵抗</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>武器</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>武器</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>上昇</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>弓</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>弓</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>ゲームから取得</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>強さ、%</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>開始</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>テストを開始</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>テストを停止</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>プロファイルが使われていなくても、コントローラーのトリガーは表の効果を受け取ります。その間、ボタンとトリガーは他の動作をしません</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>強さ (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>終わりの強さ (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>反動の強さ (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>周波数、Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>ゲームで効果を発生させてからボタンを押してください</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>最後のゲーム効果を取得</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>ゲームはまだ効果を送っていません。プロファイルで仮想 DualSense を使う必要があります</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>音による HD 振動</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>ゲームは音として送ります。DualSense はそのまま再生し、他のコントローラーは通常のモーターを使います</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>通常の振動を柔らかく</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense はモーターを真似る代わりに2つの音を鳴らします</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>柔らかい振動の強さ、%</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>音から振動</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>低音に合わせて振動します。爆発、エンジン、音楽など。どのコントローラーでも使えます</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>聞き取る音</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>すべてのプログラム</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>アクティブなウィンドウ</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>全画面のウィンドウ</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>小さいと個別の衝撃、大きいと連続した響きになります</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>ゲーム自体が振動しているとき</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>止める</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>加える</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>置き換える</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>一定のうなり</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>低音</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>衝撃の強調、%</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>すべての音</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>衝撃のみ</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>上限の周波数、Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>なめらかさ、ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>無音のしきい値、%</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>ゲームから</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>音から</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>モーター</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>ゲームの効果を見るには、プロファイルで仮想 DualSense を選んでください</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>ギャロップ</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>振動</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>その他の効果</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>未設定</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>ゲームが設定</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>プロファイルが設定</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>ゲームの振動に連動</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>対応は初めてコントローラーを接続したときに自動でオンになります。Steam など別のプログラムが管理している場合はオフにしてください</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>詳細設定</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>追加のゲームフォルダー。Steam ライブラリはなくても見つかります</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>カーソルが動く画面。プロファイルのタッチパッドが絶対座標マウスモードのとき、またはこの動作をスティックやボタンに割り当てたときだけ働きます</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>メイン</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC は音楽や舞台用ソフトのネットワークプロトコルです。別のプログラムがコントローラーのボタンを押したり、入力を受け取ったりできます</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>DSU（Cemuhook）対応のプログラムにジャイロとボタンを送ります。エミュレーターの Cemu、Dolphin、Ryujinx など</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX 用ゲーム MOD</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>DSX アプリ用の MOD はトリガーとライトを制御します。トリガーには DualSense が必要ですが、色は DualShock 4 でも変わります</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>MOD の命令を受け付ける</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>MOD と同じ番号。通常は 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>127.0.0.1、ポート {0} で待機中</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>ポート {0} は DSX や DS4Windows の派生版など、別のプログラムが使用中です。それを閉じるか、別の番号にしてください</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>MOD が設定</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>2台目として、または他のコントローラーの後に接続しても、常に選んだプロファイルで始まります</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>コントローラーを隠す</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>ゲームには仮想コントローラーだけが見えるので、入力が二重になりません</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>エミュレートするコントローラー</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>ゲームから見えるコントローラー。プロファイルに保存されます</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>エミュレートしない</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>専用のライト</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>プロファイルの色の代わりに、このコントローラーだけに使う色</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>プロファイルを編集</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>赤</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>緑</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>青</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>用意された色</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>専用のプロファイルが必要なプログラムを選んでください</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>新しいプログラムは見つかりませんでした</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows が次のフォルダーの読み取りを許可しなかったため、中のプログラムは省かれました:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>隠す</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>スタートにピン留めしたプログラムを追加</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>コントローラーのボタンを押してください…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>先にコントローラーを接続し、サービスを開始してください。</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>前のプロファイルに戻すボタン</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>キーを離すボタン</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>ボタンを押している間だけプロファイルが有効です</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>「ジャイロ」のハンドル用: 中央、左 90°、右 90°</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>コントローラーを平らな場所に置いてください。ドリフトを測り直します</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>記録なし</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>通常のキー入力を無視するゲーム向け</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>トリガーのボタンを離すとマクロが始まります</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>同じボタンのマクロは同時ではなく順番に実行されます</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>マクロが押したままにしたキーは、終了後も押されたままです</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>トリガーのボタンを押している間、マクロは最初から繰り返されます</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>マクロを実行</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>マクロを停止</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>目的のウィンドウに切り替えてください: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>関連付け</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>スティック</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>トリガー</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>探す</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>取得</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>トリガーの引き具合ごとの強さ</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: 左 / 右</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: 前 / 後</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>使う</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>カーブの種類</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>外周リングを反転</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>速い動きでのマウス加速</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>減速時間、秒</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>両方の軸</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>コントローラーのどの動きで操作するか</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>オフ: ボタンで一時停止します</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>1回押してオンにする</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>もう一度押すとオフになります。押し続ける必要はありません</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>コントローラーを傾けるとハンドルが回ります。出力先の軸を選んでください</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>ハンドルのキャリブレーション</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>無視する遅い動き</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>手のふるえが邪魔にならないよう、小さな動きを和らげます</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>スティックが動き始める速さ</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>スティックが倒しきる速さ</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>ゲームのデッドゾーンを越えるための最小の傾き</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>これより遅い動きはスワイプとみなしません</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>DualShock 4 または DualSense をエミュレートする場合</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>短くタップするとマウスの左ボタンを押します</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>指を離してもスティックはすぐには戻りません</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>タッチパッドのどの範囲を画面全体に対応させるか</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>変化なし</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>色が順に変わります</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>ボタンが傷んで2回押されるときに役立ちます</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>保存後に適用されます</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>プログラムを起動</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>このプロファイルと一緒に</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSense の振動</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>ゲームから見えるゲームパッド。保存後に適用されます</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>ゲームパッド本体で調整されます</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>バッテリーが減るにつれて色がなめらかに変わります。レインボーの場合は色が薄くなります</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>プロファイルを変更し、すぐに反映されます</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>モーターのテスト</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>もう一度押すか、下の時間が過ぎるまで。コントローラーが必要です</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>強</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>弱</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>仮想コントローラーのトリガー</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>修飾ボタンなし</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — 現在 {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>ボタンやスティックを倒している間、ポインターが動きます</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>画面上の位置</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>ポインターがスティックの位置に従います</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>ボタンを押している間の振動</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>強いモーター、%</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>弱いモーター、%</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>試す</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>コントローラーの接続が必要です</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>振動させる</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>ボタンを押している間は別の色</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>点滅</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — 点灯のまま</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>ライトバーのマクロ</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>1回押すと、記録した色を順に再生します</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>マウス感度を変更</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>ボタンとスティックで動かすポインター用。このボタンを押している間だけ有効です</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>通常の動作を編集しています。2つ目を追加するには修飾ボタンを選んでください。押している間、通常の代わりに2つ目の動作が働きます。</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>{0} の動作を編集しています。削除するには「既定」を押してから「保存」を押してください。</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>色を追加</value>
+  </data>
+  <data name="RenameProfile" xml:space="preserve">
+    <value>名前を変更</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>エミュレートするコントローラー</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>変更はデバイスの接続時に反映されます</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>変化を認識するために、有効範囲内でスティックが最低限動く量。位置を保てない古いスティックに役立ちます。スティックの単位です。</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>常に最大出力を強制します。出力 100% のときや、値を円内に収めたいときに便利です</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>出力スティックが送る最大値を制限したい場合があります。この設定は最終的な値を小さくします。</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>軸がデッドゾーンを出たときに送る最小値を決めます。ゲーム自体のデッドゾーンを越えるためのもので、XInput では通常 8000（25%）ほどです。これがないと、両方のデッドゾーンを越えるまで倒す必要があります。</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>マウスイベントを送るための最小の移動量</value>
+  </data>
+  <data name="TouchpadRotationTooltip" xml:space="preserve">
+    <value>タッチパッドの動きを指定した角度だけ回転します。普通のスワイプがまっすぐにならないときに便利です。-180～180、既定は 0。</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>指を離した後も慣性を与えます。カーソルはタッチパッドの大きさ以上に進みます</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>仮想トラックボールの摩擦。小さいほどカーソルが長く動きます</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>動作が働くしきい値</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>外周リングの動作はしきい値まで働き、超えると止まります</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>スティックがしきい値を超えたときの動作。歩く・走るの切り替えに便利です。反転するとしきい値まで働きます</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>変化を認識するために、有効範囲内で加速度センサーが最低限動く量。加速度センサーの単位です。</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = 時計回り。- = 反時計回り。
+
+親指の動きが少しずれるときにスティックの向きを補正します。たとえば上に倒すと右に寄る場合などです。値は補正角度で、-180～180。既定は 0。</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>指がほとんど動いていないときにカーソルがずれないよう、タッチパッドのとても遅い動きを小さくします</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>BT 接続の DS4 のポーリング頻度</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>ドライバーの問題により無効になっています。次のバージョンでの修正を期待しています。</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>全体の振動の強さも反映する</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>正確</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>従来</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>オフを推奨: 全体の強さと DualSense 自身の調整が重なります</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>正確：DualShock 4 や Xbox 360 に近い（推奨）。従来：古いファームウェア用</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>同意する</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>黒</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>カラー</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>既定</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>停止時に Bluetooth を切断</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>動的</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>遅延が大きいときライトバーを点滅</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>アイコン</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>タスクバーに最小化</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>トレイではなくタスクバーに最小化</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>仮想スロット</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>固定</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>接続</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>不明なプログラムでは既定のプロファイルに戻す</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>自動プロファイルのデバッグメッセージを表示</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>タッチパッドのスワイプでプロファイルを切り替え</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>DualGate を一時的に無効にする</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>切断</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>白</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>アプリのテーマ</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>確認の間隔</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>OSC による外部操作と監視</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>操作サーバーを有効にする</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>監視メッセージを解釈する</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>監視サービスを有効にする</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>DS4 コントローラー対応</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>DualSense コントローラー対応</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>JoyCon コントローラー対応</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Switch Pro コントローラー対応</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>互換コントローラー</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>ソニー製以外の DS4 用にいくつかのフラグを変更します。一部の互換品で振動とライトが直ることがあります</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>日</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>デバイスのオプション</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>詳細なログ</value>
+  </data>
+  <data name="EnableVerboseLogTip" xml:space="preserve">
+    <value>ゲームパッドの接続時に追加のメッセージを表示</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>時間</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>別の Steam フォルダーを使う</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>ツール</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>実行方法</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>タスク</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>スリープからの復帰</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>DS3 コントローラー対応</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>プロファイルの変更を表示する方法</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>ログ + 通知</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>アナログのみ</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>ボタンのみ</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>アナログ + ボタン</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>デッドゾーン</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>最大ゾーン</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>デッドゾーン補正</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>軸ごと</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>3次</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>デッドゾーンの形</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>イーズアウト3次</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>イーズアウト2次</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>精度重視</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>フリックスティック</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>リニア</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>最大出力</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>出力カーブ</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>出力モード</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>2次</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>放射状</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>四角スティック</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>垂直スケール</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>スティックの跳ね返り防止</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>跳ね返り防止の時間</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>タッチパッド</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>ViGEmBus 1.17.333.0 以降でのみ動作します</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>絶対座標マウス</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>絶対座標マウスのオプション</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>内側の半径</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>マクロを記録</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>修飾ボタンを選択</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Home LED をオン</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>ペアのジャイロの取得元</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>結合モード</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Mute LED のモード</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>プレイヤー LED のモード</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>方向スワイプ</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>タッチパッドの切り替えを許可</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>全押し</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>ノイズフィルター</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>操作（加速度センサー）</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>強</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高さ</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>腰だめ撃ちの遅延</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>無操作時に切断</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>ライトバー</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>プロファイルをコントローラーに関連付ける</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>絶対座標マウスのモニター</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>サーバーを有効にする</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>最大の移動量</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>最小の倍率</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>最小の移動量</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>マウス加速</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>スティックをマウスとして使う</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>マウス感度</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>倍率</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>外周リングの動作</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>外周リングのしきい値</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>パススルー</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>ポート</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>振動を追加</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>ライトバーの色を変更</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>第5マウスボタン</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>第4マウスボタン</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>待機を追加</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>プリセットを読み込む</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>マクロ</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>1回再生</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>遅延を記録</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>押している間繰り返す</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>プリセットを保存</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>記録にはキーボード、マウス、コントローラー1を使ってください</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>回転</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>スキャンコード</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>選択中のプロファイル</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>修飾ボタンと一緒に</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>中央に戻す</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>強いモーターをテスト</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>弱いモーターをテスト</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>切り替え</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>2段トリガー</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>UDP サーバー</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>未割り当て</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>スムージングを使う</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>幅</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>X の中心</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Y の中心</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>アクティブ</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>現在</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>入力番号</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput 番号</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>出力コントローラー</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>希望</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>プログラムのフォルダー</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Bluetooth の設定</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>バッテリーを確認</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Bluetooth を切断</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>2回押し</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>長押し</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>キーの状態を維持</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>プログラムを起動</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>プロファイルを読み込む</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>マクロを記録しました</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>複数動作ボタン</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>解除トリガーを押す</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>キーを押す/切り替える</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>解除トリガーを離す</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>押している間繰り返す</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>トリガーを離したら実行</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-動作を選択-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>ジャイロハンドルをキャリブレーション</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>順番に実行</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>1回押し</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>トリガーを離したら戻す</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>キーをオフにする方法</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>ライトバーで</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>通知で</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>仮想コントローラー対応</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>高度な対応</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[実験的] DS3 のジャイロを模擬する</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>スティックのキャリブレーション</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>X 軸のオフセット</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Y 軸のオフセット</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>スティックを自動で再キャリブレーション</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>プロセスの優先度</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>リアルタイム優先度を使うには、アプリを管理者として実行する必要があります。</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>プロファイルの変更を通知</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>ジャイロをキャリブレーション</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>実行中のマクロを中止</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>このマクロが、実行中のマクロを止めるかどうか</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>動作をエクスポート</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>モーターを入れ替える</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>接続中のコントローラーはすべて切断されます。続けますか？</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>確認...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>ダウンロード中 *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>インストール中...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>未割り当て</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>復元</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>*Profile name* を復元できません。</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>プロファイルを削除しますか？</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>マクロでキーボードのスキャンコードを使う</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>ハンドルエミュレーションのキャリブレーション</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>PS + タッチパッドのクリックでマウス機能の切り替えを許可します。</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>PS + タッチパッドでもう一度オンにします</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>タップして長押しするとドラッグできます。1回のタップは少し遅れます</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>右側をマウスとして使うときに最適です</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>同じ名前の動作が既にあります</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>XInput チェッカー</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>トリガーボタン</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>回転のしきい値</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>回転時間、秒</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>最小角度、°</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>回転のキャリブレーション</value>
+  </data>
+  <data name="NewAction" xml:space="preserve">
+    <value>新しい動作</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>新しいプロファイルの元を選んでください</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — 自動停止しない</value>
+  </data>
+  <data name="BrowseOtherPrograms" xml:space="preserve">
+    <value>他のプログラムを選択</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>ウィンドウのタイトル</value>
+  </data>
+  <data name="NewProfile" xml:space="preserve">
+    <value>新しいプロファイル</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>ライトと振動をコントローラーに送ります。対応していない場合はオフにしてください</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Xbox コントローラー対応</value>
+  </data>
+</root>

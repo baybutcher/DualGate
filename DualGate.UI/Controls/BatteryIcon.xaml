@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="DualGate.Controls.BatteryIcon"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Батарейка как в Windows 11: серый контур и цветной заряд -->
+    <Grid Width="29" Height="14" FlowDirection="LeftToRight">
+        <Border Width="26" HorizontalAlignment="Left" CornerRadius="4" BorderThickness="1"
+                BorderBrush="{ThemeResource ControlStrongStrokeColorDefaultBrush}" />
+        <Border Width="2" Height="6" HorizontalAlignment="Right" CornerRadius="0,1,1,0"
+                Background="{ThemeResource ControlStrongStrokeColorDefaultBrush}" />
+        <Border x:Name="High" Margin="2" HorizontalAlignment="Left" CornerRadius="2" Background="{ThemeResource SystemFillColorSuccessBrush}" />
+        <Border x:Name="Middle" Margin="2" HorizontalAlignment="Left" CornerRadius="2" Background="{ThemeResource SystemFillColorCautionBrush}" />
+        <Border x:Name="Low" Margin="2" HorizontalAlignment="Left" CornerRadius="2" Background="{ThemeResource SystemFillColorCriticalBrush}" />
+    </Grid>
+</UserControl>

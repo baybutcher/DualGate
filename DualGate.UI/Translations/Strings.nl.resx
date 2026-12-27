@@ -1,0 +1,2082 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Over</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Versie {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Makers en onderdelen</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Sneltoetsen</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Links op de touchpad klikken — linkeraanraking
+Rechts klikken — rechteraanraking
+Met twee vingers klikken — multitouch
+Bovenaan klikken — bovenste aanraking
+PS + Options of PS 10 seconden vasthouden — controller loskoppelen (alleen Bluetooth)
+Touchpad aanraken + PS — muisbeweging uit (klikken blijft werken)
+Rechtsonder klikken — rechtermuisknop
+Twee vingers omhoog/omlaag* — scrollen
+Tikken en vasthouden* — slepen met de linkerknop
+Met twee vingers naar links of rechts vegen* — ander profiel
+
+* Indien ingeschakeld</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Onder de GNU GPL v3-licentie</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Broncode</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>App</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Geen programma's toegevoegd</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Bij het starten met Windows verschijnt alleen het pictogram in het systeemvak, zonder venster</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>De sluitknop verbergt het venster in het systeemvak</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Sluit een controller aan via USB of Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Controllers</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Controller loskoppelen</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Afsluiten</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Kleur van de lichtbalk</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Instellingen konden niet worden gelezen: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Het logboek is leeg</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Logboek opgeslagen: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Minimaliseren naar systeemvak</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Drempel, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Programmamap openen</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Hoger dan normaal</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Hoog</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normaal</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normaal</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Realtime</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Geen profielen gevonden</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Type slot</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Kies een programma om te bewerken</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Leeg</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Alle beeldschermen</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Adres</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Bluetooth verbreken bij aansluiten via USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Met twee vingers naar links of rechts vegen</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Over virtuele controllers</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Nee</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Klaar</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Aan</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Controller</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>De controller is nu verborgen via HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>De HidHide-lijst kon niet worden gewijzigd. Sluit het venster ervan en sluit de controller opnieuw aan</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Stuurprogramma's</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Geen stuurprogramma voor virtuele controllers gevonden. Installeer usbip-win2 of ViGEmBus om de andere tabbladen te ontgrendelen.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Er is geen stuurprogramma voor virtuele controllers geïnstalleerd. Virtuele controllers werken niet</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Aanmelden voor apparaatmeldingen is mislukt</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Aanmelden voor energiemeldingen is mislukt</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Start DualGate opnieuw om de wijziging toe te passen</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Map niet gevonden: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Versie {0} is beschikbaar</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Releasepagina openen</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Waar moeten instellingen en profielen worden bewaard?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Er zijn instellingen gevonden naast het programma en in AppData. Kies welke u wilt gebruiken.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Virtuele Xbox 360 en DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Verbergt de echte controller voor games, zodat invoer niet dubbel binnenkomt</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Virtueel toetsenbord en virtuele muis voor games die gewone emulatie negeren</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Geïnstalleerd</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Niet geïnstalleerd</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Installeren</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Opnieuw installeren</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>De service is gestopt</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Start de service om controllers te zien</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Slots kunnen worden gewijzigd als de service draait</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Apparaattype</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Controlleropties</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Sluit een controller aan om de opties te wijzigen</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Apart</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Samengevoegd</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Meerdere controllers</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Batterijpercentage</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Pulseren</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Pulseren</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>De naam bevat ongeldige tekens</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Deze naam is al in gebruik</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Sjablonen</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Nieuw profiel</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Actie voor {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Kies een actie</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Touchpadklik</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Muis</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Absolute muis</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Andere toets</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Druk op een toets…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Omhoog bewegen</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Omlaag bewegen</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Naar links bewegen</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Naar rechts bewegen</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Linkerknop</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Middelste knop</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Rechterknop</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4e knop</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5e knop</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Wiel omhoog</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Wiel omlaag</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Gevoeligheid</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Macro</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Macro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Opnemen</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Opnemen vóór “{0}”</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Opname stoppen</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Druk op toetsen, muisknoppen boven dit vak of controllerknoppen</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Wisselen tussen programma's</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Uit bestand…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Trillen stoppen</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Lichtbalkkleur herstellen</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Geen stappen opgenomen</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Stap bewerken</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Stap verwijderen</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Pauze, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Duur, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Bij indrukken</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Bij loslaten</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Vasthouden, seconden</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Argumenten</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Kleur bij 0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Kleur bij 100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Voer een naam in</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Kies minstens één activeringsknop</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Neem een macro op</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Kies een bestaand programma</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Kies een profiel</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Kies een toets</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Kies een knop om terug te keren</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Kies hoe de lading wordt getoond</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>De kleuren moeten verschillen</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Geen speciale acties</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>“{0}” verwijderen? De actie verdwijnt uit alle profielen.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Maximale uitvoer afdwingen</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Omkeren</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>X omkeren</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Y omkeren</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Ronding</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Curvepunten</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Curve-editor openen</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Terugveerdrempel</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Bij lage batterij</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Knipperen</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Vanaf lading, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Knipperkleur</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>wordt opgeladen</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Tijdens opladen</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Regenboog</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Oplaadkleur</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Kleur op batterijlading</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Volledige cyclus, s</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Verzadiging regenboog, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Trilcompensatie</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Dubbeltik</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Rechtsonder als rechtermuisknop</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Klik doorgeven aan de game</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Bij start uit</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Draaiing, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Minimale drempel</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Trackball</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Wrijving</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Omkering uitschakelen tijdens vasthouden</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Modus van de touchpadknop</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Klik</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Aanraking</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Loslaten</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Tikduur, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Scrollgevoeligheid</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Omhoog vegen</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Omlaag vegen</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Naar links vegen</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Naar rechts vegen</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Omhoog kantelen</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Omlaag kantelen</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Naar links kantelen</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Naar rechts kantelen</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Uitvoerstick</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Linkerstick</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Rechterstick</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Stickassen</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Beide</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Horizontaal</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Verticaal</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Minimum X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Minimum Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Verticale schaal, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Maximale uitvoer, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Maximale uitvoer begrenzen</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Afvlakking</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Afvlakkingsmethode</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€-filter</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Gewogen gemiddelde</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Grensfrequentie, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Lager is stabieler in rust, maar de beweging loopt iets achter</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Haalt kleine trillingen uit gyroscoop en versnellingsmeter</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Reactie op snelle beweging</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Hoger verkleint de vertraging bij snelle bewegingen, maar geeft meer getril</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Gewicht van de afvlakking</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Maximale zone X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Maximale zone Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Bij loslaten terug naar het midden</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Inschakelknoppen</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Altijd aan</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Knoppen zetten de gyroscoop aan</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Voorwaarde</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Alle ingedrukt</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Een ervan ingedrukt</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Stuur</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Stuurbereik, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Kalibreren</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Gyroscoopkalibratie</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Leg de controller voor het kalibreren op een vlak oppervlak</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Horizontale beweging</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Draaien</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Opzij kantelen</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Dode zone X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Dode zone Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Vertraging, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Dubbele drukken voorkomen, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Trilsterkte, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>Trilvermogen DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Knop kiezen door erop te drukken op de controller</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Muisverschuiving, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Verticale muisschaal, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/s, verschuiving {1:0.##} px/s</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Inactieve tijd, minuten</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Niet starten</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Niet ingesteld</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Sluit de controller aan en open de editor via de kaart op het tabblad Controllers</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Beweeg de stick en laat los. Druk op Opslaan als hij stilstaat: de app onthoudt de afstand tot het midden en trekt die eraf.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Gevonden drift: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>De huidige knoppen en instellingen van het profiel worden vervangen</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Omgekeerd</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>90° draaien</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>-90° draaien</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Richtingsknoppen</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Actieknoppen</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Pijltjestoetsen</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} omhoog</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} omlaag</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} links</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} rechts</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Rechter {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Pijl</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Controllerknoppen</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Klik op een onderdeel om een actie toe te wijzen. Rechtsklik voor kant-en-klare sets</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Toewijzingen</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Dubbelklik om te wijzigen</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Toewijzen…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: alles tegelijk</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>De editor sluiten zonder op te slaan?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Gyroscoop</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Versnellingsmeter</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Gyroscoop kalibreren…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>De controller is niet aangesloten of de service is gestopt</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Leeg profiel</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Touchpad links</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Touchpad rechts</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Touchpad, twee vingers</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Touchpad, bovenkant</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Begin van aanraking</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Einde van aanraking</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} helemaal</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>{0} indrukken</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: buitenring</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Vinger op touchpad</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Twee vingers op touchpad</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Toetsenbord</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Muisbeweging</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>{0} ms wachten</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Actie</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Speciale actie</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Programma</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profiel</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Toets</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Uitgeschakeld</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Slechts één trap</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Lichte trekker</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Lichte trekker</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Heupvuur</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Heupvuur, één trap</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Volledige klik</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Vertraging {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Alleen voor DualShock 3, die geen volledige gyroscoop heeft. Zet de virtuele controller op DualShock 4 en start de service opnieuw na opslaan</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Profielnaam</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Speciale acties</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Licht</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Maken</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Maken</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Maken</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>{0} kon niet worden opgeslagen</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Maximaal</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Trillen stoppen na, seconden</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Muis bestuurd met knoppen en sticks</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Helderheid</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Permanent: de virtuele controller blijft in het systeem als het profiel wisselt of de gamepad wordt losgekoppeld. Dynamisch: hij wordt verwijderd.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Spelersnummer (1–4) dat games zien bij een virtuele Xbox 360. DualShock 4 heeft dit niet</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Gamepadtest</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Gamepad</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Gamepad</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Drift</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>De vertraging is groter dan normaal</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Druk op knoppen en beweeg de sticks</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Ingedrukt: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Systeemweergave</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Alle gamepads in Windows. Een in HidHide verborgen gamepad is alleen zichtbaar voor daar toegestane programma's.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Geen gamepads in het systeem</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Vernieuwen</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Verborgen</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Zichtbaar voor games</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Onbekend: HidHide is bezet</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Leg de controller op een vlak oppervlak en raak de sticks niet aan. De test legt 10 seconden vast waar ze in rust staan.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Drifttest starten</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Test herhalen</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Meten… nog {0} s. Raak de sticks niet aan.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Gemiddelde drift</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Grootste drift</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Getril</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Verste punt</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Geen drift</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>De stick keert terug naar het midden.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Lichte drift</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Dit komt vaak voor. Een dode zone van enkele procenten verbergt het.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Merkbare drift</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Het personage kan vanzelf bewegen. Vergroot de dode zone in het profiel of kalibreer de stick.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Sterke drift</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>De stick staat ver van het midden. Waarschijnlijk moet hij worden schoongemaakt of vervangen.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>De stick bewoog</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Het resultaat is niet nauwkeurig. Herhaal de test zonder de sticks aan te raken.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Linkermotor</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Sterke, langzame trilling</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Voel de linkergreep: deze motor schudt langzaam en diep.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Rechtermotor</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Zwakke, snelle trilling</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Voel de rechtergreep: deze motor zoemt fijn en snel.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Klik op een motor om hem apart te voelen, of druk op de trekker die erop staat.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Werkt</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Zwak</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Rammelt</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Werkt niet</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Beide motoren werken.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Klaar. Het resultaat staat op de motorkaarten.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Controle starten</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Motor {0} van {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Trilt nu</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Wat voelde u?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Herhalen</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Duidelijke trilling</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Nauwelijks voelbaar</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Rammelen of schrapen</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Niets</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>U kunt met de controllerknoppen antwoorden.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Modus wisselen</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Constant</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Gelijkmatige trilling met de gekozen sterkte.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Pulsen</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Korte stoten achter elkaar.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Hartslag</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Twee korte slagen en een pauze.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Oplopend</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Loopt op van nul tot de gekozen sterkte: zo ziet u wanneer de motor begint te draaien of rammelen.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Links en rechts</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>De motoren werken om de beurt.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Klap</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Een harde klap die snel wegsterft.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Trilling aanzetten</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Trilling uitzetten</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>U kunt de schuifregelaars tijdens het trillen bewegen. Na 30 seconden stopt het vanzelf. L2 en R2 sturen hun eigen motor: hoe harder u drukt, hoe sterker.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Lichte trilling</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Middelmatige trilling</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Sterke trilling</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Bedekt oppervlak</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Vingers (nu / max.)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Klikken</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Rechtzetten</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>De huidige richting als recht vooruit nemen</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Kantel en draai de controller: het model moet uw bewegingen volgen.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>De controller ligt stil. De gyroscoop toont {0:0.0} °/s, dat is normaal.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>De controller ligt stil, maar de gyroscoop toont {0:0.0} °/s. Kalibreer hem.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>De controller stuurt geen bewegingsgegevens.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Leg de controller een paar seconden neer: de gyroscoop kalibreert zichzelf.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Kanteling</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Draaiing</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Rol</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Links-rechts (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Omhoog-omlaag (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Vooruit-achteruit (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Totaal</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Getoonde controller</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Virtuele DualSense / Edge en andere. De pc moet opnieuw worden opgestart</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Verwijderen…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>{0} verwijderen? Het eigen verwijderprogramma wordt geopend. Daarna moet Windows mogelijk opnieuw worden opgestart.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows heeft geen verwijderprogramma voor {0}: de vermelding kan bij een systeemupdate zijn verdwenen. Druk op “Opnieuw installeren” en daarna op “Verwijderen”.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Automatisch: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Stuurprogramma voor virtuele gamepad</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Stuurprogramma voor virtuele Xbox 360 en DS4. In gebruik: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Microfoon</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Linkerpaddle</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Rechterpaddle</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Vereist het stuurprogramma usbip-win2. Zonder dit wordt een Xbox 360- of DualShock 4-controller gebruikt</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Haptiek</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Adaptieve trekkers</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Alleen DualSense en DualSense Edge hebben adaptieve trekkers. Op andere controllers doen deze instellingen niets</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Games sturen trekkereffecten alleen naar een DualSense. Kies in het profiel een virtuele DualSense om ze te ontvangen. Profieleffecten werken met elke controller</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Effecten uit de game</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Games sturen ze als het profiel een virtuele DualSense gebruikt</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Als zowel game als profiel een effect instelt</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>De game gaat voor</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Het profiel gaat voor</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Trekkers trillen mee met de game</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Alleen R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Alleen L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>De trekker trilt mee met de grepen, met de kracht van de sterkste motor. Zolang vervangt dit het eigen effect</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Beide trekkers</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Kant-en-klaar effect</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Niet gekozen</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Gewoon wapen</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Zachte weerstand</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Harde weerstand</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Pistool</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Geweer</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Machinegeweer</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Machinegeweer</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Wegdek</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Effect</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Geen effect</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Geen effect</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Weerstand</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Weerstand</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Wapen</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Wapen</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Oplopend</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Boog</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Boog</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Overgenomen uit de game</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Kracht, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Begin</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Einde</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Test starten</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Test stoppen</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>De trekkers van de controller krijgen de effecten uit de tabel, ook als het profiel niet in gebruik is. Knoppen en trekkers doen dan niets anders</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Kracht (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Eindkracht (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Terugslagkracht (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Frequentie, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Roep het effect op in de game en druk dan op de knop</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Laatste game-effect overnemen</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>De game heeft nog geen effecten gestuurd. Het profiel moet een virtuele DualSense gebruiken</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>HD-trilling via geluid</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Games sturen dit als geluid. DualSense speelt het direct af, andere controllers gebruiken hun gewone motoren</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Zachte gewone trilling</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense speelt twee tonen in plaats van motoren na te bootsen</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Kracht van zachte trilling, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Trilling uit geluid</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>De controller trilt mee met de bas: explosies, motoren, muziek. Werkt met elke controller</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Waarnaar luisteren</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Alle programma's</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Actief venster</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Venster op volledig scherm</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Minder geeft losse klappen, meer een doorlopend gerommel</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Als de game zelf trilt</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Stil blijven</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Vervangen</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Constant gebrom</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Bas</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Versterking van klappen, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Al het geluid</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Alleen klappen</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Frequenties tot, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Vloeiendheid, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Stiltedrempel, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Uit de game</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Uit geluid</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Motoren</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Kies in het profiel een virtuele DualSense om game-effecten te zien</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Galop</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Trilling</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Ander effect</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Niet ingesteld</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Ingesteld door de game</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Ingesteld door het profiel</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Volgt de trilling van de game</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Ondersteuning gaat vanzelf aan bij de eerste keer aansluiten. Zet dit uit als een ander programma, zoals Steam, de controller beheert</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Geavanceerde instellingen</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Extra map met games. Steam-bibliotheken worden ook zonder deze map gevonden</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Het scherm waarop de cursor beweegt. Werkt alleen als de touchpad in het profiel in absolute muismodus staat of deze actie aan een stick of knop is toegewezen</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>primair</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC is een netwerkprotocol voor muziek- en podiumsoftware. Hiermee kan een ander programma controllerknoppen indrukken en de invoer ontvangen</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Stuurt gyroscoop en knoppen naar programma's met DSU-ondersteuning (Cemuhook): de emulators Cemu, Dolphin en Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX-gamemods</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Mods voor de app DSX sturen trekkers en verlichting. Trekkers vereisen een DualSense, de kleur verandert ook op DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Opdrachten van mods accepteren</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Hetzelfde als in de mod, meestal 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Gereed op 127.0.0.1, poort {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Poort {0} is in gebruik door een ander programma, zoals DSX of een andere versie van DS4Windows. Sluit dat of kies een ander nummer</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Ingesteld door de mod</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Deze controller start altijd met het gekozen profiel, ook als u hem als tweede of na een andere aansluit</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Controller verbergen</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Games zien alleen de virtuele controller, zodat invoer niet dubbel is</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Geëmuleerde controller</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>De controller die games zien. Wordt in het profiel bewaard</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Geen emulatie</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Eigen verlichting</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Een kleur alleen voor deze controller in plaats van die uit het profiel</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Profiel bewerken</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Rood</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Groen</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Blauw</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Kant-en-klare kleuren</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Kies programma's die een eigen profiel nodig hebben</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Toevoegen</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Geen nieuwe programma's gevonden</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows stond niet toe deze mappen te lezen, programma's erin zijn overgeslagen:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Verbergen</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Aan Start vastgemaakte programma's toevoegen</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Druk op de knoppen van de controller…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Sluit eerst een controller aan en start de service.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Knoppen die het vorige profiel terugzetten</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Knoppen die de toets loslaten</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Het profiel is alleen actief zolang de knoppen worden vastgehouden</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Voor het stuur in de sectie Gyroscoop: midden, 90° links en rechts</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Leg de controller op een vlak oppervlak: de drift wordt opnieuw gemeten</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Niet opgenomen</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Voor games die gewone toetsaanslagen negeren</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>De macro start als de activeringsknoppen worden losgelaten</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Macro's met dezelfde knoppen worden na elkaar uitgevoerd, niet tegelijk</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Toetsen die de macro ingedrukt laat, blijven daarna ingedrukt</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Zolang de activeringsknoppen worden vastgehouden, begint de macro opnieuw</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Bewerken</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Macro starten</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Macro stoppen</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Ga naar het juiste venster: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Koppelen</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Sticks</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Trekkers</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Overnemen</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Kracht over de trekkerweg</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: links / rechts</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: vooruit / achteruit</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Gebruiken</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Type curve</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Buitenring omkeren</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Muisversnelling bij snelle beweging</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Uitlooptijd, s</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Horizontaal</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Verticaal</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Beide assen</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Welke beweging van de controller dit doet</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Uit: knoppen pauzeren het</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Met één druk inschakelen</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Druk nogmaals om uit te zetten. Vasthouden is niet nodig</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Door de controller te kantelen draait het stuur. Kies de as waarop dit wordt uitgevoerd</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Stuurkalibratie</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Langzame bewegingen die worden genegeerd</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Verzacht kleine bewegingen zodat trillende handen niet storen</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Snelheid waarbij de stick begint te bewegen</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Snelheid waarbij hij helemaal uitslaat</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Kleinste uitslag om de dode zone van de game te overwinnen</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Langzamere bewegingen tellen niet als vegen</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Als een DualShock 4 of DualSense wordt geëmuleerd</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Een korte tik drukt op de linkermuisknop</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>De stick springt niet meteen terug als de vinger loslaat</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Welk deel van de touchpad het hele scherm voorstelt</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Ongewijzigd</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Kleuren wisselen in een kringloop</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Helpt als een versleten knop dubbel indrukt</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Wordt toegepast na opslaan</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Programma starten</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Samen met dit profiel</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSense-trilling</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Welke gamepad games zien. Wordt toegepast na opslaan</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Geregeld in de gamepad zelf</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>De kleur verandert geleidelijk als de batterij leegraakt. Bij regenboog verbleken de kleuren</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Wijzigt het profiel en werkt meteen</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Motortest</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Tot de volgende druk of tot de tijd hieronder om is. Vereist een controller</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Sterk</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Zwak</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Trekkers van de virtuele controller</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Zonder modificatieknop</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — nu {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>De cursor beweegt zolang de knop of stick wordt vastgehouden</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Plek op het scherm</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>De cursor volgt de stand van de stick</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Trillen zolang de knop is ingedrukt</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Sterke motor, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Zwakke motor, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Proberen</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Vereist een aangesloten controller</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Trillen</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Andere kleur zolang de knop is ingedrukt</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Knipperen</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — constant licht</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Lichtbalkmacro</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Eén druk speelt de opgenomen kleuren na elkaar af</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Muisgevoeligheid wijzigen</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Voor de cursor die u met knoppen en sticks bestuurt, zolang deze knop is ingedrukt</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Wijzigen</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>U wijzigt de gewone actie. Kies een modificatieknop om een tweede toe te voegen: zolang u die vasthoudt, werkt de tweede actie in plaats van de gewone.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>U wijzigt de actie voor {0}. Druk op “Standaard” en dan op “Opslaan” om die te verwijderen.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Kleur toevoegen</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Permanent</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Nagemaakte controller</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Ruisfilter</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Lichtbalk</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Scancode</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Met modificatieknop</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>UDP-server</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>X-midden</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Y-midden</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput-nr.</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Eigen</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Ondersteuning voor virtuele controllers</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Geavanceerde ondersteuning</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[EXPERIMENTEEL] DS3-gyroscoop simuleren</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Stickkalibratie</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>Verschuiving X-as</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Verschuiving Y-as</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Stick automatisch opnieuw kalibreren</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Procesprioriteit</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Voor realtimeprioriteit moet de app als administrator worden uitgevoerd.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Melden als het profiel wisselt</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Gyroscoop kalibreren</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Huidige macro afbreken</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Of deze macro de macro moet stoppen die nu loopt</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Acties exporteren</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Motoren verwisselen</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Alle verbonden controllers worden losgekoppeld. Doorgaan?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Bevestigen...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Downloaden *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Installeren...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Niet toegewezen</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Herstellen</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>*Profile name* kan niet worden hersteld.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Profiel verwijderen?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Scancodes van het toetsenbord gebruiken in de macro</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Kalibratie van stuuremulatie</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Muisfunctie in- en uitschakelen toestaan met PS + touchpadklik.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Weer inschakelen met PS + touchpad</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Tik en houd vast om te slepen, bij enkele tikken is er een lichte vertraging</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Het best als de rechterkant als muis wordt gebruikt</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Er bestaat al een actie met deze naam</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>Controllers</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Stoppen</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>Starten</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>Gyroscoop</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>XInput-controle</value>
+  </data>
+  <data name="ControlPanel" xml:space="preserve">
+    <value>Configuratiescherm</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Wijzigingen</value>
+  </data>
+  <data name="Accel" xml:space="preserve">
+    <value>Versnelling</value>
+  </data>
+  <data name="Rumble" xml:space="preserve">
+    <value>Trilling</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Activering</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Draaidrempel</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Draaitijd, s</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Kleinste hoek, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Draaikalibratie</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Kies waarmee het nieuwe profiel begint</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — niet automatisch stoppen</value>
+  </data>
+  <data name="AddSteamGames" xml:space="preserve">
+    <value>Steam-games toevoegen</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Starten met Windows</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Geminimaliseerd starten</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Minimaliseren bij sluiten</value>
+  </data>
+  <data name="WarningsOnly" xml:space="preserve">
+    <value>Alleen waarschuwingen</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Aangepaste exe-naam</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Bij het starten op updates controleren</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analoog + knoppen</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Accuraat: lijkt meer op DualShock 4 en Xbox 360, aanbevolen. Verouderd: voor oude firmware</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Licht en trilling naar de controller sturen. Zet uit als de controller dit niet ondersteunt</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Ook de algemene trilsterkte toepassen</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Liever uit laten: de algemene sterkte en de eigen regeling van DualSense werken dan samen</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Programmamap</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Xbox-controllers ondersteunen</value>
+  </data>
+</root>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="DualGate.Pages.ProfilesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:s="using:DualGate.Services">
+
+    <Grid RowDefinitions="Auto,*" Padding="20">
+        <Grid ColumnDefinitions="*,Auto">
+            <TextBlock Text="{s:Loc Key=Profiles}" Style="{StaticResource PageTitleStyle}" />
+            <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8" VerticalAlignment="Top" Margin="0,-4,0,0">
+                <Button Style="{StaticResource IconButtonStyle}" Click="OnNew"
+                        ToolTipService.ToolTip="{s:Loc Key=New}" AutomationProperties.Name="{s:Loc Key=New}">
+                    <FontIcon Glyph="&#xE710;" FontSize="16" />
+                </Button>
+                <Button Style="{StaticResource IconButtonStyle}" Click="OnEdit"
+                        IsEnabled="{x:Bind HasSelection(List.SelectedItem), Mode=OneWay}"
+                        ToolTipService.ToolTip="{s:Loc Key=Edit}" AutomationProperties.Name="{s:Loc Key=Edit}">
+                    <FontIcon Glyph="&#xE70F;" FontSize="16" />
+                </Button>
+                <Button Style="{StaticResource IconButtonStyle}" Click="OnRename"
+                        IsEnabled="{x:Bind CanRename(List.SelectedItem), Mode=OneWay}"
+                        ToolTipService.ToolTip="{s:Loc Key=RenameProfile}" AutomationProperties.Name="{s:Loc Key=RenameProfile}">
+                    <FontIcon Glyph="&#xE8AC;" FontSize="16" />
+                </Button>
+                <Button Style="{StaticResource IconButtonStyle}" Click="OnDuplicate"
+                        IsEnabled="{x:Bind HasSelection(List.SelectedItem), Mode=OneWay}"
+                        ToolTipService.ToolTip="{s:Loc Key=Duplicate}" AutomationProperties.Name="{s:Loc Key=Duplicate}">
+                    <FontIcon Glyph="&#xE8C8;" FontSize="16" />
+                </Button>
+                <Button Style="{StaticResource IconButtonStyle}" Click="OnDelete"
+                        IsEnabled="{x:Bind HasSelection(List.SelectedItem), Mode=OneWay}"
+                        ToolTipService.ToolTip="{s:Loc Key=Delete}" AutomationProperties.Name="{s:Loc Key=Delete}">
+                    <FontIcon Glyph="&#xE74D;" FontSize="16" />
+                </Button>
+                <Button Style="{StaticResource IconButtonStyle}" Click="OnImport"
+                        ToolTipService.ToolTip="{s:Loc Key=Import}" AutomationProperties.Name="{s:Loc Key=Import}">
+                    <FontIcon Glyph="&#xE8B5;" FontSize="16" />
+                </Button>
+                <Button Style="{StaticResource IconButtonStyle}" Click="OnExport"
+                        IsEnabled="{x:Bind HasSelection(List.SelectedItem), Mode=OneWay}"
+                        ToolTipService.ToolTip="{s:Loc Key=Export}" AutomationProperties.Name="{s:Loc Key=Export}">
+                    <FontIcon Glyph="&#xEDE1;" FontSize="16" />
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <Border Grid.Row="1" Style="{StaticResource CardStyle}" Padding="4">
+            <Grid>
+                <ListView x:Name="List" SelectionMode="Single" DoubleTapped="OnDoubleTapped">
+                    <ListView.ItemTemplate>
+                        <DataTemplate x:DataType="x:String">
+                            <StackPanel Orientation="Horizontal" Spacing="12">
+                                <FontIcon Glyph="&#xE77B;" FontSize="16" />
+                                <TextBlock Text="{x:Bind}" TextTrimming="CharacterEllipsis" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <TextBlock x:Name="EmptyText" Text="{s:Loc Key=Ui.ProfilesEmpty}"
+                           Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

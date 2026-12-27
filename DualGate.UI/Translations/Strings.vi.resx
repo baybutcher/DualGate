@@ -1,0 +1,2575 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Giới thiệu</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Phiên bản {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Tác giả và thành phần</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Phím tắt</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Bấm bên trái bàn di — chạm trái
+Bấm bên phải bàn di — chạm phải
+Bấm bằng hai ngón — đa điểm
+Bấm phần trên — chạm trên
+PS + Options hoặc giữ PS 10 giây — ngắt tay cầm (chỉ Bluetooth)
+Chạm bàn di + PS — tắt di chuyển chuột (vẫn bấm được)
+Bấm góc dưới bên phải — chuột phải
+Hai ngón lên/xuống* — cuộn
+Chạm và giữ* — kéo bằng nút trái
+Vuốt hai ngón sang trái hoặc phải* — đổi hồ sơ
+
+* Nếu đã bật</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Cấp phép theo GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Mã nguồn</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Ứng dụng</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Chưa thêm chương trình nào</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Khi chạy cùng Windows, chỉ hiện biểu tượng ở khay hệ thống, không mở cửa sổ</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Nút đóng ẩn cửa sổ xuống khay hệ thống</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Kết nối tay cầm qua USB hoặc Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Tay cầm</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Ngắt tay cầm</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Thoát</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Màu dải đèn</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Không đọc được cài đặt: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Nhật ký trống</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Đã lưu nhật ký: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Thu nhỏ xuống khay</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Ngưỡng, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Mở</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Mở thư mục chương trình</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Trên bình thường</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Cao</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Bình thường</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Bình thường</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Bình thường</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Thời gian thực</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Không tìm thấy hồ sơ</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Loại khe</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Chọn chương trình để chỉnh sửa</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Trống</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Tất cả màn hình</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Cập nhật</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Địa chỉ</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Ngắt Bluetooth khi cắm USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Vuốt hai ngón sang trái hoặc phải</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Về hỗ trợ tay cầm ảo</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Có</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Xong</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Để sau</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Bật</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Tay cầm</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Tay cầm hiện đã được ẩn qua HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>Không thay đổi được danh sách HidHide. Hãy đóng cửa sổ của nó và kết nối lại tay cầm</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Trình điều khiển</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Không tìm thấy trình điều khiển tay cầm ảo. Hãy cài usbip-win2 hoặc ViGEmBus để mở các thẻ khác.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Chưa cài trình điều khiển tay cầm ảo. Tay cầm ảo sẽ không hoạt động</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Không đăng ký được thông báo thiết bị</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Không đăng ký được thông báo nguồn điện</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Khởi động lại DualGate để áp dụng thay đổi</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Không tìm thấy thư mục: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Đã có phiên bản {0}</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Mở trang phát hành</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Lưu cài đặt và hồ sơ ở đâu?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Tìm thấy cài đặt cả bên cạnh chương trình và trong AppData. Hãy chọn bộ cần dùng.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Xbox 360 và DualShock 4 ảo</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Ẩn tay cầm thật khỏi trò chơi để không bị nhân đôi thao tác</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Bàn phím và chuột ảo cho trò chơi bỏ qua giả lập thông thường</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Đã cài</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Chưa cài</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Cài lại</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Dịch vụ đang dừng</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Hãy khởi động dịch vụ để thấy tay cầm</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Có thể đổi khe khi dịch vụ đang chạy</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Loại thiết bị</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Tùy chọn tay cầm</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Kết nối tay cầm để thay đổi tùy chọn</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Riêng</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Ghép</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Trái</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Phải</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Nhiều tay cầm</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Phần trăm pin</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Nhịp sáng</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Nhịp sáng</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Tên có ký tự không hợp lệ</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Tên này đã được dùng</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Mẫu</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Hồ sơ mới</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Hành động cho {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Chọn hành động</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Bấm bàn di</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Chuột</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Chuột</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Chuột tuyệt đối</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Phím khác</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Nhấn một phím…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Di chuyển lên</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Di chuyển xuống</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Di chuyển sang trái</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Di chuyển sang phải</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Nút trái</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Nút giữa</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Nút phải</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>Nút 4</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>Nút 5</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Lăn lên</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Lăn xuống</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Độ nhạy</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Độ nhạy</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Macro</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Macro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Ghi</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Ghi trước “{0}”</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Dừng ghi</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Nhấn phím, nút chuột trên vùng này hoặc nút tay cầm</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Chuyển giữa các chương trình</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Từ tệp…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Dừng rung</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Khôi phục màu dải đèn</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Chưa ghi bước nào</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Sửa bước</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Xóa bước</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Chờ, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Thời lượng, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Khi nhấn</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Khi thả</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Giữ, giây</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Đối số</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Màu ở 0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Màu ở 100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Nhập tên</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Chọn ít nhất một nút kích hoạt</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Ghi macro</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Chọn chương trình có sẵn</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Chọn hồ sơ</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Chọn phím</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Chọn nút để hoàn lại</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Chọn cách hiện mức pin</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Các màu phải khác nhau</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Không có hành động đặc biệt</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Xóa “{0}”? Hành động này sẽ biến mất khỏi mọi hồ sơ.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Luôn xuất tối đa</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Đảo ngược</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Đảo X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Đảo Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Độ tròn</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Điểm đường cong</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Mở trình sửa đường cong</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Ngưỡng bật lại</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Khi pin yếu</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Nhấp nháy</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Bắt đầu từ mức pin, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Màu nhấp nháy</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>đang sạc</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Khi đang sạc</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Cầu vồng</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Màu khi sạc</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Màu theo mức pin</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Trọn vòng, giây</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Độ đậm cầu vồng, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Bù rung tay</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Chạm hai lần</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Góc dưới phải làm nút chuột phải</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Chuyển lần bấm cho trò chơi</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Tắt lúc khởi động</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Xoay, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Ngưỡng tối thiểu</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Bi xoay</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Ma sát</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Tắt đảo ngược khi giữ</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Chế độ nút bàn di</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Bấm</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Chạm</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Thả</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Thời lượng chạm, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Độ nhạy cuộn</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Vuốt lên</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Vuốt xuống</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Vuốt sang trái</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Vuốt sang phải</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Nghiêng lên</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Nghiêng xuống</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Nghiêng sang trái</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Nghiêng sang phải</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Cần xuất ra</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Cần trái</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Cần phải</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Trục của cần</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Cả hai</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Ngang</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Dọc</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>X tối thiểu, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Y tối thiểu, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Tỷ lệ dọc, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Đầu ra tối đa, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Giới hạn đầu ra tối đa</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Làm mượt</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Cách làm mượt</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>Bộ lọc 1€</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Trung bình có trọng số</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Tần số cắt, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Thấp hơn thì ổn định hơn khi đứng yên, nhưng chuyển động hơi trễ</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Loại bỏ rung nhỏ của con quay và gia tốc kế</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Phản hồi với chuyển động nhanh</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Cao hơn thì giảm độ trễ khi chuyển động nhanh, nhưng rung nhiều hơn</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Trọng số làm mượt</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Vùng tối đa X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Vùng tối đa Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Về giữa khi thả</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Nút bật</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Luôn bật</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Nút bật con quay</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Điều kiện</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Nhấn tất cả</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Nhấn bất kỳ nút nào</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Vô lăng</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Phạm vi vô lăng, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Hiệu chỉnh</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Hiệu chỉnh con quay</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Đặt tay cầm trên mặt phẳng trước khi hiệu chỉnh</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Chuyển động ngang</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Xoay</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Nghiêng sang bên</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Vùng chết X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Vùng chết Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Độ trễ, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Chống nhấn kép, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Độ mạnh rung, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>Công suất rung DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Chọn nút bằng cách nhấn trên tay cầm</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Độ lệch chuột, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Tỷ lệ dọc của chuột, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/giây, độ lệch {1:0.##} px/giây</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Thời gian không hoạt động, phút</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Không khởi chạy</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Chưa đặt</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Kết nối tay cầm và mở trình sửa từ thẻ của nó trong mục Tay cầm</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Đẩy cần rồi thả ra. Khi cần dừng, nhấn Lưu: ứng dụng ghi nhớ độ lệch so với tâm và trừ đi.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Độ trôi phát hiện: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Các nút và cài đặt hiện tại của hồ sơ sẽ bị thay thế</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Đã đảo</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Xoay 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Xoay -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Nút điều hướng</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Nút hành động</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Phím mũi tên</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} lên</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} xuống</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} trái</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} phải</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>{0} phải</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Mũi tên</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Nút tay cầm</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Bấm vào một phần để gán hành động. Bấm chuột phải để chọn bộ có sẵn</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Phím đã gán</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Bấm đúp để thay đổi</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Gán…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: tất cả cùng lúc</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Đóng trình sửa mà không lưu?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Con quay</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Gia tốc kế</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Đang hiệu chỉnh con quay…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Tay cầm chưa kết nối hoặc dịch vụ đang dừng</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Hồ sơ trống</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Bàn di bên trái</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Bàn di bên phải</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Bàn di, hai ngón</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Bàn di, phần trên</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Bắt đầu chạm</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Kết thúc chạm</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} hết cỡ</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>Nhấn {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: vòng ngoài</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Ngón tay trên bàn di</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Hai ngón trên bàn di</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Bàn phím</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Di chuyển chuột</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Chờ {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Hành động</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Hành động đặc biệt</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Chương trình</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Phím</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Đã tắt</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Chỉ một nấc</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Cò nhẹ</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Cò nhẹ</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Bắn từ hông</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Bắn từ hông, một nấc</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Nhấn hết cỡ</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Độ trễ {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Chỉ dành cho DualShock 3 không có con quay đầy đủ. Chuyển tay cầm ảo sang DualShock 4 và khởi động lại dịch vụ sau khi lưu</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Tên hồ sơ</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Hành động đặc biệt</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Nhẹ</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Tạo</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Tạo</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Tạo</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>Không lưu được {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Tối đa</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Dừng rung sau, giây</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Chuột điều khiển bằng nút và cần</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Độ sáng</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Cố định: tay cầm ảo vẫn còn khi đổi hồ sơ hoặc ngắt tay cầm. Động: tay cầm ảo bị gỡ.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Số người chơi (1–4) mà trò chơi thấy ở Xbox 360 ảo. DualShock 4 không có số này</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Kiểm tra tay cầm</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Tay cầm chơi game</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Tay cầm chơi game</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Độ trôi</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Độ trễ cao hơn bình thường</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Nhấn nút và đẩy cần</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Đang nhấn: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Hệ thống nhìn thấy</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Mọi tay cầm trong Windows. Tay cầm bị ẩn trong HidHide chỉ hiện với chương trình được phép ở đó.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Không có tay cầm nào trong hệ thống</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Làm mới</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Đã ẩn</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Trò chơi thấy được</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Không rõ: HidHide đang bận</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Đặt tay cầm trên mặt phẳng và đừng chạm vào cần. Bài kiểm tra ghi lại vị trí nghỉ của cần trong 10 giây.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Bắt đầu kiểm tra độ trôi</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Kiểm tra lại</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Đang đo… còn {0} giây. Đừng chạm vào cần.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Độ trôi trung bình</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Độ trôi lớn nhất</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Độ rung</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Điểm xa nhất</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Không trôi</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Cần trở về tâm.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Trôi nhẹ</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Điều này hay gặp. Vùng chết vài phần trăm sẽ che được.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Trôi rõ rệt</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Nhân vật có thể tự di chuyển. Hãy tăng vùng chết trong hồ sơ hoặc hiệu chỉnh cần.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Trôi mạnh</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Cần lệch xa tâm. Có thể cần vệ sinh hoặc thay thế.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Cần đã di chuyển</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Kết quả không chính xác. Hãy kiểm tra lại mà không chạm vào cần.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Mô-tơ trái</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Rung mạnh và chậm</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Cảm nhận tay nắm trái: mô-tơ này rung chậm và sâu.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Mô-tơ phải</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Rung yếu và nhanh</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Cảm nhận tay nắm phải: mô-tơ này rung nhỏ và nhanh.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Bấm vào mô-tơ để cảm nhận riêng, hoặc nhấn cò ghi trên đó.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Yếu</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Lạch cạch</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Không hoạt động</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Cả hai mô-tơ đều hoạt động.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Xong. Kết quả hiện trên thẻ mô-tơ.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Bắt đầu kiểm tra</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Mô-tơ {0} / {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Đang rung</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Bạn cảm thấy gì?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Lặp lại</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Rung rõ ràng</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Hầu như không cảm thấy</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Lạch cạch hoặc cọ xát</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Không có gì</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Bạn có thể trả lời bằng nút tay cầm.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Chế độ</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Chế độ</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Đổi chế độ</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Đều</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Rung đều ở độ mạnh đã chọn.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Xung</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Từng nhịp rung ngắn liên tiếp.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Nhịp tim</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Hai nhịp ngắn rồi nghỉ.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Tăng dần</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Tăng từ không đến độ mạnh đã chọn: cho biết khi nào mô-tơ bắt đầu quay hoặc lạch cạch.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Trái và phải</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Hai mô-tơ chạy luân phiên.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Va chạm</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Một cú mạnh rồi tắt nhanh.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Bật rung</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Tắt rung</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Có thể kéo thanh trượt trong khi rung. Tự dừng sau 30 giây. L2 và R2 điều khiển mô-tơ của mình: nhấn càng mạnh, rung càng mạnh.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Rung nhẹ</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Rung vừa</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Rung mạnh</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Diện tích đã chạm</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Ngón tay (hiện tại / tối đa)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Số lần bấm</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Căn thẳng</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Lấy hướng hiện tại làm hướng thẳng</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Nghiêng và xoay tay cầm: mô hình sẽ lặp lại chuyển động của bạn.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Tay cầm đang nằm yên. Con quay báo {0:0.0} °/s, điều này bình thường.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Tay cầm đang nằm yên nhưng con quay báo {0:0.0} °/s. Hãy hiệu chỉnh.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Tay cầm không gửi dữ liệu chuyển động.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Đặt tay cầm xuống vài giây: con quay sẽ tự hiệu chỉnh.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Ngẩng cúi</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Xoay ngang</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Lắc nghiêng</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Trái-phải (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Lên-xuống (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Trước-sau (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Tổng</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Tay cầm hiển thị</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>DualSense / Edge ảo và loại khác. Cần khởi động lại máy</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Đang gỡ…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Gỡ {0}? Trình gỡ cài đặt riêng của nó sẽ mở ra. Sau đó có thể cần khởi động lại Windows.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows không có trình gỡ cài đặt cho {0}: mục này có thể đã mất khi cập nhật hệ thống. Nhấn “Cài lại”, rồi “Gỡ cài đặt”.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Tự động: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Trình điều khiển tay cầm ảo</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Trình điều khiển Xbox 360 và DS4 ảo. Đang dùng: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Micrô</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Lẫy trái</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Lẫy phải</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Cần trình điều khiển usbip-win2. Nếu không có, Xbox 360 hoặc DualShock 4 sẽ được dùng thay</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Phản hồi xúc giác</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Cò thích ứng</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Chỉ DualSense và DualSense Edge có cò thích ứng. Trên tay cầm khác, các cài đặt này không có tác dụng</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Trò chơi chỉ gửi hiệu ứng cò cho DualSense. Để nhận, hãy chọn DualSense ảo trong hồ sơ. Hiệu ứng của hồ sơ dùng được với mọi tay cầm ảo</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Hiệu ứng từ trò chơi</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Trò chơi gửi khi hồ sơ dùng DualSense ảo</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Khi cả trò chơi và hồ sơ đều đặt hiệu ứng</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Ưu tiên trò chơi</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Ưu tiên hồ sơ</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Cò rung theo trò chơi</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Chỉ R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Chỉ L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Cò rung cùng tay nắm với độ mạnh của mô-tơ mạnh hơn. Trong lúc đó, hiệu ứng riêng của cò bị thay thế</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Cả hai cò</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Hiệu ứng có sẵn</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Chưa chọn</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Vũ khí thường</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Lực cản mềm</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Lực cản cứng</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Súng ngắn</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Súng trường</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Súng máy</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Súng máy</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Mặt đường</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Hiệu ứng</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Không hiệu ứng</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Không hiệu ứng</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Lực cản</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Lực cản</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Vũ khí</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Vũ khí</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Tăng dần</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Cung</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Cung</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Lấy từ trò chơi</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Độ mạnh, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Kết thúc</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Bắt đầu thử</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Dừng thử</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Cò tay cầm nhận hiệu ứng trong bảng ngay cả khi hồ sơ không được dùng. Trong lúc đó, nút và cò không làm gì khác</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Độ mạnh (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Độ mạnh cuối (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Độ giật (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Tần số, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Tạo hiệu ứng trong trò chơi rồi nhấn nút</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Lấy hiệu ứng gần nhất của trò chơi</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Trò chơi chưa gửi hiệu ứng nào. Hồ sơ phải dùng DualSense ảo</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>Rung HD qua âm thanh</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Trò chơi gửi dưới dạng âm thanh. DualSense phát trực tiếp, tay cầm khác dùng mô-tơ thường</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Làm dịu rung thường</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense phát hai âm thay vì mô phỏng mô-tơ</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Độ mạnh rung dịu, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Rung từ âm thanh</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Tay cầm rung theo âm trầm: tiếng nổ, động cơ, nhạc. Dùng được với mọi tay cầm</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Nguồn nghe</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Tất cả chương trình</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Cửa sổ đang dùng</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Cửa sổ toàn màn hình</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Ít thì thành từng cú riêng, nhiều thì ầm ầm liên tục</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Khi chính trò chơi đang rung</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Im lặng</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Cộng thêm</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Thay thế</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Tiếng ù đều</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Âm trầm</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Tăng cường cú đánh, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Mọi âm thanh</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Chỉ cú đánh</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Tần số đến, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Độ mượt, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Ngưỡng im lặng, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Từ trò chơi</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Từ âm thanh</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Mô-tơ</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Để xem hiệu ứng của trò chơi, hãy chọn DualSense ảo trong hồ sơ</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Phi ngựa</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Rung</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Hiệu ứng khác</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Chưa đặt</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Do trò chơi đặt</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Do hồ sơ đặt</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Theo rung của trò chơi</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Hỗ trợ tự bật khi bạn kết nối tay cầm lần đầu. Hãy tắt nếu tay cầm do chương trình khác như Steam quản lý</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Cài đặt nâng cao</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Thư mục trò chơi bổ sung. Không cần nó vẫn tìm thấy thư viện Steam</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Màn hình mà con trỏ di chuyển. Chỉ có tác dụng khi bàn di trong hồ sơ ở chế độ chuột tuyệt đối hoặc hành động này được gán cho cần hay nút</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>chính</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC là giao thức mạng của phần mềm âm nhạc và sân khấu. Nó cho phép chương trình khác nhấn nút tay cầm và nhận thao tác</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Gửi con quay và nút đến chương trình hỗ trợ DSU (Cemuhook): trình giả lập Cemu, Dolphin và Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>Mod trò chơi DSX</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Mod cho ứng dụng DSX điều khiển cò và đèn. Cò cần DualSense, màu đèn cũng đổi trên DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Nhận lệnh từ mod</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Giống như trong mod, thường là 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Sẵn sàng tại 127.0.0.1, cổng {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Cổng {0} đang do chương trình khác dùng, ví dụ DSX hoặc bản khác của DS4Windows. Hãy đóng nó hoặc chọn số khác</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Do mod đặt</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Tay cầm này luôn bắt đầu với hồ sơ đã chọn, kể cả khi kết nối thứ hai hoặc sau tay cầm khác</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Ẩn tay cầm</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Trò chơi chỉ thấy tay cầm ảo nên thao tác không bị nhân đôi</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Tay cầm giả lập</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Tay cầm mà trò chơi thấy. Lưu trong hồ sơ</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Không giả lập</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Đèn riêng</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Màu chỉ dành cho tay cầm này thay cho màu trong hồ sơ</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Sửa hồ sơ</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Đỏ</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Lục</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Lam</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Màu có sẵn</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Chọn chương trình cần hồ sơ riêng</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Thêm</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Không tìm thấy chương trình mới</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows không cho đọc các thư mục này, chương trình trong đó đã bị bỏ qua:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Ẩn</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Thêm chương trình đã ghim vào Bắt đầu</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Nhấn các nút trên tay cầm…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Hãy kết nối tay cầm và khởi động dịch vụ trước.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Nút đưa về hồ sơ trước</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Nút thả phím</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Hồ sơ chỉ hoạt động khi giữ các nút</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Cho vô lăng ở mục Con quay: giữa, 90° trái và phải</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Đặt tay cầm trên mặt phẳng: độ trôi được đo lại</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Chưa ghi</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Cho trò chơi bỏ qua thao tác phím thông thường</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Macro bắt đầu khi thả các nút kích hoạt</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Macro có cùng nút chạy lần lượt, không chạy cùng lúc</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Phím mà macro để ở trạng thái nhấn vẫn được giữ sau khi kết thúc</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Khi còn giữ các nút kích hoạt, macro bắt đầu lại</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Sửa</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Chạy macro</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Dừng macro</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Chuyển sang đúng cửa sổ: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Liên kết</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Cần</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Cò</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Tìm</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Lấy</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Độ mạnh theo hành trình cò</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: trái / phải</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: trước / sau</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Dùng</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Loại đường cong</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Đảo vòng ngoài</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Tăng tốc chuột khi di chuyển nhanh</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Thời gian chậm dần, giây</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Ngang</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Dọc</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Cả hai trục</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Chuyển động nào của tay cầm thực hiện</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Tắt: nút tạm dừng con quay</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Bật bằng một lần nhấn</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Nhấn lần nữa để tắt. Không cần giữ nút</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Nghiêng tay cầm để xoay vô lăng. Chọn trục xuất ra</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Hiệu chỉnh vô lăng</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Chuyển động chậm bị bỏ qua</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Làm dịu chuyển động nhỏ để tay run không ảnh hưởng</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Tốc độ khi cần bắt đầu di chuyển</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Tốc độ khi cần nghiêng hết cỡ</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Độ nghiêng nhỏ nhất để vượt vùng chết của trò chơi</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Chuyển động chậm hơn không tính là vuốt</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Nếu giả lập DualShock 4 hoặc DualSense</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Chạm nhanh để nhấn nút chuột trái</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Cần không trở về ngay khi nhấc ngón tay</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Phần bàn di ứng với toàn màn hình</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Không đổi</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Màu thay đổi tuần hoàn</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Hữu ích khi nút mòn bị nhấn hai lần</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Áp dụng sau khi lưu</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Khởi chạy chương trình</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Cùng với hồ sơ này</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>Rung DualSense</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Tay cầm mà trò chơi thấy. Áp dụng sau khi lưu</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Điều chỉnh ngay trong tay cầm</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Màu đổi dần khi pin cạn. Nếu bật cầu vồng, màu của nó nhạt dần</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Thay đổi hồ sơ và có hiệu lực ngay</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Thử mô-tơ</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Đến khi nhấn lần nữa hoặc hết thời gian bên dưới. Cần có tay cầm</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Mạnh</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Yếu</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Cò của tay cầm ảo</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Không có phím bổ trợ</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — hiện là {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Con trỏ di chuyển khi còn giữ nút hoặc cần</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Vị trí trên màn hình</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>Con trỏ theo vị trí của cần</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Rung khi giữ nút</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Mô-tơ mạnh, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Mô-tơ yếu, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Thử</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Cần có tay cầm đã kết nối</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Rung</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Màu khác khi giữ nút</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Nhấp nháy</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — sáng liên tục</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Macro dải đèn</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Một lần nhấn phát lần lượt các màu đã ghi</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Đổi độ nhạy chuột</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Cho con trỏ điều khiển bằng nút và cần, khi giữ nút này</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Thay đổi</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Bạn đang sửa hành động thường. Để thêm hành động thứ hai, hãy chọn phím bổ trợ: khi giữ phím đó, hành động thứ hai thay cho hành động thường.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>Bạn đang sửa hành động cho {0}. Để xóa, nhấn “Mặc định”, rồi “Lưu”.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Thêm màu</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>Trình cấu hình HidHide</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>Tay cầm giả lập</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>Thay đổi có hiệu lực khi kết nối thiết bị</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = theo chiều kim đồng hồ. - = ngược chiều.
+
+Sửa hướng cần nếu ngón cái hơi lệch khi đẩy. Ví dụ, khi đẩy lên, ngón cái có thể lệch sang phải. Giá trị là độ hiệu chỉnh, từ -180 đến 180. Mặc định là 0.</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>Tần số thăm dò DS4 qua BT</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>Chính xác</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Kiểu cũ</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Chính xác: gần với DualShock 4 và Xbox 360 hơn, khuyên dùng. Kiểu cũ: cho firmware cũ</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>Có màu</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>Ngắt Bluetooth khi dừng</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>Động</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Biểu tượng</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>Thu nhỏ xuống thanh tác vụ</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>Thu nhỏ xuống thanh tác vụ thay vì khay hệ thống</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Khe ảo</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Cố định</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Kết nối</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>Hiện thông báo gỡ lỗi của hồ sơ tự động</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>Vuốt bàn di để đổi hồ sơ</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Ngắt</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>Điều khiển và theo dõi từ ngoài qua OSC</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>Hỗ trợ tay cầm DS4</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>Hỗ trợ tay cầm DualSense</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Tay cầm nhái</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>Tùy chọn thiết bị</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>Công cụ</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Chạy với quyền</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>Tiếp tục sau khi ngủ</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>Hỗ trợ tay cầm DS3</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Hiện việc đổi hồ sơ bằng</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>Nhật ký + thông báo</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>Thông báo</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Sáng</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Chỉ analog</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Chỉ nút</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analog + nút</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Vùng chết</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Vùng tối đa</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Bù vùng chết</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Theo trục</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Điều khiển</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Bậc ba</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Hình dạng vùng chết</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Bậc ba chậm dần</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Bậc hai chậm dần</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Tăng độ chính xác</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Tuyến tính</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Đầu ra tối đa</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Đường cong đầu ra</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Chế độ đầu ra</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Bậc hai</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Hướng tâm</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Cần vuông</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Tỷ lệ dọc</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Chống bật cần</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Thời gian chống bật</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Bàn di</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Chỉ hoạt động với ViGEmBus 1.17.333.0 trở lên</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Chuột tuyệt đối</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Tùy chọn chuột tuyệt đối</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Bán kính trong</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Ghi macro</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Chọn phím bổ trợ</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Bật đèn Home</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Con quay của cặp lấy từ</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Chế độ ghép</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Chế độ đèn Mute</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Chế độ đèn người chơi</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Vuốt theo hướng</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Cho phép bật tắt bàn di</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Bổ sung</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>Hết cỡ</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Bộ lọc nhiễu</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Điều khiển (gia tốc kế)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Mạnh</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Chiều cao</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Độ trễ bắn từ hông</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Ngắt khi không hoạt động</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Dải đèn</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Liên kết hồ sơ với tay cầm</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Màn hình của chuột tuyệt đối</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Bật máy chủ</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Hành trình lớn nhất</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Hệ số nhỏ nhất</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Hành trình nhỏ nhất</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Tăng tốc chuột</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Cần làm chuột</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Độ nhạy chuột</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Hệ số</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Hành động vòng ngoài</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Ngưỡng vòng ngoài</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Trực tiếp</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Cổng</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Thêm rung</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Đổi màu dải đèn</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>Nút chuột 5</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>Nút chuột 4</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Chèn khoảng chờ</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Tải mẫu</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Macro</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Phát một lần</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Ghi độ trễ</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Lặp lại khi giữ</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Lưu mẫu</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Dùng bàn phím/chuột + tay cầm 1 để ghi</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Xoay</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Mã quét</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Hồ sơ đã chọn</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Với phím bổ trợ</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Về giữa</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Thử mô-tơ mạnh</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Thử mô-tơ yếu</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Bật/tắt</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Cò hai nấc</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>Máy chủ UDP</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Chưa gán</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Dùng làm mượt</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Chiều rộng</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>Tâm X</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Tâm Y</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Đang bật</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Hiện tại</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Đầu vào số</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput số</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Tay cầm đầu ra</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Yêu cầu</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Thư mục chương trình</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Cài đặt Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Kiểm tra pin</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Ngắt Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Nhấn hai lần</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Giữ</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Giữ trạng thái phím</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Khởi chạy chương trình</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Tải hồ sơ</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Đã ghi macro</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Nút nhiều hành động</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>nhấn nút hoàn lại</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Nhấn/bật tắt phím</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>thả nút hoàn lại</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Lặp lại khi giữ</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Chạy khi thả nút kích hoạt</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Chọn hành động-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Hiệu chỉnh vô lăng con quay</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Chạy lần lượt</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Nhấn một lần</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Hoàn lại khi thả nút kích hoạt</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Tắt phím bằng</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>dải đèn</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>thông báo</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Tùy chỉnh</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Hỗ trợ tay cầm ảo</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Hỗ trợ nâng cao</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[THỬ NGHIỆM] Mô phỏng con quay DS3</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Hiệu chỉnh cần</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>Độ lệch trục X</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Độ lệch trục Y</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Tự động hiệu chỉnh lại cần</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Mức ưu tiên tiến trình</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Mức ưu tiên thời gian thực cần chạy ứng dụng bằng quyền quản trị viên.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Báo khi đổi hồ sơ</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Hiệu chỉnh con quay</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Hủy macro hiện tại</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Macro này có dừng macro đang chạy hay không</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Xuất hành động</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Đổi chỗ mô-tơ</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Mọi tay cầm đang kết nối sẽ bị ngắt. Tiếp tục?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Xác nhận...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Đang tải xuống *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Đang cài đặt...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Chưa gán</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Khôi phục</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>Không khôi phục được *Profile name*.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Xóa hồ sơ?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Dùng mã quét bàn phím trong macro</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Hiệu chỉnh giả lập vô lăng</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Cho phép bật tắt chức năng chuột bằng PS + bấm bàn di.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Bật lại bằng PS + bàn di</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Chạm và giữ để kéo, chạm đơn sẽ hơi trễ</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Tốt nhất khi dùng bên phải làm chuột</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Đã có hành động với tên này</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Không có</value>
+  </data>
+  <data name="Path" xml:space="preserve">
+    <value>Đường dẫn</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>Con quay</value>
+  </data>
+  <data name="AutoProfiles" xml:space="preserve">
+    <value>Hồ sơ tự động</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Gỡ bỏ</value>
+  </data>
+  <data name="NoControllersConnected" xml:space="preserve">
+    <value>Chưa kết nối tay cầm (tối đa {0})</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>Kiểm tra XInput</value>
+  </data>
+  <data name="ProfileFolder" xml:space="preserve">
+    <value>Thư mục hồ sơ</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Kiểm tra cập nhật</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Nhật ký thay đổi</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>Nhập</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Xóa sạch</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Kích hoạt</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Ngưỡng xoay</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Thời gian xoay, giây</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Góc nhỏ nhất, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Hiệu chỉnh xoay</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Chọn điểm bắt đầu cho hồ sơ mới</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Mô tả</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Gửi đèn và rung đến tay cầm. Hãy tắt nếu tay cầm không hỗ trợ</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Gửi dữ liệu đến tay cầm</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — không tự dừng</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Duyệt</value>
+  </data>
+  <data name="AddSteamGames" xml:space="preserve">
+    <value>Thêm trò chơi Steam</value>
+  </data>
+  <data name="BrowseOtherPrograms" xml:space="preserve">
+    <value>Chọn chương trình khác</value>
+  </data>
+  <data name="HideUnchecked" xml:space="preserve">
+    <value>Ẩn mục không chọn</value>
+  </data>
+  <data name="AutoProfPathTip" xml:space="preserve">
+    <value>Đường dẫn tiến trình. ^ABC — khớp ở đầu, ABC$ — ở cuối, *ABC — có chứa</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>Tiêu đề cửa sổ</value>
+  </data>
+  <data name="AutoProfTitleTip" xml:space="preserve">
+    <value>Tiêu đề cửa sổ. ^ABC — khớp ở đầu, ABC$ — ở cuối, *ABC — có chứa</value>
+  </data>
+  <data name="Battery" xml:space="preserve">
+    <value>Pin</value>
+  </data>
+  <data name="NewProfile" xml:space="preserve">
+    <value>Hồ sơ mới</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Xuất</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Mới</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Chạy cùng Windows</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Khởi động thu nhỏ</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Thu nhỏ khi đóng</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Tên exe tùy chỉnh</value>
+  </data>
+  <data name="CustomExeNameInfo" xml:space="preserve">
+    <value>Một số trò chơi bỏ qua thao tác của DS4 nếu phát hiện DS4Windows.exe hoặc InputMapper.exe đang chạy. Có thể tránh bằng cách đổi tên DualGate.exe. Nếu nhập tên riêng ở đây, DS4Updater cũng cập nhật bản sao mang tên đó. Đừng ghi phần mở rộng.
+
+Ví dụ: whyme_DualGate</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Kiểm tra cập nhật khi khởi động</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Áp dụng cả độ mạnh rung chung</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Nên để tắt: độ mạnh chung và mức điều chỉnh riêng của DualSense sẽ cộng dồn</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Hỗ trợ tay cầm Xbox</value>
+  </data>
+</root>

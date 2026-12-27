@@ -1,0 +1,69 @@
+DualGate is a modified version of DS4Windows 3.9.9 (GPL-3.0):
+https://github.com/schmaldeo/DS4Windows
+
+This project includes the source code of some third party projects. This file
+will attempt to document some third party source code that is used in the
+DualGate source code and state the original source.
+
+Crc32 (Apache License 2.0, text in extras/licenses/Crc32.txt):
+https://github.com/dariogriffo/Crc32
+
+Font Awesome:
+https://fontawesome.com/license
+
+1€ Filter (C# version):
+http://cristal.univ-lille.fr/~casiez/1euro/OneEuroFilter.cs
+
+vJoyInterfaceCS (MIT):
+https://github.com/shauleiz/vJoy/tree/master/apps/common/vJoyInterfaceCS
+
+Fluent UI System Icons (battery icon, MIT):
+https://github.com/microsoft/fluentui-system-icons
+
+USB/IP server and USB descriptions of the virtual controllers (MIT):
+https://github.com/florinp93/ZerkSense5
+https://github.com/OpenStickCommunity/GP2040-CE
+
+Adaptive trigger effects, vibration from sound, detailed DualSense vibration, DSX
+mod support; the color picker follows the design of ZerkSense5
+(GPL-3.0 and MIT):
+https://github.com/hbashton/DS4Windows
+https://github.com/florinp93/ZerkSense5
+
+USB descriptions and protocols of the virtual Xbox One / Series and Switch 2 Pro
+controllers (GPL-3.0):
+https://github.com/Alia5/VIIPER
+https://github.com/hbashton/VIIPER
+
+DualShock 4 and DualSense pictures (artwork from dualsense-tester; the
+PlayStation logo is a trademark of Sony Interactive Entertainment):
+https://github.com/daidr/dualsense-tester
+
+The MIT License below applies to the MIT parts listed above:
+
+MIT License
+
+ZerkSense5: Copyright (c) 2026 florinp93
+GP2040-CE: Copyright (c) 2024 OpenStickCommunity (gp2040-ce.info)
+           Copyright (c) 2021 Jason Skuby (mytechtoybox.com)
+Fluent UI System Icons: Copyright (c) 2020 Microsoft Corporation
+vJoyInterfaceCS: Copyright (c) 2017 Shaul Eizikovich
+dualsense-tester: Copyright (c) 2023 Xuezhou Dai (daidr)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

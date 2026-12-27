@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="DualGate.Pages.TestPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:c="using:DualGate.Controls" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:s="using:DualGate.Services">
+
+    <Grid RowDefinitions="Auto,Auto,*" Padding="0,20,0,0">
+        <Grid ColumnDefinitions="Auto,*,Auto" Margin="20,0,20,0">
+            <TextBlock Text="{s:Loc Key=Ui.GamepadTest}" Style="{StaticResource PageTitleStyle}" Margin="0,-8,0,8" />
+            <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="12" VerticalAlignment="Top" Margin="0,-4,0,0">
+                <c:SteadyComboBox x:Name="DeviceBox" Width="150" Visibility="Collapsed" AutomationProperties.Name="{s:Loc Key=Controllers}" />
+                <ContentPresenter x:Name="ActionHost" />
+            </StackPanel>
+        </Grid>
+
+        <SelectorBar x:Name="Tabs" Grid.Row="1" Margin="8,0,20,12" SelectionChanged="OnTabChanged">
+            <SelectorBarItem Text="{s:Loc Key=Ui.TestButtons}"><SelectorBarItem.Icon><FontIcon Glyph="&#xE7FC;" /></SelectorBarItem.Icon></SelectorBarItem>
+            <SelectorBarItem Text="{s:Loc Key=Ui.TestDrift}" Icon="{c:PadIcon Name=Sticks, Size=20}" />
+            <SelectorBarItem Text="{s:Loc Key=Rumble}"><SelectorBarItem.Icon><FontIcon Glyph="&#xE877;" /></SelectorBarItem.Icon></SelectorBarItem>
+            <SelectorBarItem Text="{s:Loc Key=Ui.HxTab}" Icon="{c:PadIcon Name=Recoil, Size=20}" />
+            <SelectorBarItem Text="{s:Loc Key=Touchpad}"><SelectorBarItem.Icon><FontIcon Glyph="&#xEFA5;" /></SelectorBarItem.Icon></SelectorBarItem>
+            <SelectorBarItem Text="{s:Loc Key=Ui.Gyroscope}" Icon="{c:PadIcon Name=Gyro, Size=20}" />
+        </SelectorBar>
+
+        <Grid x:Name="Body" Grid.Row="2" Visibility="Collapsed" />
+
+        <StackPanel x:Name="EmptyState" Grid.Row="2" Visibility="Collapsed" VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="8" Margin="0,0,0,48">
+            <FontIcon Glyph="&#xE7FC;" FontSize="48" Foreground="{ThemeResource TextFillColorTertiaryBrush}" />
+            <TextBlock Text="{s:Loc Key=Ui.ReadingsHint}" Style="{StaticResource BodyStrongTextBlockStyle}" TextWrapping="Wrap" />
+        </StackPanel>
+    </Grid>
+</Page>

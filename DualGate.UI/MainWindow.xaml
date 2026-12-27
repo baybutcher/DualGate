@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="DualGate.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:c="using:DualGate.Controls"
+    Title="DualGate">
+
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <!-- Тексты меню задаются в коде: при смене языка они обновляются без пересоздания окна -->
+    <Grid x:Name="Root" RowDefinitions="Auto,*,Auto">
+        <TitleBar x:Name="AppTitleBar"
+                  Title="DualGate"
+                  IsPaneToggleButtonVisible="True"
+                  PaneToggleRequested="OnPaneToggle">
+            <TitleBar.IconSource>
+                <ImageIconSource ImageSource="ms-appx:///Assets/DualGate.ico" />
+            </TitleBar.IconSource>
+        </TitleBar>
+
+        <!-- Left: свёрнутая панель остаётся полоской иконок, развёрнутая показывает иконки с текстом -->
+        <NavigationView x:Name="Nav"
+                        Grid.Row="1"
+                        PaneDisplayMode="Left"
+                        OpenPaneLength="220"
+                        IsSettingsVisible="False"
+                        IsBackButtonVisible="Collapsed"
+                        IsPaneToggleButtonVisible="False"
+                        IsTitleBarAutoPaddingEnabled="False"
+                        SelectionChanged="OnNavigate">
+            <!-- При открытии панели WinUI сразу сужает вкладку до конечной ширины и сдвигает её, справа открывается
+                 фон окна. Подложка шире вкладки на разницу ширин панели (220 - 48), вкладка на столько же уже. -->
+            <NavigationView.Resources>
+                <Thickness x:Key="NavigationViewContentMargin">0,0,-172,0</Thickness>
+            </NavigationView.Resources>
+
+            <NavigationView.MenuItems>
+                <NavigationViewItem Tag="Controllers">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE7FC;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="Profiles">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE77B;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="AutoProfiles" Icon="{c:PadIcon Name=AutoProfile}">
+                </NavigationViewItem>
+                <NavigationViewItem Tag="OutputSlots" Icon="{c:PadIcon Name=VirtualPad}">
+                </NavigationViewItem>
+                <NavigationViewItem Tag="Ui.GamepadTest">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE9D9;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="Ui.SystemView">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE890;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="Log">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE9F9;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.MenuItems>
+            <NavigationView.FooterMenuItems>
+                <NavigationViewItem Tag="Ui.Drivers">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE950;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="Settings">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE713;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="Ui.About">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE946;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.FooterMenuItems>
+
+            <Frame x:Name="PageFrame" Margin="0,0,172,0" />
+        </NavigationView>
+
+        <!-- Редакторы занимают место вкладок вместе с боковым меню -->
+        <Grid x:Name="Overlay" Grid.Row="1" Visibility="Collapsed" />
+
+        <InfoBar x:Name="Notice"
+                 Grid.Row="1"
+                 MaxWidth="560"
+                 Margin="20"
+                 VerticalAlignment="Bottom"
+                 HorizontalAlignment="Center"
+                 Background="{ThemeResource SolidBackgroundFillColorTertiaryBrush}"
+                 Severity="Informational" />
+
+        <!-- Сюда уходит фокус поля ввода, когда щёлкают мимо него -->
+        <ContentControl x:Name="FocusSink" IsTabStop="False" UseSystemFocusVisuals="False" Width="0" Height="0" LostFocus="OnSinkLostFocus" />
+
+        <!-- Строка состояния: последнее сообщение журнала и запуск службы -->
+        <Grid Grid.Row="2"
+              ColumnDefinitions="*,Auto"
+              Padding="16"
+              BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+              BorderThickness="0,1,0,0">
+            <TextBlock x:Name="LastMessage"
+                       VerticalAlignment="Center"
+                       TextTrimming="CharacterEllipsis"
+                       Margin="0,0,16,0"
+                       Style="{StaticResource SecondaryTextStyle}" />
+            <Button x:Name="StartButton" Grid.Column="1" Style="{ThemeResource AccentButtonStyle}" MinWidth="120" Click="OnStartClick">
+                <TextBlock x:Name="StartText" />
+            </Button>
+        </Grid>
+    </Grid>
+</Window>

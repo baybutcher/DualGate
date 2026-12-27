@@ -1,0 +1,1869 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Authors and components</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Hotkeys</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Click left side of touchpad — Left Touch
+Click right side of touchpad — Right Touch
+Click touchpad with 2 fingers — Multitouch
+Click upper part of touchpad — Upper Touch
+PS + Options or hold PS for 10 seconds — disconnect the controller (Bluetooth only)
+Touch touchpad + PS — turn off touchpad movement (clicking still works)
+Pad click on lower right — right click
+Two fingers up/down on touchpad* — scroll
+Tap then hold touchpad* — left mouse drag
+Two finger swipe left or right* — cycle through profiles
+
+* If enabled</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Licensed under GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Source code</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Application</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>No programs added</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>When started with Windows, only the tray icon appears, without the window</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>The close button hides the window to the tray</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Connect a controller via USB or Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Controllers</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Disconnect controller</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Lightbar color</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Could not read the settings: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>The log is empty</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Log saved: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Minimize to tray</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Threshold, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Open program folder</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Above normal</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>High</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Realtime</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>No profiles found</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Slot type</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Select a program to edit</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Empty</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>All monitors</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Disconnect Bluetooth when connected via USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Two finger swipe left or right</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>About virtual controller support</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Controller</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Controller is now hidden with HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>Could not change the HidHide list. Close its window and reconnect the controller</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Drivers</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>No virtual controller driver found. Install usbip-win2 or ViGEmBus to unlock the other tabs.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>No virtual controller driver is installed. Virtual controllers will not work</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Could not register for device notifications</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Could not register for power notifications</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Restart DualGate to apply the change</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Folder not found: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Version {0} is available</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Open releases page</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Where to store settings and profiles?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Settings were found both next to the program and in AppData. Choose which ones to use.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Virtual Xbox 360 and DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Hides the real controller from games so input is not doubled</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Virtual keyboard and mouse for games that ignore ordinary emulation</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Not installed</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Install</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Reinstall</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>The service is stopped</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Start it to see the controllers</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Slots can be changed while the service is running</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Device type</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Controller options</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Connect a controller to change its options</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Separate</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Joined</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Multiple controllers</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Battery percentage</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Pulse</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>The name contains invalid characters</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>This name is already in use</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Presets</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>New profile</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Action for {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Select action</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Touchpad click</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Mouse</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Absolute mouse</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Other key</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Press a key…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Move left</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Move right</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Left button</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Middle button</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Right button</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4th button</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5th button</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Wheel up</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Wheel down</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Sensitivity</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Macro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Record</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Record before “{0}”</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Stop recording</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Press keys, mouse buttons over this area or controller buttons</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Cycle programs</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>From file…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Stop rumble</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Reset lightbar color</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>No steps recorded</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Edit step</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Delete step</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Wait, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Length, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>On press</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>On release</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Hold for, seconds</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Arguments</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Color at 0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Color at 100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Enter a name</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Select at least one trigger</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Record a macro</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Select an existing program</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Select a profile</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Select a key</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Select an unload trigger</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Choose how to show the charge</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>The colors must differ</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>No special actions</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Delete “{0}”? It will disappear from all profiles.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Force max output</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Invert</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Invert X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Invert Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Roundness</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Curve points</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Open curve editor</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Snapback delta</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>At low battery</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Flash</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Pulse</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Start at charge, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Flash color</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>charging</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>While charging</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Rainbow</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Charging color</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Color by battery charge</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Full circle, s</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Rainbow saturation, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Jitter compensation</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Double tap</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Lower right as right mouse button</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Pass the click to the game</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Off at start</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Rotation, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Min threshold</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Trackball</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Friction</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Disable inversion while held</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Touchpad button mode</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Click</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Touch</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Tap time, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Scroll sensitivity</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Swipe up</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Swipe down</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Swipe left</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Swipe right</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Tilt up</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Tilt down</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Tilt left</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Tilt right</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Output stick</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Left stick</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Right stick</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Stick axes</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Both</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Minimum X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Minimum Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Vertical scale, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Max output, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Limit max output</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Smoothing method</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€ filter</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Weighted average</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Cutoff frequency, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Lower is steadier at rest, but motion lags slightly</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Removes small jitter from the gyro and accelerometer</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Response to fast motion</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Higher means less lag in quick moves, but more jitter</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Smoothing weight</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Max zone X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Max zone Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Return to center on release</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Triggers</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Always on</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Triggers turn gyro on</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Trigger condition</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>All pressed</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Any pressed</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Steering wheel</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Wheel range, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Calibrate</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Gyro calibration</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Put the controller on a flat surface before calibrating</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Horizontal movement</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Turning</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Tilting sideways</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Dead zone X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Dead zone Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Delay, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Button debouncing, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Rumble strength, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>DualSense vibration power</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Select a button by pressing it on the controller</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Mouse offset, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Mouse vertical scale, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/s, offset {1:0.##} px/s</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Idle time, minutes</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Do not launch</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Not set</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Connect the controller and open the editor from its card on the Controllers tab</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Move the stick and release it. When it stops, press Save: the app will remember how far it is from the center and subtract that.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Detected drift: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Current buttons and settings of the profile will be replaced</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Inverted</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Rotate 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Rotate -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>D-pad</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Face buttons</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Arrow keys</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} up</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} down</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} left</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} right</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Right {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Arrow</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Controller map</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Click a control to assign an action. Right-click for ready-made sets</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Button mappings</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Double-click to change</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Assign…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: all at once</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Close the editor without saving changes?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Gyroscope</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Accelerometer</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Calibrating gyro…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>The controller is not connected or the service is stopped</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Empty profile</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Touchpad left</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Touchpad right</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Touchpad, two fingers</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Touchpad upper part</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Touch started</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Touch ended</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} full pull</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>{0} press</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0} outer ring</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Finger on touchpad</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Two fingers on touchpad</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Keyboard</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Mouse movement</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Wait {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Special action</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Key</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Exclusive</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Hair trigger</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Hip fire</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Hip fire, exclusive</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Full click</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Latency {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Only for DualShock 3, which has no full gyroscope. Switches the virtual controller to DualShock 4 and restarts the service on save</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Profile name</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Special actions</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>Could not save {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Maximum</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Stop rumble after, seconds</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Mouse controlled by buttons and sticks</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Brightness</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Permanent: the virtual controller stays in the system when the profile changes or the gamepad disconnects. Dynamic: it is removed.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Player number (1–4) that games see for a virtual Xbox 360 controller. DualShock 4 has none</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Gamepad test</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Gamepad</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Drift</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>The latency is higher than usual</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Press the buttons and move the sticks</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Pressed: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>As the system sees it</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>All gamepads currently present in Windows. A gamepad hidden in HidHide is seen only by the programs allowed there.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>No gamepads in the system</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Hidden</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Visible to games</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Unknown: HidHide is busy</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Gamepad</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Put the controller on a flat surface and don't touch the sticks. The test records their resting position for 10 seconds.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Start drift test</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Repeat the test</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Measuring… {0} s left. Don't touch the sticks.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Average drift</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Largest drift</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Jitter</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Farthest point</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>No drift</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>The stick returns to the center.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Slight drift</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>This is common. A dead zone of a few percent hides it.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Noticeable drift</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Games may move on their own. Increase the dead zone in the profile or calibrate the stick.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Strong drift</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>The stick is far from the center. It probably needs cleaning or replacing.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>The stick was moving</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>The result is not accurate. Repeat the test without touching the sticks.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Left motor</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Strong, slow vibration</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Feel the left grip: this motor shakes slowly and deeply.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Right motor</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Weak, fast vibration</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Feel the right grip: this motor buzzes finely and quickly.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Click a motor to feel it alone, or press the trigger shown on it.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Works</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Weak</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Rattles</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Doesn't work</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Both motors work.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Done. The result is shown on the motor cards.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Start the check</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Motor {0} of {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Vibrating now</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>What did you feel?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Repeat</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Clear vibration</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Barely noticeable</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Rattling or grinding</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Nothing</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>You can answer with the controller buttons.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Switch mode</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Steady</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Even vibration of the chosen strength.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Pulse</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Short bursts one after another.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Heartbeat</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Two short beats and a pause.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Ramp</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Rises from zero to the chosen strength: shows when a motor starts to turn or rattle.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Left and right</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>The motors take turns.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Hit</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>A sharp hit that quickly fades.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Turn vibration on</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Turn vibration off</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>You can move the sliders while it vibrates. It stops by itself after 30 seconds. L2 and R2 drive their motors: the harder you press, the stronger the vibration.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Light vibration</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Medium vibration</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Strong vibration</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Surface covered</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Fingers (now / max)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Clicks</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Straighten</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Take the current direction as straight ahead</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Tilt and turn the controller: the model should repeat its movements.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>The controller is at rest. The gyroscope shows {0:0.0} °/s, which is normal.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>The controller is at rest, but the gyroscope shows {0:0.0} °/s. Calibrate it.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>The controller sends no motion data.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Put the controller down for a couple of seconds: the gyroscope will calibrate itself.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Tilt</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Turn</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Roll</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Left-right (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Up-down (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Forward-back (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Generic</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Controller to draw</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Virtual DualSense / Edge and others. PC restart required</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Uninstalling…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Uninstall {0}? Its own uninstaller will open. Windows may need a restart afterwards.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows has no uninstaller for {0}: the entry may have been lost in a system update. Press “Reinstall”, then “Uninstall”.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Auto: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Virtual gamepad driver</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Virtual Xbox 360 and DS4 driver. In use: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Microphone</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Left paddle</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Right paddle</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Requires the usbip-win2 driver. Without it, an Xbox 360 or DualShock 4 controller is used instead</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Haptics</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Adaptive triggers</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Only DualSense and DualSense Edge have adaptive triggers. On other controllers these settings do nothing</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Games send trigger effects only to a DualSense. Choose a virtual DualSense in the profile to receive them. Effects of the profile work with any controller</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Effects from the game</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Games send them when the profile uses a virtual DualSense</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>When both the game and the profile set an effect</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Game wins</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Profile wins</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Triggers shake with game rumble</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>R2 only</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>L2 only</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>The trigger shakes together with the grips, at the strength of the louder motor. Meanwhile it replaces the effect of the trigger</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Both triggers</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Preset</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Not selected</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Balanced weapon</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Soft resistance</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Firm resistance</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Hair trigger</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Pistol break</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Rifle break</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Machine gun</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Road texture</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Effect</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>No effect</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Resistance</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Weapon</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Slope</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Bow</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Captured from a game</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Strength, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>End</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Start the test</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Stop the test</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>The triggers of the controller get the effects from the table, even if the profile is not in use. Buttons and triggers do nothing else meanwhile</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Strength (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>End strength (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Snap-back force (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Frequency, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Trigger the effect in the game, then press the button</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Take the last game effect</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>The game has not sent any effects yet. The profile must use a virtual DualSense</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>HD vibration through audio</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Games send it as sound. A DualSense plays it as is, other controllers use their usual motors</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Smooth usual rumble</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>The DualSense plays two tones instead of emulating motors</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Smooth rumble strength, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Vibration from sound</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>The controller vibrates with the bass: explosions, engines, music. Works with any controller</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Listen to</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>All programs</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Active window</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Full screen window</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Less gives separate kicks, more a continuous rumble</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>When the game itself vibrates</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Stay silent</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Replace</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Steady hum</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Bass</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Hit boost, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>All sound</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Hits only</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Frequencies up to, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Smoothness, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Silence threshold, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>From the game</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>From sound</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Motors</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>To see game effects, choose a virtual DualSense in the profile</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>No effect</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Resistance</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Weapon</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Bow</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Gallop</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Vibration</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Machine gun</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Other effect</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Nothing sets it</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Set by the game</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Set by the profile</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Follows game rumble</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Support turns on by itself when you connect a controller for the first time. Turn it off if another program such as Steam handles the controller</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Advanced settings</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>An extra folder with games. The libraries of Steam itself are found without it</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>The screen to move the cursor on. Works only if the touchpad is in the absolute mouse mode in the profile, or this action is assigned to a stick or a button</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>primary</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC is a network protocol of music and stage software. It lets another program press controller buttons and receive its input</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Sends the gyro and buttons to programs that support DSU (Cemuhook): the Cemu, Dolphin and Ryujinx emulators</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX game mods</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Mods made for the DSX app control triggers and lights. Triggers need a DualSense, the light colour also changes on a DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Accept commands from mods</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>The same as in the mod, usually 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Ready at 127.0.0.1, port {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Port {0} is used by another program, such as DSX or a DS4Windows fork. Close it or choose another port</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Set by a mod</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>This controller will always start with the selected profile, even if it is connected second or after another one</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Hide the controller</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Games see only the virtual controller, so input is not doubled</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Emulated controller</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>The controller that games see. Saved in the profile</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>No emulation</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Custom lightbar</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>A color for this controller only, instead of the one in the profile</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Edit profile</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Red</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Green</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Blue</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Color presets</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Select the programs that need their own profile</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>No new programs found</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows did not allow reading these folders, programs in them were skipped:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Add programs pinned to Start</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Press the buttons on the controller…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Connect a controller and start the service first.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Buttons that restore the previous profile</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Buttons that release the key</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>The profile is active only while the buttons are held</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>For the steering wheel in the Gyro section: center, 90° left and right</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Put the controller on a flat surface: the drift is measured again</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Not recorded</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>For games that ignore ordinary key presses</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>The macro starts when the trigger buttons are released</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Macros with the same buttons run one after another, not at once</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Keys left pressed by the macro stay pressed after it ends</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>While the trigger buttons are held, the macro starts over</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Run macro</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Stop macro</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Switch to the right window: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Link</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Sticks</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Triggers</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Take</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Strength along the travel</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: left / right</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: forward / back</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Use</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Curve type</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Invert outer ring</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Mouse acceleration on quick movement</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Easing duration, s</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Both axes</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Which movement of the controller makes it</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Off: the buttons pause it instead</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Turn on with one press</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Press again to turn off. No need to hold the button</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Tilting the controller turns the wheel. Choose the axis it is sent to</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Wheel calibration</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Slow movements that are ignored</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Softens small movements so that shaking hands do not interfere</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Movement speed at which the stick starts to move</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Speed at which it is fully tilted</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>The least tilt, to get past the dead zone of the game</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Slower movements are not swipes</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>If a DualShock 4 or DualSense is emulated</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>A short tap presses the left mouse button</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>The stick does not return at once after the finger is lifted</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>What part of the touchpad matches the whole screen</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Unchanged</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Colors go round</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Helps if a worn button triggers twice</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Applied when saved</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Start a program</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Together with this profile</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSense vibration</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Which gamepad games see. Applied when saved</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Adjusted in the gamepad itself</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>The color changes smoothly as the battery drains. With the rainbow on, its colors fade</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Changes the profile and works at once</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Motor test</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Until pressed again or the time below is up. Needs a controller</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Heavy</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Virtual controller triggers</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>No modifier</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — now {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>The pointer keeps moving while the button or stick is held</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Place on the screen</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>The pointer repeats the position of the stick</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Vibration while the button is held</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Strong motor, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Weak motor, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Needs a connected controller</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Vibrate</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Another color while the button is held</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Flashing</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — steady light</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Lightbar macro</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>A press plays the recorded colors one after another</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Change the mouse sensitivity</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>For the pointer driven by buttons and sticks, while this button is held</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>You are changing the regular action. To set a second one, pick a modifier: while it is held, the second action runs instead of the regular one.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>You are changing the action for {0}. To remove it, press “Default” and then “Save”.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Add color</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Xbox Controller Support</value>
+  </data>
+</root>

@@ -1,0 +1,2424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Σχετικά</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Έκδοση {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Δημιουργοί και στοιχεία</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Συντομεύσεις</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Κλικ αριστερά στην επιφάνεια αφής — αριστερή αφή
+Κλικ δεξιά — δεξιά αφή
+Κλικ με δύο δάχτυλα — πολλαπλή αφή
+Κλικ στο πάνω μέρος — πάνω αφή
+PS + Options ή κράτημα του PS για 10 δευτερόλεπτα — αποσύνδεση χειριστηρίου (μόνο Bluetooth)
+Άγγιγμα επιφάνειας + PS — απενεργοποίηση κίνησης ποντικιού (τα κλικ λειτουργούν ακόμη)
+Κλικ κάτω δεξιά — δεξί κλικ
+Δύο δάχτυλα πάνω/κάτω* — κύλιση
+Άγγιγμα και κράτημα* — μεταφορά με το αριστερό κουμπί
+Σάρωση με δύο δάχτυλα αριστερά ή δεξιά* — αλλαγή προφίλ
+
+* Αν είναι ενεργοποιημένο</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Με άδεια GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Πηγαίος κώδικας</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Εφαρμογή</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Δεν έχουν προστεθεί προγράμματα</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Κατά την εκκίνηση με τα Windows εμφανίζεται μόνο το εικονίδιο στην περιοχή ειδοποιήσεων, χωρίς το παράθυρο</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Το κουμπί κλεισίματος κρύβει το παράθυρο στην περιοχή ειδοποιήσεων</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Συνδέστε ένα χειριστήριο με USB ή Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Χειριστήρια</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Αποσύνδεση χειριστηρίου</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Έξοδος</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Χρώμα φωτεινής μπάρας</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση των ρυθμίσεων: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Το αρχείο καταγραφής είναι κενό</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Το αρχείο καταγραφής αποθηκεύτηκε: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Ελαχιστοποίηση στην περιοχή ειδοποιήσεων</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Κατώφλι, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Άνοιγμα</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Άνοιγμα φακέλου προγράμματος</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Πάνω από κανονική</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Υψηλή</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Κανονική</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Κανονική</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Κανονική</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Πραγματικού χρόνου</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Δεν βρέθηκαν προφίλ</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Τύπος θέσης</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Επιλέξτε πρόγραμμα για επεξεργασία</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Κενό</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Όλες οι οθόνες</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Ενημερώσεις</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Διεύθυνση</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Αποσύνδεση Bluetooth κατά τη σύνδεση με USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Σάρωση με δύο δάχτυλα αριστερά ή δεξιά</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Σχετικά με τα εικονικά χειριστήρια</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Ναι</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Όχι</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Τέλος</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Αργότερα</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Ανενεργό</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Χειριστήριο</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Το χειριστήριο είναι πλέον κρυφό μέσω HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αλλαγή της λίστας του HidHide. Κλείστε το παράθυρό του και συνδέστε ξανά το χειριστήριο</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Οδηγοί συσκευών</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Δεν βρέθηκε πρόγραμμα οδήγησης εικονικών χειριστηρίων. Εγκαταστήστε το usbip-win2 ή το ViGEmBus για να ξεκλειδώσουν οι άλλες καρτέλες.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Δεν είναι εγκατεστημένο πρόγραμμα οδήγησης εικονικών χειριστηρίων. Τα εικονικά χειριστήρια δεν θα λειτουργούν</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Αποτυχία εγγραφής στις ειδοποιήσεις συσκευών</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Αποτυχία εγγραφής στις ειδοποιήσεις τροφοδοσίας</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Επανεκκινήστε το DualGate για να εφαρμοστεί η αλλαγή</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Ο φάκελος δεν βρέθηκε: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Διατίθεται η έκδοση {0}</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Άνοιγμα σελίδας εκδόσεων</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Πού να αποθηκεύονται οι ρυθμίσεις και τα προφίλ;</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Βρέθηκαν ρυθμίσεις δίπλα στο πρόγραμμα και στο AppData. Επιλέξτε ποιες θα χρησιμοποιηθούν.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Εικονικά Xbox 360 και DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Κρύβει το πραγματικό χειριστήριο από τα παιχνίδια ώστε να μη διπλασιάζονται οι εντολές</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Εικονικό πληκτρολόγιο και ποντίκι για παιχνίδια που αγνοούν την απλή προσομοίωση</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Εγκατεστημένο</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Μη εγκατεστημένο</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Εγκατάσταση</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Επανεγκατάσταση</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Η υπηρεσία έχει σταματήσει</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Ξεκινήστε την για να δείτε τα χειριστήρια</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Οι θέσεις αλλάζουν όταν εκτελείται η υπηρεσία</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Τύπος συσκευής</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Επιλογές χειριστηρίου</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Συνδέστε ένα χειριστήριο για να αλλάξετε τις επιλογές του</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Χωριστά</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Μαζί</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Αριστερό</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Δεξί</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Πολλά χειριστήρια</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Ποσοστό μπαταρίας</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Παλμός</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Παλμός</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Το όνομα περιέχει μη έγκυρους χαρακτήρες</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Το όνομα χρησιμοποιείται ήδη</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Πρότυπα</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Νέο προφίλ</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Ενέργεια για {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Επιλέξτε ενέργεια</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Κλικ επιφάνειας αφής</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Ποντίκι</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Ποντίκι</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Απόλυτο ποντίκι</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Άλλο πλήκτρο</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Πατήστε ένα πλήκτρο…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Κίνηση πάνω</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Κίνηση κάτω</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Κίνηση αριστερά</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Κίνηση δεξιά</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Αριστερό κουμπί</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Μεσαίο κουμπί</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Δεξί κουμπί</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4ο κουμπί</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5ο κουμπί</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Ροδέλα πάνω</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Ροδέλα κάτω</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Ευαισθησία</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Ευαισθησία</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Μακροεντολή</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Μακροεντολή</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Εγγραφή</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Εγγραφή πριν από «{0}»</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Διακοπή εγγραφής</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Πατήστε πλήκτρα, κουμπιά ποντικιού πάνω σε αυτό το πεδίο ή κουμπιά του χειριστηρίου</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Εναλλαγή προγραμμάτων</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Από αρχείο…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Διακοπή δόνησης</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Επαναφορά χρώματος μπάρας</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Δεν έχουν εγγραφεί βήματα</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Επεξεργασία βήματος</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Διαγραφή βήματος</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Παύση, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Διάρκεια, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Στο πάτημα</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Στην απελευθέρωση</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Κράτημα, δευτερόλεπτα</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Ορίσματα</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Χρώμα στο 0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Χρώμα στο 100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Δώστε όνομα</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Επιλέξτε τουλάχιστον ένα κουμπί ενεργοποίησης</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Εγγράψτε μια μακροεντολή</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Επιλέξτε υπάρχον πρόγραμμα</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Επιλέξτε προφίλ</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Επιλέξτε πλήκτρο</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Επιλέξτε κουμπί επαναφοράς</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Επιλέξτε πώς θα εμφανίζεται η φόρτιση</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Τα χρώματα πρέπει να διαφέρουν</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Καμία ειδική ενέργεια</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Διαγραφή «{0}»; Θα εξαφανιστεί από όλα τα προφίλ.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Επιβολή μέγιστης εξόδου</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Αντιστροφή</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Αντιστροφή X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Αντιστροφή Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Στρογγυλότητα</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Σημεία καμπύλης</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Άνοιγμα επεξεργαστή καμπύλης</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Κατώφλι αναπήδησης</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Με χαμηλή μπαταρία</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Αναβόσβημα</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Από φόρτιση, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Χρώμα αναβοσβήματος</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>φορτίζει</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Κατά τη φόρτιση</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Ουράνιο τόξο</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Χρώμα φόρτισης</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Χρώμα ανάλογα με την μπαταρία</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Πλήρης κύκλος, δ</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Κορεσμός ουράνιου τόξου, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Αντιστάθμιση τρέμουλου</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Διπλό άγγιγμα</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Κάτω δεξιά ως δεξί κουμπί ποντικιού</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Μεταβίβαση κλικ στο παιχνίδι</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Ανενεργό στην αρχή</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Περιστροφή, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Ελάχιστο κατώφλι</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Ιχνόσφαιρα</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Τριβή</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Χωρίς αντιστροφή όσο κρατιέται</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Λειτουργία κουμπιού επιφάνειας αφής</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Κλικ</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Αφή</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Απελευθέρωση</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Διάρκεια αγγίγματος, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Ευαισθησία κύλισης</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Σάρωση πάνω</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Σάρωση κάτω</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Σάρωση αριστερά</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Σάρωση δεξιά</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Κλίση πάνω</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Κλίση κάτω</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Κλίση αριστερά</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Κλίση δεξιά</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Μοχλός εξόδου</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Αριστερός μοχλός</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Δεξιός μοχλός</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Άξονες μοχλού</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Και οι δύο</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Οριζόντιος</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Κατακόρυφος</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Ελάχιστο X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Ελάχιστο Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Κατακόρυφη κλίμακα, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Μέγιστη έξοδος, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Περιορισμός μέγιστης εξόδου</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Εξομάλυνση</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Μέθοδος εξομάλυνσης</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>Φίλτρο 1€</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Σταθμισμένος μέσος όρος</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Συχνότητα αποκοπής, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Χαμηλότερη: πιο σταθερό σε ακινησία, αλλά η κίνηση καθυστερεί λίγο</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Αφαιρεί το μικρό τρέμουλο γυροσκοπίου και επιταχυνσιομέτρου</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Απόκριση σε γρήγορη κίνηση</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Υψηλότερη: μικρότερη καθυστέρηση στις γρήγορες κινήσεις, αλλά περισσότερο τρέμουλο</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Βάρος εξομάλυνσης</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Μέγιστη ζώνη X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Μέγιστη ζώνη Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Επιστροφή στο κέντρο στην απελευθέρωση</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Κουμπιά ενεργοποίησης</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Πάντα ενεργό</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Τα κουμπιά ενεργοποιούν το γυροσκόπιο</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Συνθήκη</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Όλα πατημένα</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Οποιοδήποτε πατημένο</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Τιμόνι</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Εύρος τιμονιού, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Βαθμονόμηση</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Βαθμονόμηση γυροσκοπίου</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Τοποθετήστε το χειριστήριο σε επίπεδη επιφάνεια πριν από τη βαθμονόμηση</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Οριζόντια κίνηση</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Στροφή</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Πλάγια κλίση</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Νεκρή ζώνη X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Νεκρή ζώνη Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Καθυστέρηση, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Αποτροπή διπλού πατήματος, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Ένταση δόνησης, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>Ισχύς δόνησης DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Επιλογή κουμπιού πατώντας το στο χειριστήριο</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Μετατόπιση ποντικιού, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Κατακόρυφη κλίμακα ποντικιού, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/s, μετατόπιση {1:0.##} px/s</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Χρόνος αδράνειας, λεπτά</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Χωρίς εκκίνηση</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Δεν έχει οριστεί</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Συνδέστε το χειριστήριο και ανοίξτε τον επεξεργαστή από την κάρτα του στην καρτέλα Χειριστήρια</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Κουνήστε τον μοχλό και αφήστε τον. Όταν σταματήσει, πατήστε Αποθήκευση: η εφαρμογή θυμάται την απόσταση από το κέντρο και την αφαιρεί.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Ολίσθηση που βρέθηκε: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Τα τρέχοντα κουμπιά και οι ρυθμίσεις του προφίλ θα αντικατασταθούν</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Αντεστραμμένο</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Περιστροφή 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Περιστροφή -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Σταυρός κατεύθυνσης</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Κουμπιά ενεργειών</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Βέλη</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} πάνω</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} κάτω</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} αριστερά</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} δεξιά</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Δεξί {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Βέλος</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Κουμπιά χειριστηρίου</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Κάντε κλικ σε ένα στοιχείο για να ορίσετε ενέργεια. Δεξί κλικ για έτοιμα σύνολα</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Αντιστοιχίσεις</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Διπλό κλικ για αλλαγή</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Ορισμός…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: όλα μαζί</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Κλείσιμο του επεξεργαστή χωρίς αποθήκευση;</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Γυροσκόπιο</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Επιταχυνσιόμετρο</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Βαθμονόμηση γυροσκοπίου…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Το χειριστήριο δεν είναι συνδεδεμένο ή η υπηρεσία έχει σταματήσει</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Κενό προφίλ</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Επιφάνεια αφής αριστερά</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Επιφάνεια αφής δεξιά</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Επιφάνεια αφής, δύο δάχτυλα</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Επιφάνεια αφής, πάνω μέρος</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Αρχή αφής</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Τέλος αφής</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} ως το τέρμα</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>Πάτημα {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: εξωτερικός δακτύλιος</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Δάχτυλο στην επιφάνεια αφής</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Δύο δάχτυλα στην επιφάνεια αφής</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Πληκτρολόγιο</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Κίνηση ποντικιού</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Παύση {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Ενέργεια</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Ειδική ενέργεια</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Πρόγραμμα</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Προφίλ</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Πλήκτρο</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Απενεργοποιημένο</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Μόνο ένα στάδιο</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Ελαφριά σκανδάλη</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Ελαφριά σκανδάλη</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Βολή από τον γοφό</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Βολή από τον γοφό, ένα στάδιο</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Πλήρες πάτημα</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Καθυστέρηση {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Μόνο για DualShock 3, που δεν έχει πλήρες γυροσκόπιο. Αλλάζει το εικονικό χειριστήριο σε DualShock 4 και επανεκκινεί την υπηρεσία μετά την αποθήκευση</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Όνομα προφίλ</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Ειδικές ενέργειες</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Ελαφριά</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Δημιουργία</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Δημιουργία</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Δημιουργία</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση: {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Μέγιστη</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Διακοπή δόνησης μετά από, δευτερόλεπτα</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Ποντίκι με κουμπιά και μοχλούς</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Φωτεινότητα</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Μόνιμο: το εικονικό χειριστήριο μένει στο σύστημα όταν αλλάζει το προφίλ ή αποσυνδέεται το χειριστήριο. Δυναμικό: αφαιρείται.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Αριθμός παίκτη (1–4) που βλέπουν τα παιχνίδια στο εικονικό Xbox 360. Το DualShock 4 δεν έχει</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Δοκιμή χειριστηρίου</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Χειριστήριο παιχνιδιών</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Χειριστήριο παιχνιδιών</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Ολίσθηση</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Η καθυστέρηση είναι μεγαλύτερη από το συνηθισμένο</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Πατήστε κουμπιά και κουνήστε τους μοχλούς</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Πατημένα: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Εικόνα συστήματος</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Όλα τα χειριστήρια στα Windows. Όσα είναι κρυφά στο HidHide τα βλέπουν μόνο τα προγράμματα που επιτρέπονται εκεί.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Δεν υπάρχουν χειριστήρια στο σύστημα</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Ανανέωση</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Κρυφό</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Ορατό στα παιχνίδια</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Άγνωστο: το HidHide είναι απασχολημένο</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Τοποθετήστε το χειριστήριο σε επίπεδη επιφάνεια και μην αγγίζετε τους μοχλούς. Η δοκιμή καταγράφει για 10 δευτερόλεπτα τη θέση ηρεμίας τους.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Έναρξη δοκιμής ολίσθησης</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Επανάληψη δοκιμής</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Μέτρηση… απομένουν {0} δ. Μην αγγίζετε τους μοχλούς.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Μέση ολίσθηση</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Μεγαλύτερη ολίσθηση</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Τρέμουλο</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Πιο μακρινό σημείο</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Χωρίς ολίσθηση</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Ο μοχλός επιστρέφει στο κέντρο.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Μικρή ολίσθηση</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Είναι συνηθισμένο. Μια νεκρή ζώνη λίγων τοις εκατό την κρύβει.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Αισθητή ολίσθηση</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Ο χαρακτήρας μπορεί να κινείται μόνος του. Αυξήστε τη νεκρή ζώνη στο προφίλ ή βαθμονομήστε τον μοχλό.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Ισχυρή ολίσθηση</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Ο μοχλός απέχει πολύ από το κέντρο. Πιθανότατα χρειάζεται καθάρισμα ή αντικατάσταση.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Ο μοχλός κινήθηκε</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Το αποτέλεσμα δεν είναι ακριβές. Επαναλάβετε τη δοκιμή χωρίς να αγγίζετε τους μοχλούς.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Αριστερό μοτέρ</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Δυνατή, αργή δόνηση</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Νιώστε την αριστερή λαβή: αυτό το μοτέρ δονείται αργά και βαθιά.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Δεξί μοτέρ</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Αδύναμη, γρήγορη δόνηση</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Νιώστε τη δεξιά λαβή: αυτό το μοτέρ βουίζει λεπτά και γρήγορα.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Κάντε κλικ σε ένα μοτέρ για να το νιώσετε μόνο του ή πατήστε τη σκανδάλη που δείχνει.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Λειτουργεί</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Αδύναμο</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Κροταλίζει</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Δεν λειτουργεί</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Και τα δύο μοτέρ λειτουργούν.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Έτοιμο. Το αποτέλεσμα φαίνεται στις κάρτες των μοτέρ.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Έναρξη ελέγχου</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Μοτέρ {0} από {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Δονείται τώρα</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Τι νιώσατε;</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Επανάληψη</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Καθαρή δόνηση</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Μόλις αισθητή</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Κροτάλισμα ή τρίψιμο</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Τίποτα</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Μπορείτε να απαντήσετε με τα κουμπιά του χειριστηρίου.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Πίσω</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Πίσω</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Λειτουργία</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Λειτουργία</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Αλλαγή λειτουργίας</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Σταθερή</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Ομοιόμορφη δόνηση στην επιλεγμένη ένταση.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Παλμοί</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Σύντομες δονήσεις η μία μετά την άλλη.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Καρδιοχτύπι</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Δύο σύντομοι χτύποι και μια παύση.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Αυξανόμενη</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Ανεβαίνει από το μηδέν στην επιλεγμένη ένταση: δείχνει πότε το μοτέρ αρχίζει να γυρίζει ή να κροταλίζει.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Αριστερά και δεξιά</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Τα μοτέρ λειτουργούν εναλλάξ.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Χτύπημα</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Ένα απότομο χτύπημα που σβήνει γρήγορα.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Ενεργοποίηση δόνησης</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Απενεργοποίηση δόνησης</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Μπορείτε να μετακινείτε τα ρυθμιστικά όσο δονείται. Σταματά μόνη της μετά από 30 δευτερόλεπτα. Τα L2 και R2 οδηγούν τα δικά τους μοτέρ: όσο πιο δυνατά πατάτε, τόσο πιο έντονη.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Ελαφριά δόνηση</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Μέτρια δόνηση</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Δυνατή δόνηση</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Επιφάνεια που καλύφθηκε</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Δάχτυλα (τώρα / μέγ.)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Κλικ</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Ίσιωμα</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Η τρέχουσα κατεύθυνση ως ευθεία μπροστά</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Γείρετε και στρέψτε το χειριστήριο: το μοντέλο πρέπει να ακολουθεί τις κινήσεις σας.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Το χειριστήριο είναι ακίνητο. Το γυροσκόπιο δείχνει {0:0.0} °/s, είναι φυσιολογικό.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Το χειριστήριο είναι ακίνητο, αλλά το γυροσκόπιο δείχνει {0:0.0} °/s. Βαθμονομήστε το.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Το χειριστήριο δεν στέλνει δεδομένα κίνησης.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Αφήστε κάτω το χειριστήριο για λίγα δευτερόλεπτα: το γυροσκόπιο βαθμονομείται μόνο του.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Κλίση</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Στροφή</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Πλάγια κλίση</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Αριστερά-δεξιά (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Πάνω-κάτω (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Μπρος-πίσω (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Συνολικά</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Χειριστήριο που εμφανίζεται</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Εικονικό DualSense / Edge και άλλα. Απαιτείται επανεκκίνηση του υπολογιστή</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Απεγκατάσταση</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Απεγκατάσταση…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Απεγκατάσταση {0}; Θα ανοίξει το δικό του πρόγραμμα απεγκατάστασης. Ίσως χρειαστεί μετά επανεκκίνηση των Windows.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Τα Windows δεν έχουν πρόγραμμα απεγκατάστασης για {0}: η καταχώριση ίσως χάθηκε σε ενημέρωση του συστήματος. Πατήστε «Επανεγκατάσταση» και μετά «Απεγκατάσταση».</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Αυτόματα: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Πρόγραμμα οδήγησης εικονικού χειριστηρίου</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Πρόγραμμα οδήγησης εικονικών Xbox 360 και DS4. Σε χρήση: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Μικρόφωνο</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Αριστερό πτερύγιο</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Δεξί πτερύγιο</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Απαιτεί το πρόγραμμα οδήγησης usbip-win2. Χωρίς αυτό χρησιμοποιείται Xbox 360 ή DualShock 4</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Απτική ανάδραση</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Ενεργές σκανδάλες</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Μόνο τα DualSense και DualSense Edge έχουν ενεργές σκανδάλες. Σε άλλα χειριστήρια αυτές οι ρυθμίσεις δεν κάνουν τίποτα</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Τα παιχνίδια στέλνουν εφέ σκανδάλης μόνο σε DualSense. Για να τα λαμβάνετε, επιλέξτε εικονικό DualSense στο προφίλ. Τα εφέ του προφίλ λειτουργούν με κάθε εικονικό χειριστήριο</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Εφέ από το παιχνίδι</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Τα παιχνίδια τα στέλνουν όταν το προφίλ χρησιμοποιεί εικονικό DualSense</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Όταν ορίζουν εφέ και το παιχνίδι και το προφίλ</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Προτεραιότητα στο παιχνίδι</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Προτεραιότητα στο προφίλ</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Οι σκανδάλες δονούνται με το παιχνίδι</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Μόνο R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Μόνο L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Η σκανδάλη δονείται μαζί με τις λαβές, με την ένταση του ισχυρότερου μοτέρ. Όσο διαρκεί, αντικαθιστά το δικό της εφέ</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Και οι δύο σκανδάλες</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Έτοιμο εφέ</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Δεν έχει επιλεγεί</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Συνηθισμένο όπλο</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Μαλακή αντίσταση</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Σκληρή αντίσταση</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Πιστόλι</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Τουφέκι</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Πολυβόλο</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Πολυβόλο</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Οδόστρωμα</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Εφέ</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Χωρίς εφέ</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Χωρίς εφέ</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Αντίσταση</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Αντίσταση</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Όπλο</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Όπλο</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Αυξανόμενη</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Τόξο</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Τόξο</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Από το παιχνίδι</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Ένταση, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Αρχή</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Τέλος</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Έναρξη δοκιμής</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Διακοπή δοκιμής</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Οι σκανδάλες του χειριστηρίου παίρνουν τα εφέ του πίνακα ακόμη και αν το προφίλ δεν χρησιμοποιείται. Όσο διαρκεί, κουμπιά και σκανδάλες δεν κάνουν τίποτα άλλο</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Ένταση (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Τελική ένταση (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Ένταση ανάκρουσης (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Συχνότητα, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Προκαλέστε το εφέ στο παιχνίδι και μετά πατήστε το κουμπί</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Λήψη τελευταίου εφέ παιχνιδιού</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Το παιχνίδι δεν έχει στείλει ακόμη εφέ. Το προφίλ πρέπει να χρησιμοποιεί εικονικό DualSense</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>Δόνηση HD μέσω ήχου</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Τα παιχνίδια τη στέλνουν ως ήχο. Το DualSense τον παίζει απευθείας, τα άλλα χειριστήρια χρησιμοποιούν τα κανονικά μοτέρ</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Απαλή κανονική δόνηση</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>Το DualSense παίζει δύο τόνους αντί να μιμείται μοτέρ</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Ένταση απαλής δόνησης, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Δόνηση από τον ήχο</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Το χειριστήριο δονείται με τα μπάσα: εκρήξεις, κινητήρες, μουσική. Λειτουργεί με κάθε χειριστήριο</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Τι ακούει</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Όλα τα προγράμματα</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Ενεργό παράθυρο</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Παράθυρο πλήρους οθόνης</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Λιγότερο δίνει χωριστά χτυπήματα, περισσότερο συνεχή βοή</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Όταν δονεί το ίδιο το παιχνίδι</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Σιωπή</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Πρόσθεση</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Αντικατάσταση</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Σταθερό βουητό</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Μπάσα</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Ενίσχυση χτυπημάτων, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Όλος ο ήχος</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Μόνο χτυπήματα</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Συχνότητες έως, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Ομαλότητα, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Κατώφλι σιωπής, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Από το παιχνίδι</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Από τον ήχο</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Μοτέρ</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Για να δείτε τα εφέ του παιχνιδιού, επιλέξτε εικονικό DualSense στο προφίλ</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Καλπασμός</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Δόνηση</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Άλλο εφέ</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Δεν έχει οριστεί</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Από το παιχνίδι</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Από το προφίλ</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Ακολουθεί τη δόνηση του παιχνιδιού</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Η υποστήριξη ενεργοποιείται μόνη της την πρώτη φορά που συνδέετε χειριστήριο. Απενεργοποιήστε την αν το χειριστήριο το διαχειρίζεται άλλο πρόγραμμα, όπως το Steam</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Σύνθετες ρυθμίσεις</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Επιπλέον φάκελος παιχνιδιών. Οι βιβλιοθήκες Steam βρίσκονται και χωρίς αυτόν</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Η οθόνη όπου κινείται ο δείκτης. Ισχύει μόνο όταν η επιφάνεια αφής στο προφίλ είναι σε λειτουργία απόλυτου ποντικιού ή αυτή η ενέργεια έχει οριστεί σε μοχλό ή κουμπί</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>κύρια</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>Το OSC είναι πρωτόκολλο δικτύου για μουσικά και σκηνικά προγράμματα. Επιτρέπει σε άλλο πρόγραμμα να πατά κουμπιά του χειριστηρίου και να λαμβάνει τις εντολές του</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Στέλνει γυροσκόπιο και κουμπιά σε προγράμματα με υποστήριξη DSU (Cemuhook): τους προσομοιωτές Cemu, Dolphin και Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>Mod παιχνιδιών DSX</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Τα mod για την εφαρμογή DSX ελέγχουν σκανδάλες και φως. Οι σκανδάλες απαιτούν DualSense, το χρώμα αλλάζει και στο DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Αποδοχή εντολών mod</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Ίδια με του mod, συνήθως 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Ανενεργό</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Έτοιμο στο 127.0.0.1, θύρα {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Τη θύρα {0} τη χρησιμοποιεί άλλο πρόγραμμα, π.χ. το DSX ή άλλη έκδοση του DS4Windows. Κλείστε το ή επιλέξτε άλλον αριθμό</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Από το mod</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Αυτό το χειριστήριο ξεκινά πάντα με το επιλεγμένο προφίλ, ακόμη και αν συνδεθεί δεύτερο ή μετά από άλλο</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Απόκρυψη χειριστηρίου</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Τα παιχνίδια βλέπουν μόνο το εικονικό χειριστήριο, ώστε οι εντολές να μη διπλασιάζονται</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Προσομοιωμένο χειριστήριο</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Το χειριστήριο που βλέπουν τα παιχνίδια. Αποθηκεύεται στο προφίλ</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Χωρίς προσομοίωση</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Δικός του φωτισμός</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Χρώμα μόνο για αυτό το χειριστήριο αντί για του προφίλ</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Επεξεργασία προφίλ</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Κόκκινο</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Πράσινο</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Μπλε</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Έτοιμα χρώματα</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Επιλέξτε προγράμματα που χρειάζονται δικό τους προφίλ</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Προσθήκη</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Δεν βρέθηκαν νέα προγράμματα</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Τα Windows δεν επέτρεψαν την ανάγνωση αυτών των φακέλων, τα προγράμματα σε αυτούς παραλείφθηκαν:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Απόκρυψη</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Προσθήκη προγραμμάτων καρφιτσωμένων στην Έναρξη</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Πατήστε τα κουμπιά στο χειριστήριο…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Συνδέστε πρώτα ένα χειριστήριο και ξεκινήστε την υπηρεσία.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Κουμπιά που επαναφέρουν το προηγούμενο προφίλ</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Κουμπιά που αφήνουν το πλήκτρο</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Το προφίλ είναι ενεργό μόνο όσο κρατιούνται τα κουμπιά</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Για το τιμόνι στην ενότητα Γυροσκόπιο: κέντρο, 90° αριστερά και δεξιά</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Τοποθετήστε το χειριστήριο σε επίπεδη επιφάνεια: η ολίσθηση μετριέται ξανά</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Δεν έχει εγγραφεί</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Για παιχνίδια που αγνοούν τα απλά πατήματα πλήκτρων</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Η μακροεντολή ξεκινά όταν αφεθούν τα κουμπιά ενεργοποίησης</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Μακροεντολές με τα ίδια κουμπιά εκτελούνται με τη σειρά, όχι ταυτόχρονα</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Τα πλήκτρα που αφήνει πατημένα η μακροεντολή μένουν πατημένα και μετά το τέλος της</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Όσο κρατιούνται τα κουμπιά ενεργοποίησης, η μακροεντολή ξεκινά από την αρχή</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Εκτέλεση μακροεντολής</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Διακοπή μακροεντολής</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Μεταβείτε στο σωστό παράθυρο: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Σύνδεση</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Μοχλοί</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Σκανδάλες</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Εύρεση</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Λήψη</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Ένταση κατά τη διαδρομή της σκανδάλης</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: αριστερά / δεξιά</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: μπρος / πίσω</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Χρήση</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Τύπος καμπύλης</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Αντιστροφή εξωτερικού δακτυλίου</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Επιτάχυνση ποντικιού σε γρήγορη κίνηση</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Χρόνος επιβράδυνσης, δ</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Οριζόντια</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Κατακόρυφα</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Και οι δύο άξονες</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Ποια κίνηση του χειριστηρίου το κάνει</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Ανενεργό: τα κουμπιά το θέτουν σε παύση</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Ενεργοποίηση με ένα πάτημα</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Πατήστε ξανά για απενεργοποίηση. Δεν χρειάζεται να κρατάτε το κουμπί</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Η κλίση του χειριστηρίου στρίβει το τιμόνι. Επιλέξτε τον άξονα εξόδου</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Βαθμονόμηση τιμονιού</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Αργές κινήσεις που αγνοούνται</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Απαλύνει τις μικρές κινήσεις ώστε να μην ενοχλεί το τρέμουλο των χεριών</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Ταχύτητα όπου ο μοχλός αρχίζει να κινείται</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Ταχύτητα όπου έχει γείρει τελείως</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Μικρότερη κλίση για να ξεπεραστεί η νεκρή ζώνη του παιχνιδιού</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Οι πιο αργές κινήσεις δεν μετρούν ως σάρωση</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Αν προσομοιώνεται DualShock 4 ή DualSense</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Ένα σύντομο άγγιγμα πατά το αριστερό κουμπί του ποντικιού</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Ο μοχλός δεν επιστρέφει αμέσως όταν σηκώνεται το δάχτυλο</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Ποιο μέρος της επιφάνειας αφής αντιστοιχεί σε όλη την οθόνη</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Χωρίς αλλαγή</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Τα χρώματα αλλάζουν κυκλικά</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Βοηθά όταν ένα φθαρμένο κουμπί πατιέται δύο φορές</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Εφαρμόζεται μετά την αποθήκευση</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Εκκίνηση προγράμματος</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Μαζί με αυτό το προφίλ</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>Δόνηση DualSense</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Ποιο χειριστήριο βλέπουν τα παιχνίδια. Εφαρμόζεται μετά την αποθήκευση</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Ρυθμίζεται στο ίδιο το χειριστήριο</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Το χρώμα αλλάζει ομαλά όσο αδειάζει η μπαταρία. Με ουράνιο τόξο, τα χρώματά του ξεθωριάζουν</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Αλλάζει το προφίλ και ισχύει αμέσως</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Δοκιμή μοτέρ</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Μέχρι να πατηθεί ξανά ή να λήξει ο χρόνος παρακάτω. Απαιτεί χειριστήριο</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Δυνατό</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Αδύναμο</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Σκανδάλες εικονικού χειριστηρίου</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Χωρίς τροποποιητή</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — τώρα {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Ο δείκτης κινείται όσο κρατιέται το κουμπί ή ο μοχλός</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Σημείο στην οθόνη</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>Ο δείκτης ακολουθεί τη θέση του μοχλού</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Δόνηση όσο είναι πατημένο το κουμπί</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Δυνατό μοτέρ, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Αδύναμο μοτέρ, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Δοκιμή</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Απαιτεί συνδεδεμένο χειριστήριο</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Δόνηση</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Άλλο χρώμα όσο είναι πατημένο το κουμπί</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Αναβόσβημα</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — σταθερό φως</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Μακροεντολή φωτεινής μπάρας</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Ένα πάτημα παίζει τα εγγεγραμμένα χρώματα το ένα μετά το άλλο</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Αλλαγή ευαισθησίας ποντικιού</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Για τον δείκτη που ελέγχεται με κουμπιά και μοχλούς, όσο κρατιέται αυτό το κουμπί</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Αλλαγή</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Επεξεργάζεστε την κανονική ενέργεια. Για δεύτερη, επιλέξτε τροποποιητή: όσο κρατιέται, η δεύτερη ενέργεια εκτελείται αντί για την κανονική.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>Επεξεργάζεστε την ενέργεια για {0}. Για να την αφαιρέσετε, πατήστε «Προεπιλογή» και μετά «Αποθήκευση».</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Προσθήκη χρώματος</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>Συχνότητα ερωτημάτων DS4 μέσω BT</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Παλιό</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>Αναβόσβημα φωτεινής μπάρας σε υψηλή καθυστέρηση</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Εικονίδιο</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Εικονικές θέσεις</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>Εναλλαγή προφίλ με σάρωση στην επιφάνεια αφής</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>Έλεγχος κάθε</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Χειριστήριο-αντίγραφο</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>Αναλυτικό αρχείο καταγραφής</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Εκτέλεση ως</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>Αρχείο καταγραφής + ειδοποίηση</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Φωτεινό</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Μόνο αναλογικά</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Μόνο κουμπιά</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Αναλογικά + κουμπιά</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Νεκρή ζώνη</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Μέγιστη ζώνη</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Αντιστάθμιση νεκρής ζώνης</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Ανά άξονα</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Χειρισμός</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Κυβική</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Σχήμα νεκρής ζώνης</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Επιβραδυνόμενη κυβική</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Επιβραδυνόμενη τετραγωνική</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Αυξημένη ακρίβεια</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Γραμμική</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Μέγιστη έξοδος</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Καμπύλη εξόδου</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Λειτουργία εξόδου</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Τετραγωνική</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Ακτινική</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Τετράγωνος μοχλός</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Κατακόρυφη κλίμακα</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Αποτροπή αναπήδησης μοχλού</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Χρόνος αποτροπής αναπήδησης</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Επιφάνεια αφής</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Λειτουργεί μόνο με ViGEmBus 1.17.333.0 ή νεότερο</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Απόλυτο ποντίκι</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Επιλογές απόλυτου ποντικιού</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Εσωτερική ακτίνα</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Εγγραφή μακροεντολής</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Επιλέξτε τροποποιητή</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Ενεργοποίηση LED Home</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Γυροσκόπιο ζεύγους από</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Λειτουργία σύζευξης</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Λειτουργία LED Mute</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Λειτουργία LED παίκτη</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Σαρώσεις κατεύθυνσης</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Να επιτρέπεται η εναλλαγή της επιφάνειας αφής</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Πρόσθετα</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>Ως το τέρμα</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Φίλτρο θορύβου</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Χειρισμός (επιταχυνσιόμετρο)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Δυνατή</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Ύψος</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Καθυστέρηση βολής από τον γοφό</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Αποσύνδεση σε αδράνεια</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Φωτεινή μπάρα</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Σύνδεση προφίλ με το χειριστήριο</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Οθόνη απόλυτου ποντικιού</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Ενεργοποίηση διακομιστή</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Μέγιστη διαδρομή</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Ελάχιστος πολλαπλασιαστής</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Ελάχιστη διαδρομή</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Επιτάχυνση ποντικιού</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Μοχλός ως ποντίκι</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Ευαισθησία ποντικιού</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Πολλαπλασιαστής</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Άλλα</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Ενέργεια εξωτερικού δακτυλίου</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Κατώφλι εξωτερικού δακτυλίου</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Απευθείας</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Θύρα</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Προσθήκη δόνησης</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Αλλαγή χρώματος μπάρας</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>5ο κουμπί ποντικιού</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>4ο κουμπί ποντικιού</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Εισαγωγή αναμονής</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Φόρτωση προεπιλογής</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Μακροεντολή</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Αναπαραγωγή μία φορά</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Εγγραφή καθυστερήσεων</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Επανάληψη όσο κρατιέται</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Αποθήκευση προεπιλογής</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Για εγγραφή χρησιμοποιήστε πληκτρολόγιο/ποντίκι + χειριστήριο 1</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Περιστροφή</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Κωδικός σάρωσης</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Επιλεγμένο προφίλ</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Με τροποποιητή</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Επιστροφή στο κέντρο</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Δοκιμή δυνατού μοτέρ</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Δοκιμή αδύναμου μοτέρ</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Εναλλαγή</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Σκανδάλη δύο σταδίων</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>Διακομιστής UDP</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Χωρίς αντιστοίχιση</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Χρήση εξομάλυνσης</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Πλάτος</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>Κέντρο X</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Κέντρο Y</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Τρέχον</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Είσοδος αρ.</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput αρ.</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Χειριστήριο εξόδου</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Ζητήθηκε</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Φάκελος προγράμματος</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Ρυθμίσεις Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Έλεγχος μπαταρίας</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Αποσύνδεση Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Διπλό πάτημα</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Κράτημα</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Διατήρηση κατάστασης πλήκτρων</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Εκκίνηση προγράμματος</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Φόρτωση προφίλ</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Η μακροεντολή εγγράφηκε</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Κουμπί πολλών ενεργειών</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>πάτημα του κουμπιού επαναφοράς</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Πάτημα/εναλλαγή πλήκτρου</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>άφημα του κουμπιού επαναφοράς</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Επανάληψη όσο κρατιέται</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Εκτέλεση όταν αφεθούν τα κουμπιά</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Επιλέξτε ενέργεια-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Βαθμονόμηση τιμονιού γυροσκοπίου</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Εκτέλεση με τη σειρά</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Απλό πάτημα</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Επαναφορά όταν αφεθούν τα κουμπιά</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Απενεργοποίηση πλήκτρου με</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>φωτεινή μπάρα</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>ειδοποίηση</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Προσαρμοσμένο</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Υποστήριξη εικονικών χειριστηρίων</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Προηγμένη υποστήριξη</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[ΠΕΙΡΑΜΑΤΙΚΟ] Προσομοίωση γυροσκοπίου DS3</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Βαθμονόμηση μοχλού</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>Μετατόπιση άξονα X</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Μετατόπιση άξονα Y</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Αυτόματη βαθμονόμηση μοχλού</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Προτεραιότητα διεργασίας</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Η προτεραιότητα πραγματικού χρόνου απαιτεί εκτέλεση της εφαρμογής ως διαχειριστής.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Ειδοποίηση κατά την αλλαγή προφίλ</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Βαθμονόμηση γυροσκοπίου</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Ακύρωση τρέχουσας μακροεντολής</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Αν αυτή η μακροεντολή θα σταματά όποια εκτελείται τώρα</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Εξαγωγή ενεργειών</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Εναλλαγή θέσης μοτέρ</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Όλα τα συνδεδεμένα χειριστήρια θα αποσυνδεθούν. Συνέχεια;</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Επιβεβαίωση...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Λήψη *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Εγκατάσταση...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Χωρίς αντιστοίχιση</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>Δεν είναι δυνατή η επαναφορά: *Profile name*.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Διαγραφή προφίλ;</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Χρήση κωδικών σάρωσης πληκτρολογίου στη μακροεντολή</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Βαθμονόμηση προσομοίωσης τιμονιού</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Να επιτρέπεται η εναλλαγή της λειτουργίας ποντικιού με PS + κλικ επιφάνειας αφής.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Ενεργοποιήστε ξανά με PS + επιφάνεια αφής</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Αγγίξτε και κρατήστε για μεταφορά, τα απλά αγγίγματα έχουν μικρή καθυστέρηση</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Ιδανικό όταν η δεξιά πλευρά χρησιμοποιείται ως ποντίκι</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Υπάρχει ήδη ενέργεια με αυτό το όνομα</value>
+  </data>
+  <data name="Log" xml:space="preserve">
+    <value>Αρχείο καταγραφής</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>Έλεγχος XInput</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>Αντιγραφή</value>
+  </data>
+  <data name="Accel" xml:space="preserve">
+    <value>Επιτάχυνση</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Ενεργοποίηση με</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Κατώφλι στροφής</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Χρόνος στροφής, δ</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Ελάχιστη γωνία, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Βαθμονόμηση στροφής</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Επιλέξτε από τι θα ξεκινήσει το νέο προφίλ</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Αποστολή δεδομένων στο χειριστήριο</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — χωρίς αυτόματη διακοπή</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Ακριβές: πιο κοντά στα DualShock 4 και Xbox 360, προτείνεται. Παλιό: για παλιό υλικολογισμικό</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Αποστολή φωτισμού και δόνησης στο χειριστήριο. Απενεργοποιήστε το αν δεν υποστηρίζεται</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Χρήση και της γενικής έντασης δόνησης</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Καλύτερα ανενεργό: η γενική ένταση και η ρύθμιση του DualSense θα εφαρμόζονται μαζί</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Υποστήριξη χειριστηρίων Xbox</value>
+  </data>
+</root>

@@ -1,0 +1,2505 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Sürüm {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Yazarlar ve bileşenler</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Kısayollar</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Touchpad'in soluna tıklama — sol dokunma
+Touchpad'in sağına tıklama — sağ dokunma
+İki parmakla tıklama — çoklu dokunma
+Üst kısma tıklama — üst dokunma
+PS + Options veya PS'i 10 saniye basılı tutma — kumandayı ayır (yalnızca Bluetooth)
+Touchpad'e dokunma + PS — fare hareketini kapat (tıklamalar çalışmaya devam eder)
+Sağ alta tıklama — sağ tık
+İki parmak yukarı/aşağı* — kaydırma
+Dokunup basılı tutma* — sol tuşla sürükleme
+İki parmağı sola veya sağa kaydırma* — profil değiştirme
+
+* Etkinse</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>GNU GPL v3 lisanslıdır</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Kaynak kodu</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Uygulama</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Program eklenmedi</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Windows ile başlatıldığında pencere açılmaz, yalnızca sistem tepsisi simgesi görünür</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Kapatma düğmesi pencereyi sistem tepsisine gizler</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>USB veya Bluetooth ile bir kumanda bağlayın</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Kumandalar</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Kumandayı ayır</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Işık çubuğu rengi</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Ayarlar okunamadı: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Günlük boş</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Günlük kaydedildi: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Tepsiye küçült</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Eşik, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Program klasörünü aç</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Normalin üstünde</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Yüksek</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Gerçek zamanlı</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Profil bulunamadı</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Yuva türü</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Düzenlemek için bir program seçin</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Boş</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Tüm monitörler</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Güncellemeler</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Adres</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>USB ile bağlanınca Bluetooth'u kes</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>İki parmağı sola veya sağa kaydırma</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Sanal kumanda desteği hakkında</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Evet</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Hayır</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Bitti</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Sonra</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Kumanda</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Kumanda artık HidHide ile gizli: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>HidHide listesi değiştirilemedi. Penceresini kapatıp kumandayı yeniden bağlayın</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Sürücüler</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Sanal kumanda sürücüsü bulunamadı. Diğer sekmeleri açmak için usbip-win2 veya ViGEmBus yükleyin.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Sanal kumanda sürücüsü yüklü değil. Sanal kumandalar çalışmayacak</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Aygıt bildirimlerine kaydolunamadı</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Güç bildirimlerine kaydolunamadı</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Değişikliği uygulamak için DualGate'i yeniden başlatın</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Klasör bulunamadı: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>{0} sürümü hazır</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Sürümler sayfasını aç</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Ayarlar ve profiller nerede saklansın?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Hem programın yanında hem de AppData'da ayarlar bulundu. Hangisinin kullanılacağını seçin.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Sanal Xbox 360 ve DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Girişler ikilenmesin diye gerçek kumandayı oyunlardan gizler</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Olağan öykünmeyi yok sayan oyunlar için sanal klavye ve fare</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Yüklü</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Yüklü değil</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Yükle</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Yeniden yükle</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Hizmet durduruldu</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Kumandaları görmek için başlatın</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Yuvalar hizmet çalışırken değiştirilebilir</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Aygıt türü</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Kumanda seçenekleri</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Seçeneklerini değiştirmek için bir kumanda bağlayın</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Ayrı</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Birleşik</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Sağ</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Birden çok kumanda</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Pil yüzdesi</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Nabız</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Nabız</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Ad geçersiz karakterler içeriyor</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Bu ad zaten kullanılıyor</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Şablonlar</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Yeni profil</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>{0} için eylem</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Eylem seçin</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Touchpad tıklaması</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Fare</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Fare</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Mutlak fare</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Başka tuş</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Bir tuşa basın…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Yukarı taşı</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Aşağı taşı</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Sola taşı</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Sağa taşı</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Sol tuş</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Orta tuş</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Sağ tuş</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4. tuş</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5. tuş</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Tekerlek yukarı</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Tekerlek aşağı</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Hassasiyet</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Hassasiyet</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>“{0}” öncesine kaydet</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Kaydı durdur</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Tuşlara, bu alanın üzerinde fare tuşlarına veya kumanda düğmelerine basın</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Programlar arasında geç</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Dosyadan…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Titreşimi durdur</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Işık çubuğu rengini sıfırla</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Kayıtlı adım yok</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Adımı düzenle</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Adımı sil</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Bekleme, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Süre, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Basınca</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Bırakınca</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Basılı tutma, saniye</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Bağımsız değişkenler</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>%0'daki renk</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>%100'deki renk</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Bir ad girin</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>En az bir tetikleyici seçin</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Bir makro kaydedin</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Var olan bir program seçin</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Bir profil seçin</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Bir tuş seçin</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Geri alma tetikleyicisi seçin</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Şarjın nasıl gösterileceğini seçin</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Renkler farklı olmalı</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Özel eylem yok</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>“{0}” silinsin mi? Tüm profillerden kaybolacak.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>En yüksek çıkışı zorla</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Ters çevir</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>X'i ters çevir</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Y'yi ters çevir</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Yuvarlaklık</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Eğri noktaları</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Eğri düzenleyicisini aç</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Geri sekme eşiği</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Pil azken</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Yanıp sönme</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Başlama şarjı, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Yanıp sönme rengi</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>şarj oluyor</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Şarj olurken</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Gökkuşağı</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Şarj rengi</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Pile göre renk</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Tam tur, sn</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Gökkuşağı doygunluğu, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Titreme dengeleme</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Çift dokunma</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Sağ alt, sağ fare tuşu olsun</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Tıklamayı oyuna ilet</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Başlangıçta kapalı</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Döndürme, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>En düşük eşik</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>İztopu</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Sürtünme</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Basılıyken ters çevirmeyi kapat</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Touchpad düğmesi modu</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Tıklama</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Dokunma</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Bırakma</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Dokunma süresi, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Kaydırma hassasiyeti</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Yukarı kaydır</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Aşağı kaydır</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Sola kaydır</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Sağa kaydır</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Yukarı eğ</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Aşağı eğ</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Sola eğ</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Sağa eğ</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Çıkış çubuğu</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Sol çubuk</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Sağ çubuk</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Çubuk eksenleri</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>İkisi</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Yatay</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Dikey</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>En düşük X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>En düşük Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Dikey ölçek, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>En yüksek çıkış, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>En yüksek çıkışı sınırla</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Yumuşatma</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Yumuşatma yöntemi</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€ filtresi</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Ağırlıklı ortalama</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Kesim frekansı, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Düşük değer dururken daha kararlıdır ama hareket biraz gecikir</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Jiroskop ve ivmeölçerdeki küçük titremeleri giderir</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Hızlı harekete tepki</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Yüksek değer hızlı hareketlerde gecikmeyi azaltır ama titremeyi artırır</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Yumuşatma ağırlığı</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>En yüksek bölge X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>En yüksek bölge Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Bırakınca ortaya dön</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Açma düğmeleri</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Her zaman açık</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Düğmeler jiroskopu açar</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Koşul</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Hepsi basılı</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Herhangi biri basılı</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Direksiyon</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Direksiyon aralığı, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Kalibre et</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Jiroskop kalibrasyonu</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Kalibrasyondan önce kumandayı düz bir yüzeye koyun</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Yatay hareket</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Döndürme</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Yana eğme</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Ölü bölge X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Ölü bölge Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Gecikme, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Düğme sıçrama önleme, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Titreşim gücü, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>DualSense titreşim gücü</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Düğmeyi kumandada basarak seç</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Fare kayması, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Fare dikey ölçeği, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/sn, kayma {1:0.##} px/sn</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Boşta kalma süresi, dakika</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Başlatma</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Ayarlanmadı</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Kumandayı bağlayın ve düzenleyiciyi Kumandalar sekmesindeki kartından açın</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Çubuğu oynatıp bırakın. Durunca Kaydet'e basın: uygulama ortadan uzaklığını hatırlayıp çıkarır.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Algılanan kayma: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Profildeki geçerli düğmeler ve ayarlar değiştirilecek</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Ters</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>90° döndür</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>-90° döndür</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Yön tuşları</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Eylem düğmeleri</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Ok tuşları</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} yukarı</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} aşağı</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} sol</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} sağ</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Sağ {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Kumanda düğmeleri</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Eylem atamak için bir öğeye tıklayın. Hazır setler için sağ tıklayın</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Atamalar</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Değiştirmek için çift tıklayın</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Ata…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: hepsi birden</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Düzenleyici kaydedilmeden kapatılsın mı?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Jiroskop</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>İvmeölçer</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Jiroskop kalibre ediliyor…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Kumanda bağlı değil veya hizmet durdurulmuş</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Boş profil</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Touchpad sol</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Touchpad sağ</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Touchpad, iki parmak</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Touchpad, üst kısım</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Dokunma başladı</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Dokunma bitti</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} sonuna kadar</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>{0} basma</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: dış halka</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Touchpad'de parmak</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Touchpad'de iki parmak</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Klavye</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Fare hareketi</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>{0} ms bekle</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Eylem</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Özel eylem</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Tuş</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Devre dışı</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Tek kademe</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Hassas tetik</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Hassas tetik</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Kalçadan atış</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Kalçadan atış, tek kademe</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Tam tıklama</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Gecikme {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Yalnızca tam jiroskobu olmayan DualShock 3 için. Sanal kumandayı DualShock 4'e geçirir ve kaydedince hizmeti yeniden başlatır</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Profil adı</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Özel eylemler</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Hafif</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Oluştur</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Oluştur</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Oluştur</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>{0} kaydedilemedi</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>En yüksek</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Titreşimi durdurma süresi, saniye</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Düğme ve çubuklarla yönetilen fare</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Parlaklık</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Kalıcı: profil değişince veya oyun kumandası ayrılınca sanal kumanda sistemde kalır. Dinamik: kaldırılır.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Oyunların sanal Xbox 360 kumandasında gördüğü oyuncu numarası (1–4). DualShock 4'te yoktur</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Kumanda testi</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Oyun kumandası</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Oyun kumandası</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Kayma</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Gecikme normalden yüksek</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Düğmelere basın ve çubukları oynatın</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Basılan: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Sistemin gördüğü</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Windows'taki tüm oyun kumandaları. HidHide'da gizlenen kumandayı yalnızca orada izin verilen programlar görür.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Sistemde oyun kumandası yok</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Gizli</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Oyunlar görebilir</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Bilinmiyor: HidHide meşgul</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Kumandayı düz bir yüzeye koyun ve çubuklara dokunmayın. Test 10 saniye boyunca durma konumunu kaydeder.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Kayma testini başlat</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Testi yinele</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Ölçülüyor… {0} sn kaldı. Çubuklara dokunmayın.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Ortalama kayma</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>En büyük kayma</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Titreme</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>En uzak nokta</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Kayma yok</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Çubuk ortaya dönüyor.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Hafif kayma</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Bu yaygındır. Yüzde birkaçlık ölü bölge bunu gizler.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Belirgin kayma</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Karakter kendiliğinden hareket edebilir. Profilde ölü bölgeyi büyütün veya çubuğu kalibre edin.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Güçlü kayma</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Çubuk ortadan uzak. Büyük olasılıkla temizlenmesi veya değiştirilmesi gerekiyor.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Çubuk hareket ediyordu</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Sonuç doğru değil. Testi çubuklara dokunmadan yineleyin.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Sol motor</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Güçlü, yavaş titreşim</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Sol tutamağı hissedin: bu motor yavaş ve derin sallar.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Sağ motor</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Zayıf, hızlı titreşim</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Sağ tutamağı hissedin: bu motor ince ve hızlı titrer.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Tek başına hissetmek için bir motora tıklayın veya üzerinde gösterilen tetiğe basın.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Çalışıyor</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Zayıf</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Tıkırdıyor</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Çalışmıyor</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>İki motor da çalışıyor.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Bitti. Sonuç motor kartlarında gösteriliyor.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Denetimi başlat</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Motor {0} / {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Şimdi titreşiyor</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Ne hissettiniz?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Yinele</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Net titreşim</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Zar zor hissediliyor</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Tıkırtı veya sürtünme</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Hiçbir şey</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Kumanda düğmeleriyle yanıtlayabilirsiniz.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Modu değiştir</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Sabit</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Seçilen güçte düzgün titreşim.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Darbeler</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Art arda kısa titreşimler.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Kalp atışı</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>İki kısa vuruş ve bir ara.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Artan</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Sıfırdan seçilen güce yükselir: motorun ne zaman dönmeye veya tıkırdamaya başladığını gösterir.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Sol ve sağ</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Motorlar sırayla çalışır.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Vuruş</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Hızla sönen sert bir vuruş.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Titreşimi aç</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Titreşimi kapat</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Titrerken kaydırıcıları oynatabilirsiniz. 30 saniye sonra kendiliğinden durur. L2 ve R2 kendi motorlarını sürer: ne kadar sert basarsanız o kadar güçlü.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Hafif titreşim</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Orta titreşim</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Güçlü titreşim</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Kaplanan yüzey</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Parmaklar (şimdi / en çok)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Tıklamalar</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Düzelt</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Geçerli yönü tam karşı olarak al</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Kumandayı eğip döndürün: model hareketlerini yinelemeli.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Kumanda duruyor. Jiroskop {0:0.0} °/s gösteriyor, bu normal.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Kumanda duruyor ama jiroskop {0:0.0} °/s gösteriyor. Kalibre edin.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Kumanda hareket verisi göndermiyor.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Kumandayı birkaç saniye bırakın: jiroskop kendini kalibre eder.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Eğim</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Dönüş</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Yatış</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Sol-sağ (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Yukarı-aşağı (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>İleri-geri (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Gösterilecek kumanda</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Sanal DualSense / Edge ve diğerleri. Bilgisayarı yeniden başlatmak gerekir</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Kaldırılıyor…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>{0} kaldırılsın mı? Kendi kaldırma programı açılacak. Sonrasında Windows'u yeniden başlatmak gerekebilir.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows'ta {0} için kaldırma programı yok: kayıt bir sistem güncellemesinde kaybolmuş olabilir. Önce “Yeniden yükle”, sonra “Kaldır” düğmesine basın.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Otomatik: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Sanal kumanda sürücüsü</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Sanal Xbox 360 ve DS4 sürücüsü. Kullanılan: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Mikrofon</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Sol kulakçık</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Sağ kulakçık</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>usbip-win2 sürücüsü gerekir. Yoksa yerine Xbox 360 veya DualShock 4 kumandası kullanılır</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Dokunsal geri bildirim</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Uyarlanabilir tetikler</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Uyarlanabilir tetikler yalnızca DualSense ve DualSense Edge'de vardır. Diğer kumandalarda bu ayarlar bir şey yapmaz</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Oyunlar tetik efektlerini yalnızca DualSense'e gönderir. Almak için profilde sanal DualSense seçin. Profil efektleri her kumandayla çalışır</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Oyundan gelen efektler</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Profil sanal DualSense kullanınca oyunlar gönderir</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Hem oyun hem profil efekt ayarlarsa</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Oyun öncelikli</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Profil öncelikli</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Tetikler oyun titreşimiyle sallansın</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Yalnızca R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Yalnızca L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Tetik, daha güçlü motorun gücünde tutamaklarla birlikte sallanır. Bu sırada tetiğin efektinin yerini alır</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>İki tetik</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Hazır efekt</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Seçilmedi</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Dengeli silah</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Yumuşak direnç</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Sert direnç</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Tabanca</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Tüfek</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Makineli tüfek</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Makineli tüfek</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Yol dokusu</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Efekt</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Efekt yok</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Efekt yok</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Direnç</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Direnç</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Silah</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Silah</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Artan</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Yay</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Yay</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Oyundan alındı</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Güç, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Başlangıç</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Bitiş</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Testi başlat</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Testi durdur</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Profil kullanılmasa bile kumandanın tetikleri tablodaki efektleri alır. Bu sırada düğmeler ve tetikler başka bir şey yapmaz</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Güç (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Bitiş gücü (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Geri tepme gücü (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Frekans, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Oyunda efekti tetikleyin, sonra düğmeye basın</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Son oyun efektini al</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Oyun henüz efekt göndermedi. Profil sanal DualSense kullanmalı</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>Ses üzerinden HD titreşim</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Oyunlar bunu ses olarak gönderir. DualSense olduğu gibi çalar, diğer kumandalar normal motorlarını kullanır</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Normal titreşim yumuşak</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense motorları taklit etmek yerine iki ton çalar</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Yumuşak titreşim gücü, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Sesten titreşim</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Kumanda basla titreşir: patlamalar, motorlar, müzik. Her kumandayla çalışır</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Dinlenecek ses</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Tüm programlar</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Etkin pencere</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Tam ekran pencere</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Az olunca ayrı vuruşlar, çok olunca sürekli gürleme verir</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Oyunun kendisi titreştirince</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Sessiz kal</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Değiştir</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Sabit uğultu</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Bas</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Vuruş güçlendirme, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Tüm ses</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Yalnızca vuruşlar</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>En yüksek frekans, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Yumuşaklık, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Sessizlik eşiği, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Oyundan</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Sesten</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Motorlar</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Oyun efektlerini görmek için profilde sanal DualSense seçin</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Dörtnal</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Titreşim</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Başka efekt</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Ayarlanmamış</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Oyun ayarladı</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Profil ayarladı</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Oyun titreşimini izler</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Destek, ilk kez kumanda bağladığınızda kendiliğinden açılır. Kumandayı Steam gibi başka bir program yönetiyorsa kapatın</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Gelişmiş ayarlar</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Ek oyun klasörü. Steam kitaplıkları bu olmadan da bulunur</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>İmlecin hareket edeceği ekran. Yalnızca profilde touchpad mutlak fare modundaysa veya bu eylem bir çubuğa ya da düğmeye atanmışsa çalışır</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>birincil</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC, müzik ve sahne yazılımlarının ağ protokolüdür. Başka bir programın kumanda düğmelerine basmasını ve girişini almasını sağlar</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Jiroskop ve düğmeleri DSU (Cemuhook) destekleyen programlara gönderir: Cemu, Dolphin ve Ryujinx öykünücüleri</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX oyun modları</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>DSX uygulaması için yapılan modlar tetikleri ve ışığı yönetir. Tetikler DualSense ister, ışık rengi DualShock 4'te de değişir</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Mod komutlarını kabul et</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Moddakiyle aynı, genellikle 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>127.0.0.1 adresinde hazır, bağlantı noktası {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>{0} bağlantı noktasını DSX veya bir DS4Windows çatalı gibi başka bir program kullanıyor. Onu kapatın veya başka bir numara seçin</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Mod ayarladı</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Bu kumanda, ikinci veya başka birinden sonra bağlansa bile hep seçilen profille başlar</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Kumandayı gizle</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Oyunlar yalnızca sanal kumandayı görür, giriş ikilenmez</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Öykünülen kumanda</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Oyunların gördüğü kumanda. Profile kaydedilir</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Öykünme yok</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Özel ışık</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Profildeki yerine yalnızca bu kumandaya özel renk</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Profili düzenle</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Kırmızı</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Yeşil</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Mavi</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Hazır renkler</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Kendi profiline gerek duyan programları seçin</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Yeni program bulunamadı</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows bu klasörlerin okunmasına izin vermedi, içlerindeki programlar atlandı:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Gizle</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Başlat'a sabitlenmiş programları ekle</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Kumandadaki düğmelere basın…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Önce bir kumanda bağlayın ve hizmeti başlatın.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Önceki profile döndüren düğmeler</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Tuşu bırakan düğmeler</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Profil yalnızca düğmeler basılıyken etkindir</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Jiroskop bölümündeki direksiyon için: orta, 90° sol ve sağ</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Kumandayı düz bir yüzeye koyun: kayma yeniden ölçülür</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Kaydedilmedi</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Olağan tuş basışlarını yok sayan oyunlar için</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Makro, tetikleyici düğmeler bırakılınca başlar</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Aynı düğmeli makrolar aynı anda değil, sırayla çalışır</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Makronun basılı bıraktığı tuşlar bittikten sonra da basılı kalır</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Tetikleyici düğmeler basılı oldukça makro baştan başlar</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Makroyu çalıştır</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Makroyu durdur</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Doğru pencereye geçin: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Bağla</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Çubuklar</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Tetikler</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Bul</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Al</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Tetik yolu boyunca güç</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: sol / sağ</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: ileri / geri</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Kullan</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Eğri türü</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Dış halkayı ters çevir</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Hızlı harekette fare ivmesi</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Yavaşlama süresi, sn</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Yatay</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Dikey</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>İki eksen</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Kumandanın hangi hareketi bunu yapar</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Kapalı: düğmeler onu duraklatır</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Tek basışla aç</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Kapatmak için yeniden basın. Düğmeyi basılı tutmak gerekmez</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Kumandayı eğmek direksiyonu çevirir. Gönderileceği ekseni seçin</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Direksiyon kalibrasyonu</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Yok sayılan yavaş hareketler</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>El titremesi engel olmasın diye küçük hareketleri yumuşatır</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Çubuğun hareket etmeye başladığı hız</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Çubuğun sonuna kadar eğildiği hız</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Oyunun ölü bölgesini aşmak için en az eğim</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Daha yavaş hareketler kaydırma sayılmaz</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>DualShock 4 veya DualSense öykünülüyorsa</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Kısa dokunuş sol fare tuşuna basar</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Parmak kalkınca çubuk hemen geri dönmez</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Touchpad'in hangi kısmı tüm ekrana denk gelir</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Değişmez</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Renkler sırayla döner</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Yıpranmış düğme iki kez basıyorsa işe yarar</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Kaydedince uygulanır</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Program başlat</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Bu profille birlikte</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSense titreşimi</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Oyunların gördüğü kumanda. Kaydedince uygulanır</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Kumandanın kendisinde ayarlanır</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Pil azaldıkça renk yavaşça değişir. Gökkuşağı açıkken renkleri solar</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Profili değiştirir ve hemen etki eder</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Motor testi</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Yeniden basılana veya aşağıdaki süre dolana kadar. Kumanda gerekir</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Güçlü</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Zayıf</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Sanal kumanda tetikleri</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Değiştirici yok</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — şimdi {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Düğme veya çubuk tutuldukça imleç hareket eder</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Ekrandaki yer</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>İmleç çubuğun konumunu izler</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Düğme basılıyken titreşim</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Güçlü motor, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Zayıf motor, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Dene</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Bağlı kumanda gerekir</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Titret</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Düğme basılıyken başka renk</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Yanıp sönme</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — sabit ışık</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Işık çubuğu makrosu</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Bir basış kaydedilen renkleri sırayla oynatır</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Fare hassasiyetini değiştir</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Bu düğme basılıyken düğme ve çubuklarla yönetilen imleç için</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Değiştir</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Normal eylemi değiştiriyorsunuz. İkincisini eklemek için bir değiştirici seçin: basılı tutulurken normalin yerine ikinci eylem çalışır.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>{0} için eylemi değiştiriyorsunuz. Kaldırmak için “Varsayılan”, sonra “Kaydet” düğmesine basın.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Renk ekle</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>Öykünülen kumanda</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>Eylemin tetiklendiği eşik</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>BT üzerinden DS4 yoklama hızı</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>Doğru</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Eski</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>Durdurunca Bluetooth'u kes</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>Gecikme yüksekken ışık çubuğunu yakıp söndür</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Simge</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>Tepsi yerine görev çubuğuna küçült</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Sanal yuvalar</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Bağla</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>Bilinmeyen programlarda varsayılan profile dön</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Çıkar</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>Denetleme aralığı</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>Dışarıdan OSC denetimi ve izleme</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>İzleme iletilerini yorumla</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>DS4 kumanda desteği</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>DualSense kumanda desteği</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>JoyCon kumanda desteği</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Switch Pro kumanda desteği</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Taklit kumanda</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>Aygıt seçenekleri</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Çalıştırma biçimi</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Profil değişimini şununla göster</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Yalnızca analog</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Yalnızca düğmeler</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analog + düğmeler</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Ölü Bölge</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>En Yüksek Bölge</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Ölü Bölge Dengeleme</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Eksene göre</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Denetimler</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Kübik</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Ölü Bölge Şekli</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Yavaşlayan kübik</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Yavaşlayan karesel</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Artırılmış Hassasiyet</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Doğrusal</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>En Yüksek Çıkış</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Çıkış Eğrisi</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Çıkış Modu</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Karesel</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Dairesel</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Kare Çubuk</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Dikey Ölçek</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Geri Sekme Önleme</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Geri sekme önleme süresi</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Touchpad</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Yalnızca ViGEmBus 1.17.333.0 ve sonrasıyla çalışır</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Mutlak Fare</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Mutlak fare seçenekleri</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>İç Yarıçap</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Makro Kaydet</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Değiştirici seçin</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Home LED'ini aç</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Çiftin jiroskopu</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Birleştirme Modu</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Mute LED Modu</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Oyuncu LED Modu</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Yönlü kaydırma</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Touchpad'i açıp kapatmaya izin ver</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Ek</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>Sonuna kadar</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Gürültü Süzgeci</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Denetimler (ivmeölçer)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Güçlü</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Yükseklik</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Kalçadan Atış Gecikmesi</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Boştayken Ayır</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Işık Çubuğu</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Profili kumandaya bağla</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Mutlak fare monitörü</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Sunucuyu aç</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>En Uzun Yol</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>En Düşük Çarpan</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>En Kısa Yol</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Fare İvmesi</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Fare gibi çubuk</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Fare Hassasiyeti</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Çarpan</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Dış Halka Eylemi</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Dış Halka Eşiği</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Doğrudan Aktarım</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Bağlantı noktası</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Titreşim Ekle</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Işık Çubuğu Rengini Değiştir</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>5. Fare Tuşu</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>4. Fare Tuşu</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Bekleme Ekle</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Şablon Yükle</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Bir Kez Oynat</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Gecikmeleri Kaydet</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Basılıyken Yinele</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Şablonu Kaydet</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Kayıt için Klavye/Fare + 1. Kumandayı kullanın</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Döndürme</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Tuş Kodu</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Seçili Profil</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Değiştiriciyle</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Ortaya dön</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Güçlü Motoru Dene</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Zayıf Motoru Dene</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Aç/kapat</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>İki kademeli tetik</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>UDP Sunucusu</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Atanmamış</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Yumuşatma Kullan</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Genişlik</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>X Ortası</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Y Ortası</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Etkin</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Geçerli</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Giriş no</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput no</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Çıkış Kumandası</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>İstenen</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Program Klasörü</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Bluetooth Ayarları</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Pil Durumunu Göster</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Bluetooth'u Kes</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Çift Basış</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Basılı Tutma</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Tuş durumunu koru</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Program başlat</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Profil yükle</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Makro Kaydedildi</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Çok Eylemli Düğme</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>geri alma tetikleyicisine basınca</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Tuşa bas/aç-kapat</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>geri alma tetikleyicisini bırakınca</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Basılıyken yinele</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Tetikleyici bırakılınca çalıştır</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Bir eylem seçin-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Jiroskop direksiyonunu kalibre et</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Sırayla çalıştır</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Tek Basış</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Tetikleyici bırakılınca geri al</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Tuşu kapatma yolu</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>ışık çubuğuyla</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>bildirimle</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Sanal Kumanda Desteği</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Gelişmiş Destek</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[DENEYSEL] DS3 jiroskop benzetimi</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Çubuk Kalibrasyonu</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>X Ekseni Kayması</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Y Ekseni Kayması</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Çubuğu otomatik yeniden kalibre et</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>İşlem önceliği</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Gerçek zamanlı öncelik için uygulamayı yönetici olarak çalıştırmak gerekir.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Profil değişimini bildir</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Jiroskopu kalibre et</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Çalışan makroyu iptal et</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Bu makronun o anda çalışan makroyu durdurup durdurmayacağını belirler</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Eylemleri dışa aktar</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Motorları değiştir</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Bağlı tüm kumandalar ayrılacak. Devam edilsin mi?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Onayla...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>İndiriliyor: %*number*</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Yükleniyor...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Atanmamış</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Geri Yükle</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>*Profile name* geri yüklenemez.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Profil silinsin mi?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Makroda klavye tuş kodlarını kullan</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Direksiyon öykünmesi kalibrasyonu</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Fare işlevini PS + Touchpad tıklamasıyla açıp kapatmaya izin ver.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>PS + Touchpad ile yeniden açın</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Sürüklemek için dokunup tutun, tek dokunuşlarda hafif gecikme olur</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Sağ taraf fare olarak kullanıldığında en iyisi</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Bu adda bir eylem zaten var</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>Kumandalar</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Durdur</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>Başlat</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Yukarı taşı</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Aşağı taşı</value>
+  </data>
+  <data name="NoControllersConnected" xml:space="preserve">
+    <value>Bağlı kumanda yok (en fazla {0})</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Güncellemeleri denetle</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Değişiklik günlüğü</value>
+  </data>
+  <data name="Accel" xml:space="preserve">
+    <value>İvme</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Tetikleyici</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Dönüş eşiği</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Dönüş süresi, sn</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>En küçük açı, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Dönüş kalibrasyonu</value>
+  </data>
+  <data name="NewAction" xml:space="preserve">
+    <value>Yeni eylem</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Yeni profilin neyle başlayacağını seçin</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Kumandaya veri gönder</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — otomatik durdurma yok</value>
+  </data>
+  <data name="TouchTap" xml:space="preserve">
+    <value>Dokunma</value>
+  </data>
+  <data name="AddDirectory" xml:space="preserve">
+    <value>Klasör ekle</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Windows ile başlat</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Küçültülmüş başlat</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Kapatınca küçült</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Özel exe adı</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Açılışta güncellemeleri denetle</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Doğru: DualShock 4 ve Xbox 360'a daha yakın, önerilir. Eski: eski aygıt yazılımı için</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Işığı ve titreşimi oyun kumandasına gönderir. Kumanda desteklemiyorsa kapatın</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Genel titreşim gücünü de uygula</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Kapalı kalması önerilir: genel güç ile DualSense'in kendi ayarı birlikte etki eder</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Xbox Denetleyici Desteği</value>
+  </data>
+</root>

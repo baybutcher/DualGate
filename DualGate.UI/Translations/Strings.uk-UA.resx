@@ -1,0 +1,2686 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Про програму</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Версія {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Автори та компоненти</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Гарячі клавіші</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Клацання лівою частиною тачпада — лівий дотик
+Клацання правою частиною — правий дотик
+Клацання двома пальцями — мультидотик
+Клацання верхньою частиною — верхній дотик
+PS + Options або утримання PS 10 секунд — від'єднати геймпад (лише Bluetooth)
+Дотик до тачпада + PS — вимкнути рух миші (клацання й далі працюють)
+Клацання праворуч унизу — права кнопка
+Два пальці вгору/вниз* — прокручування
+Торкнутися й утримувати* — перетягування лівою кнопкою
+Змах двома пальцями вліво або вправо* — зміна профілю
+
+* Якщо ввімкнено</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Ліцензія GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Вихідний код</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Програма</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Програм не додано</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Під час запуску разом із Windows вікно не відкривається, лише значок у треї</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Кнопка закриття ховає вікно в трей</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Під'єднайте геймпад через USB або Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Геймпади</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Від'єднати геймпад</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Вийти</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Колір підсвітки</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Не вдалося прочитати налаштування: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Журнал порожній</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Журнал збережено: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Згортати в трей</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Поріг, мс</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Відкрити</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Відкрити папку програми</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Вище звичайного</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Високий</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Звичайний</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Звичайний</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Звичайний</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Реального часу</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Профілів не знайдено</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Тип слота</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Виберіть програму для налаштування</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Порожньо</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Усі монітори</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Оновлення</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Адреса</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Вимикати Bluetooth після під'єднання через USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Змах двома пальцями вліво або вправо</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Про віртуальні геймпади</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>ОК</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Так</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Ні</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Пізніше</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Увімкнено</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Вимкнено</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Геймпад</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Геймпад тепер прихований через HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>Не вдалося змінити список HidHide. Закрийте його вікно й під'єднайте геймпад знову</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Драйвери</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Драйвер віртуальних геймпадів не знайдено. Установіть usbip-win2 або ViGEmBus, щоб відкрити інші вкладки.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Драйвер віртуальних геймпадів не встановлено. Віртуальні геймпади не працюватимуть</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Не вдалося підписатися на сповіщення про пристрої</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Не вдалося підписатися на сповіщення про живлення</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Перезапустіть DualGate, щоб застосувати зміну</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Папку не знайдено: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Доступна версія {0}</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Відкрити сторінку випусків</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Де зберігати налаштування та профілі?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Налаштування знайдено і поруч із програмою, і в AppData. Виберіть, які використовувати.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Віртуальні Xbox 360 і DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Ховає справжній геймпад від ігор, щоб натискання не дублювалися</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Віртуальні клавіатура й миша для ігор, які не бачать звичайної емуляції</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Установлено</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Не встановлено</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Установити</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Перевстановити</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Службу зупинено</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Запустіть її, щоб побачити геймпади</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Слоти можна змінювати, коли служба працює</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Тип пристрою</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Параметри геймпада</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Під'єднайте геймпад, щоб змінити його параметри</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Окремо</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Разом</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Лівий</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Правий</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Кілька геймпадів</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Відсоток заряду</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Пульсація</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Пульсація</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Назва містить недопустимі символи</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Така назва вже є</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Шаблони</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Новий профіль</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Дія для {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Виберіть дію</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Клацання тачпада</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Миша</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Миша</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Абсолютна миша</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Інша клавіша</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Натисніть клавішу…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Рух угору</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Рух униз</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Рух ліворуч</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Рух праворуч</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Ліва кнопка</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Середня кнопка</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Права кнопка</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4-та кнопка</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5-та кнопка</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Коліщатко вгору</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Коліщатко вниз</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Чутливість</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Чутливість</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Макрос</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Макрос</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Записати</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Записати перед «{0}»</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Зупинити запис</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Натискайте клавіші, кнопки миші над цим полем або кнопки геймпада</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Перемикання програм</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>З файлу…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Зупинити вібрацію</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Скинути колір підсвітки</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Кроків не записано</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Змінити крок</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Видалити крок</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Пауза, мс</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Тривалість, мс</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Після натискання</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Після відпускання</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Утримувати, секунд</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Аргументи</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Колір при 0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Колір при 100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Введіть назву</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Виберіть хоча б одну кнопку запуску</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Запишіть макрос</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Виберіть наявну програму</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Виберіть профіль</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Виберіть клавішу</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Виберіть кнопку скасування</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Виберіть, як показувати заряд</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Кольори мають відрізнятися</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Особливих дій немає</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Видалити «{0}»? Дія зникне з усіх профілів.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Завжди максимальний вихід</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Інвертувати</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Інвертувати X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Інвертувати Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Округлення</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Точки кривої</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Відкрити редактор кривої</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Поріг відскоку</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>За низького заряду</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Блимання</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Починати із заряду, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Колір блимання</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>заряджається</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Під час заряджання</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Веселка</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Колір заряджання</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Колір за зарядом батареї</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Повне коло, с</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Насиченість веселки, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Компенсація тремтіння</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Подвійний дотик</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Правий нижній кут як права кнопка миші</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Передавати клацання грі</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Спочатку вимкнено</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Поворот, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Мінімальний поріг</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Трекбол</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Тертя</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Вимикати інверсію під час утримання</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Режим кнопки тачпада</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Клацання</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Дотик</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Відпускання</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Тривалість дотику, мс</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Чутливість прокручування</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Змах угору</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Змах униз</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Змах ліворуч</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Змах праворуч</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Нахил угору</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Нахил униз</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Нахил ліворуч</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Нахил праворуч</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Вихідний стік</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Лівий стік</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Правий стік</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Осі стіка</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Обидві</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Горизонтальна</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Вертикальна</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Мінімум X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Мінімум Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Масштаб по вертикалі, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Максимальний вихід, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Обмежити максимальний вихід</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Згладжування</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Спосіб згладжування</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>Фільтр 1€</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Зважене середнє</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Частота зрізу, Гц</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Що менше, то спокійніше в стані спокою, але рух трохи запізнюється</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Прибирає дрібне тремтіння гіроскопа й акселерометра</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Відгук на швидкий рух</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Що більше, то менша затримка швидких рухів, але сильніше тремтіння</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Вага згладжування</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Максимальна зона X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Максимальна зона Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Повертати в центр після відпускання</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Кнопки ввімкнення</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Завжди ввімкнено</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Кнопки вмикають гіроскоп</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Умова</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Натиснуто всі</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Натиснуто будь-яку</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Кермо</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Діапазон керма, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Калібрувати</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Калібрування гіроскопа</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Перед калібруванням покладіть геймпад на рівну поверхню</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Горизонтальний рух</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Поворот</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Нахил убік</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Мертва зона X, °/с</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Мертва зона Y, °/с</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Затримка, мс</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Захист від подвійних натискань, мс</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Сила вібрації, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>Потужність вібрації DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Вибирати кнопку натисканням на геймпаді</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Зсув миші, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Масштаб миші по вертикалі, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} пкс/с, зсув {1:0.##} пкс/с</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Час бездіяльності, хвилин</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Не запускати</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Не задано</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Під'єднайте геймпад і відкрийте редактор з його картки на вкладці «Геймпади»</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Порухайте стіком і відпустіть. Коли він зупиниться, натисніть «Зберегти»: програма запам'ятає відхилення від центру й відніматиме його.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Знайдений дрейф: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Поточні кнопки й налаштування профілю буде замінено</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Інвертовано</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Повернути на 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Повернути на -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Хрестовина</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Кнопки дій</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Стрілки</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} угору</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} униз</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} ліворуч</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} праворуч</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Правий {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Стрілка</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Кнопки геймпада</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Клацніть елемент, щоб призначити дію. Права кнопка миші — готові набори</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Призначення</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Двічі клацніть, щоб змінити</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Призначити…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: усе разом</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Закрити редактор без збереження?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Гіроскоп</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Акселерометр</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Калібрування гіроскопа…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Геймпад не під'єднано або службу зупинено</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Порожній профіль</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Тачпад ліворуч</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Тачпад праворуч</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Тачпад, два пальці</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Тачпад, верхня частина</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Початок дотику</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Кінець дотику</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} до упору</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>Натискання {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: зовнішнє кільце</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Палець на тачпаді</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Два пальці на тачпаді</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Клавіатура</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Рух миші</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Пауза {0} мс</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Дія</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Особлива дія</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Програма</value>
+  </data>
+  <data name="Program" xml:space="preserve">
+    <value>Програма</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Профіль</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Клавіша</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Вимкнено</value>
+  </data>
+  <data name="DualSRumbleModeDisabled" xml:space="preserve">
+    <value>Вимкнено</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Лише один ступінь</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Легкий спуск</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Легкий спуск</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Стрільба від стегна</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Стрільба від стегна, один ступінь</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Повне натискання</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Затримка {0:0.0} мс</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Лише для DualShock 3, у якого немає повного гіроскопа. Перемикає віртуальний геймпад на DualShock 4 і після збереження перезапускає службу</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Назва профілю</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Особливі дії</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Легка</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Створити</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Створити</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Створити</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>Не вдалося зберегти {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Максимальна</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>мс</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Гц</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Зупиняти вібрацію через, секунд</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Миша від кнопок і стіків</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Яскравість</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Постійний: віртуальний геймпад лишається в системі після зміни профілю або від'єднання геймпада. Динамічний: його буде прибрано.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Номер гравця (1–4), який ігри бачать у віртуального Xbox 360. У DualShock 4 його немає</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Тест геймпада</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Ігровий пристрій</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Ігровий пристрій</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Дрейф</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Затримка більша, ніж зазвичай</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Натискайте кнопки й рухайте стіки</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Натиснуто: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Як бачить система</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Усі геймпади, наявні у Windows. Прихований у HidHide геймпад бачать лише дозволені там програми.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Геймпадів у системі немає</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Оновити</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Приховано</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Видно іграм</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Невідомо: HidHide зайнято</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Покладіть геймпад на рівну поверхню й не торкайтеся стіків. Тест 10 секунд записує, де вони стоять у спокої.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Почати тест дрейфу</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Повторити тест</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Вимірювання… залишилося {0} с. Не торкайтеся стіків.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Середній дрейф</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Найбільший дрейф</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Тремтіння</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Найдальша точка</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Дрейфу немає</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Стік повертається в центр.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Невеликий дрейф</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Таке буває часто. Мертва зона в кілька відсотків його сховає.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Помітний дрейф</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Персонаж може рухатися сам. Збільште мертву зону в профілі або відкалібруйте стік.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Сильний дрейф</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Стік стоїть далеко від центру. Імовірно, його треба почистити або замінити.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Стік рухався</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Результат неточний. Повторіть тест, не торкаючись стіків.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Лівий мотор</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Сильна повільна вібрація</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Відчуйте ліву ручку: цей мотор трясе повільно й глибоко.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Правий мотор</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Слабка швидка вібрація</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Відчуйте праву ручку: цей мотор дзижчить дрібно й швидко.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Клацніть мотор, щоб відчути його окремо, або натисніть показаний на ньому курок.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Працює</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Слабкий</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Деренчить</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Не працює</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Обидва мотори працюють.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Готово. Результат видно на картках моторів.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Почати перевірку</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Мотор {0} з {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Зараз вібрує</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Що ви відчули?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Повторити</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Чітка вібрація</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Ледь відчутно</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Деренчання або скрегіт</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Нічого</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Відповідати можна кнопками геймпада.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Режим</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Режим</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Перемкнути режим</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Постійна</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Рівна вібрація вибраної сили.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Імпульси</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Короткі поштовхи один за одним.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Серцебиття</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Два короткі удари й пауза.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Наростання</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Росте від нуля до вибраної сили: видно, коли мотор починає крутитися або деренчати.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Ліворуч і праворуч</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Мотори працюють по черзі.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Удар</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Різкий удар, що швидко стихає.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Увімкнути вібрацію</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Вимкнути вібрацію</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Повзунки можна рухати під час вібрації. Через 30 секунд вона вимкнеться сама. L2 і R2 керують своїми моторами: що сильніше натиснуто, то сильніша вібрація.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Легка вібрація</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Середня вібрація</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Сильна вібрація</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Охоплена поверхня</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Пальці (зараз / макс.)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Клацання</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/с</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Вирівняти</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Вважати поточний напрямок прямим</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Нахиляйте й повертайте геймпад: модель має повторювати ваші рухи.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Геймпад лежить нерухомо. Гіроскоп показує {0:0.0} °/с, це нормально.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Геймпад лежить нерухомо, але гіроскоп показує {0:0.0} °/с. Відкалібруйте його.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Геймпад не надсилає даних про рух.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Відкладіть геймпад на кілька секунд: гіроскоп відкалібрується сам.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Нахил</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Поворот</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Крен</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Ліворуч-праворуч (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Угору-вниз (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Уперед-назад (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Загальне</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Який геймпад показувати</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Віртуальні DualSense / Edge та інші. Потрібно перезавантажити ПК</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Видалення…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Видалити {0}? Відкриється його власна програма видалення. Після неї може знадобитися перезавантажити Windows.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>У Windows немає програми видалення для {0}: запис міг зникнути під час оновлення системи. Натисніть «Перевстановити», потім «Видалити».</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Автоматично: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Драйвер віртуальних геймпадів</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Драйвер віртуальних Xbox 360 і DS4. Використовується: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Мікрофон</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Ліва пелюстка</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Права пелюстка</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Потрібен драйвер usbip-win2. Без нього замість цього буде Xbox 360 або DualShock 4</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Хаптика</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Адаптивні курки</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Адаптивні курки є лише в DualSense і DualSense Edge. На інших геймпадах ці налаштування нічого не роблять</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Ігри надсилають ефекти курків лише на DualSense. Щоб отримувати їх, виберіть у профілі віртуальний DualSense. Ефекти профілю працюють з будь-яким віртуальним геймпадом</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Ефекти з гри</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Ігри надсилають їх, коли в профілі вибрано віртуальний DualSense</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Коли ефект задають і гра, і профіль</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Головна гра</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Головний профіль</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Курки тремтять разом із вібрацією гри</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Лише R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Лише L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Курок тремтить разом із ручками із силою потужнішого мотора. У цей час це замінює його ефект</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Обидва курки</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Готовий ефект</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Не вибрано</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Звичайна зброя</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>М'який опір</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Жорсткий опір</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Пістолет</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Гвинтівка</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Кулемет</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Кулемет</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Дорожнє покриття</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Ефект</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Без ефекту</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Без ефекту</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Опір</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Опір</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Зброя</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Зброя</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Наростання</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Лук</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Лук</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Узято з гри</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Сила, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Початок</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Кінець</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Почати тест</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Зупинити тест</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Курки геймпада отримують ефекти з таблиці, навіть якщо профіль не використовується. Кнопки й курки в цей час більше нічого не роблять</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Сила (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Сила в кінці (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Сила віддачі (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Частота, Гц</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Викличте ефект у грі, потім натисніть кнопку</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Узяти останній ефект гри</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Гра ще не надсилала ефектів. У профілі має бути віртуальний DualSense</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>HD-вібрація через звук</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Ігри надсилають її як звук. DualSense відтворює його напряму, інші геймпади — звичайними моторами</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>М'яка звичайна вібрація</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense грає два тони замість імітації моторів</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Сила м'якої вібрації, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Вібрація зі звуку</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Геймпад вібрує під баси: вибухи, двигуни, музику. Працює з будь-яким геймпадом</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Що слухати</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Усі програми</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Активне вікно</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Вікно на весь екран</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Менше — окремі удари, більше — суцільний гул</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Коли вібрує сама гра</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Мовчати</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Додавати</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Замінювати</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Рівний гул</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Баси</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Підсилення ударів, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Увесь звук</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Лише удари</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Частоти до, Гц</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Плавність, мс</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Поріг тиші, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>З гри</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Зі звуку</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Мотори</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Щоб побачити ефекти гри, виберіть у профілі віртуальний DualSense</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Галоп</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Вібрація</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Інший ефект</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Не задано</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Задає гра</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Задає профіль</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Повторює вібрацію гри</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Підтримка вмикається сама, коли ви вперше під'єднуєте геймпад. Вимкніть її, якщо геймпадом керує інша програма, наприклад Steam</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Додаткові налаштування</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Додаткова папка з іграми. Бібліотеки Steam знаходяться й без неї</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Екран, яким рухається курсор. Працює, лише якщо тачпад у профілі в режимі абсолютної миші або цю дію призначено стіку чи кнопці</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>основний</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC — мережевий протокол музичних і сценічних програм. Дає іншій програмі натискати кнопки геймпада й отримувати його натискання</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Передає гіроскоп і кнопки програмам із підтримкою DSU (Cemuhook): емуляторам Cemu, Dolphin і Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>Моди для ігор DSX</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Моди, зроблені для програми DSX, керують курками й підсвіткою. Для курків потрібен DualSense, колір змінюється й на DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Приймати команди модів</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Такий самий, як у моді, зазвичай 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Вимкнено</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Готово на 127.0.0.1, порт {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Порт {0} зайнятий іншою програмою, наприклад DSX або іншою версією DS4Windows. Закрийте її або виберіть інший порт</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Задає мод</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Цей геймпад завжди починатиме з вибраного профілю, навіть якщо під'єднати його другим або після іншого</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Приховати геймпад</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Ігри бачать лише віртуальний геймпад, тому натискання не дублюються</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Віртуальний геймпад</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Геймпад, який бачать ігри. Зберігається в профілі</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Без емуляції</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Своя підсвітка</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Колір лише для цього геймпада замість кольору з профілю</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Змінити профіль</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Червоний</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Зелений</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Синій</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Готові кольори</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Виберіть програми, яким потрібен свій профіль</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Додати</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Нових програм не знайдено</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows не дозволила прочитати ці папки, програми в них пропущено:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Приховати</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Додати програми, закріплені в меню «Пуск»</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Натисніть кнопки на геймпаді…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Спершу під'єднайте геймпад і запустіть службу.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Кнопки, що повертають попередній профіль</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Кнопки, що відпускають клавішу</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Профіль діє, лише поки кнопки утримуються</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Для керма в розділі «Гіроскоп»: центр, 90° ліворуч і праворуч</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Покладіть геймпад на рівну поверхню: дрейф вимірюється заново</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Не записано</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Для ігор, які не помічають звичайних натискань клавіш</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Макрос починається, коли кнопки запуску відпущено</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Макроси з однаковими кнопками виконуються по черзі, а не одночасно</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Клавіші, які макрос лишив натиснутими, лишаються натиснутими й після нього</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Поки кнопки запуску утримуються, макрос починається знову</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Змінити</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Запустити макрос</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Зупинити макрос</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Перейдіть у потрібне вікно: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Прив'язати</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Стіки</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Курки</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Знайти</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Узяти</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Сила впродовж ходу курка</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: ліворуч / праворуч</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: уперед / назад</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Використати</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Вид кривої</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Інвертувати зовнішнє кільце</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Прискорення миші за швидкого руху</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Час сповільнення, с</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>По горизонталі</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>По вертикалі</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Обидві осі</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Який рух геймпада це робить</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Вимкнено: кнопки призупиняють його</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Вмикати одним натисканням</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Натисніть ще раз, щоб вимкнути. Утримувати кнопку не потрібно</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Нахил геймпада повертає кермо. Виберіть вісь, на яку його передавати</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Калібрування керма</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Повільні рухи, які пропускаються</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Пом'якшує дрібні рухи, щоб тремтіння рук не заважало</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Швидкість, з якої стік починає рухатися</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Швидкість, за якої він відхилений до кінця</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Найменше відхилення, щоб подолати мертву зону гри</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Повільніші рухи не вважаються змахами</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Якщо емулюється DualShock 4 або DualSense</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Короткий дотик натискає ліву кнопку миші</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Стік не вертається одразу, коли палець піднято</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Яка частина тачпада відповідає всьому екрану</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Без змін</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Кольори змінюються по колу</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Допомагає, коли зношена кнопка спрацьовує двічі</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Застосовується після збереження</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Запускати програму</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Разом із цим профілем</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>Вібрація DualSense</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Який геймпад бачать ігри. Застосовується після збереження</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Регулюється в самому геймпаді</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Колір плавно змінюється в міру розряджання батареї. Якщо ввімкнено веселку, її кольори бліднуть</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Змінює профіль і діє одразу</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Тест моторів</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>До наступного натискання або завершення часу нижче. Потрібен геймпад</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Сильний</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Слабкий</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Курки віртуального геймпада</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Без модифікатора</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — зараз {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Курсор рухається, поки утримується кнопка або стік</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Місце на екрані</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>Курсор повторює положення стіка</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Вібрація, поки кнопку натиснуто</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Сильний мотор, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Слабкий мотор, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Спробувати</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Потрібен під'єднаний геймпад</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Вібрувати</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Інший колір, поки кнопку натиснуто</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Блимання</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — рівне світло</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Макрос підсвітки</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Натискання програє записані кольори один за одним</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Змінити чутливість миші</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Для курсора, яким керують кнопки й стіки, поки утримується ця кнопка</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Змінити</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Ви змінюєте звичайну дію. Щоб додати другу, виберіть модифікатор: поки він утримується, друга дія працює замість звичайної.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>Ви змінюєте дію для {0}. Щоб прибрати її, натисніть «Типово», потім «Зберегти».</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Додати колір</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>Клієнт налаштування HidHide</value>
+  </data>
+  <data name="RenameProfile" xml:space="preserve">
+    <value>Перейменувати</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>Емульований геймпад</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>Зміни діють після під'єднання пристрою</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>На скільки щонайменше має зрушити стік в активній зоні, щоб зміну було помічено. Допомагає, якщо стік зношений і не тримає положення. В одиницях стіка.</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>Завжди давати максимальний вихід. Корисно з виходом 100% і щоб обмежити значення колом</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>Іноді варто обмежити найбільше значення, яке може видати вихідний стік. Цей параметр зменшує остаточний результат.</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>Компенсація задає найменше значення, яке надсилається, коли вісь виходить із мертвої зони. Вона дає змогу подолати мертву зону самої гри: для XInput це зазвичай близько 8000 (25%). Без неї стік довелося б відхиляти далі за обидві мертві зони.</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>Найменший обчислений рух, після якого надсилається подія миші</value>
+  </data>
+  <data name="TouchpadRotationTooltip" xml:space="preserve">
+    <value>Повертає рух по тачпаду на вказаний кут. Корисно, якщо звичайний змах виходить нерівним. Від -180 до 180, типово 0.</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>Додає рухові інерцію після підняття пальця: курсор проходить далі, ніж дозволяє розмір тачпада</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>Тертя віртуального трекбола. Що менше, то довше рухається курсор</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>Поріг, за якого спрацьовує дія</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>Дія зовнішнього кільця працює до порога й припиняється після нього</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>Дія, яка виконується, коли стік відхилено за поріг. Зручно для ходьби або бігу. Якщо інвертувати, вона діє до порога</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>На скільки щонайменше має зрушити акселерометр в активній зоні, щоб зміну було помічено. В одиницях акселерометра.</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = за годинниковою стрілкою. - = проти.
+
+Виправляє напрямок стіка, якщо палець під час руху трохи відхиляється. Наприклад, рухаючись угору, палець може йти праворуч. Значення — поправка в градусах, від -180 до 180. Типово 0.</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>Зменшує дуже повільні рухи по тачпаду, щоб курсор не зсувався, коли палець майже не рухається</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>Частота опитування DS4 через BT</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>Функцію вимкнено через проблеми з драйвером. Сподіваємося виправити в наступній версії.</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Враховувати й загальну силу вібрації</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>Точний</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Старий</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Краще не вмикати: загальна сила і власне регулювання DualSense накладуться</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Точний: ближче до DualShock 4 і Xbox 360, радимо. Старий: для старих прошивок</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>Прийняти</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>Чорна</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>Кольорова</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Типово</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>Вимикати Bluetooth під час зупинки</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>Динамічний</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>Блимати підсвіткою за великої затримки</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Значок</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>Згортати на панель завдань</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>Згортати на панель завдань, а не в трей</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Віртуальні слоти</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Постійний</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Під'єднати</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>Повертати типовий профіль для невідомих програм</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>Показувати налагоджувальні повідомлення автопрофілів</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>Перемикати профілі змахом по тачпаду</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>Тимчасово вимкнути DualGate</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Від'єднати</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>Біла</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>Тема програми</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>Перевіряти кожні</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>Зовнішнє керування й моніторинг OSC</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>Увімкнути сервер керування</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>Розбирати повідомлення моніторингу</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>Увімкнути службу моніторингу</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>Підтримка геймпадів DS4</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>Підтримка геймпадів DualSense</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>Підтримка геймпадів JoyCon</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Підтримка геймпадів Switch Pro</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Копія геймпада</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>Змінює кілька прапорців для геймпадів DS4 не від Sony. Може виправити вібрацію та підсвітку в деяких копій</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Темна</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>Дні</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>Параметри пристроїв</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>Докладний журнал</value>
+  </data>
+  <data name="EnableVerboseLogTip" xml:space="preserve">
+    <value>Показувати додаткові повідомлення під час під'єднання геймпада</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>Години</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>Інша папка Steam</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>Інструменти</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Запускати як</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>Завдання</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>Відновлення після сну</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>Підтримка геймпадів DS3</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Показувати зміну профілю через</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>Журнал + сповіщення</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>Сповіщення</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Світла</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Лише аналоговий</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Лише кнопки</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Аналоговий + кнопки</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Мертва зона</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Максимальна зона</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Компенсація мертвої зони</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>За осями</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Керування</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Кубічна</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Форма мертвої зони</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Сповільнена кубічна</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Сповільнена квадратична</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Підвищена точність</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Лінійна</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Максимальний вихід</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Крива відгуку</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Режим виходу</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Квадратична</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Радіальна</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Квадратний стік</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Масштаб по вертикалі</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Захист від відскоку стіка</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Час захисту від відскоку</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Тачпад</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Працює лише з ViGEmBus 1.17.333.0 або новішим</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Абсолютна миша</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Параметри абсолютної миші</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Внутрішній радіус</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Запис макросу</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Виберіть модифікатор</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Увімкнути індикатор Home</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Гіроскоп пари з</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Режим об'єднання</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Режим індикатора Mute</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Режим індикатора гравця</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Змахи за напрямками</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Дозволити вимикати тачпад</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Додатково</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>До упору</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Фільтр шуму</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Керування (акселерометр)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Сильна</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Висота</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Затримка стрільби від стегна</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Вимикати після бездіяльності</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Мова</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Підсвітка</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Прив'язати профіль до геймпада</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Монітор абсолютної миші</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Увімкнути сервер</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Найбільший хід</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Найменший множник</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Найменший хід</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Прискорення миші</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Стік як миша</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Чутливість миші</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Множник</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Інше</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Дія зовнішнього кільця</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Поріг зовнішнього кільця</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Напряму</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Порт</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Додати вібрацію</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Змінити колір підсвітки</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>5-та кнопка миші</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>4-та кнопка миші</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Додати паузу</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Завантажити готове</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Макрос</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Програти один раз</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Записувати затримки</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Повторювати, поки утримується</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Зберегти готове</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Для запису використовуйте клавіатуру, мишу й геймпад 1</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Поворот</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Скан-код</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Вибраний профіль</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>З модифікатором</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Повертатися в центр</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Тест сильного мотора</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Тест слабкого мотора</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Перемикач</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Двоступеневий курок</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>Сервер UDP</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Не призначено</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Згладжувати</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Ширина</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>Центр X</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Центр Y</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активний</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Поточний</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Вхід №</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput №</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Вихідний геймпад</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Бажаний</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Папка програми</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Налаштування Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Перевірити заряд</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Вимкнути Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Подвійне натискання</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Утримання</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Зберігати стан клавіш</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Запустити програму</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Завантажити профіль</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Макрос записано</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Кнопка з кількома діями</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>натисканням кнопки скасування</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Натиснути/перемкнути клавішу</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>відпусканням кнопки скасування</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Повторювати під час утримання</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Запускати після відпускання кнопок</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Виберіть дію-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Калібрувати кермо гіроскопа</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Виконувати по черзі</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Одне натискання</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Скасувати після відпускання кнопок</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Вимикати клавішу</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>підсвіткою</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>сповіщенням</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Свої</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Підтримка віртуальних геймпадів</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Розширена підтримка</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[ЕКСПЕРИМЕНТ] Імітувати гіроскоп DS3</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Калібрування стіка</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>Зсув осі X</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Зсув осі Y</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Калібрувати стік автоматично</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Пріоритет процесу</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Для пріоритету реального часу програму треба запустити від імені адміністратора.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Сповіщати про зміну профілю</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Калібрувати гіроскоп</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Скасувати поточний макрос</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Чи має цей макрос зупиняти той, що виконується зараз</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Експортувати дії</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Поміняти мотори місцями</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Усі під'єднані геймпади буде від'єднано. Продовжити?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Підтвердження...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Завантаження *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Установлення...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Не призначено</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Відновити</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>Не вдається відновити *Profile name*.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Видалити профіль?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Використовувати скан-коди клавіатури в макросі</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Калібрування емуляції керма</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Дозволити вмикати й вимикати мишу через PS + клацання тачпада.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Увімкніть знову через PS + тачпад</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Торкніться й утримуйте, щоб перетягувати; одинарні дотики трохи запізнюються</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Найкраще, коли праву частину використовують як мишу</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Дія з такою назвою вже є</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>Геймпади</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Профілі</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Зупинити</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>Запустити</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Немає</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Перемістити вгору</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Перемістити вниз</value>
+  </data>
+  <data name="AutoProfiles" xml:space="preserve">
+    <value>Автопрофілі</value>
+  </data>
+  <data name="AddPrograms" xml:space="preserve">
+    <value>Додати програми</value>
+  </data>
+  <data name="NoControllersConnected" xml:space="preserve">
+    <value>Геймпади не під'єднано (максимум {0})</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>Перевірка XInput</value>
+  </data>
+  <data name="ControlPanel" xml:space="preserve">
+    <value>Панель керування</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Перевірити оновлення</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Журнал змін</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Запуск</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Поріг повороту</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Час повороту, с</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Найменший кут, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Калібрування повороту</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Змінити</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Застосувати</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Виберіть, з чого почати новий профіль</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Опис</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Надсилати на геймпад підсвітку й вібрацію. Вимкніть, якщо геймпад цього не підтримує</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Передавати дані на геймпад</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — не зупиняти</value>
+  </data>
+  <data name="TouchSlide" xml:space="preserve">
+    <value>Рух курсора</value>
+  </data>
+  <data name="AddDirectory" xml:space="preserve">
+    <value>Додати папку</value>
+  </data>
+  <data name="HideUnchecked" xml:space="preserve">
+    <value>Приховати невибрані</value>
+  </data>
+  <data name="AutoProfPathTip" xml:space="preserve">
+    <value>Шлях до процесу. ^ABC — збіг на початку, ABC$ — у кінці, *ABC — містить</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>Заголовок вікна</value>
+  </data>
+  <data name="AutoProfTitleTip" xml:space="preserve">
+    <value>Заголовок вікна. ^ABC — збіг на початку, ABC$ — у кінці, *ABC — містить</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Запускати разом із Windows</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Згортати під час закриття</value>
+  </data>
+  <data name="ShowNotifications" xml:space="preserve">
+    <value>Показувати сповіщення</value>
+  </data>
+  <data name="WarningsOnly" xml:space="preserve">
+    <value>Лише попередження</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Усі</value>
+  </data>
+  <data name="QuickCharge" xml:space="preserve">
+    <value>Швидке заряджання</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Своя назва exe-файлу</value>
+  </data>
+  <data name="CustomExeNameInfo" xml:space="preserve">
+    <value>Деякі ігри не приймають натискання DS4, якщо бачать запущений DS4Windows.exe або InputMapper.exe. Щоб обійти це, DualGate.exe можна перейменувати. Якщо вказати тут свою назву, DS4Updater оновлюватиме й копію з цією назвою. Розширення не пишіть.
+
+Приклад: whyme_DualGate</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Перевіряти оновлення під час запуску</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Підтримка геймпадів Xbox</value>
+  </data>
+</root>

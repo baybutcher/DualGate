@@ -1,0 +1,2481 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Perihal</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Versi {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Pembangun dan komponen</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Pintasan</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Klik kiri pad sentuh — sentuhan kiri
+Klik kanan pad sentuh — sentuhan kanan
+Klik dua jari — sentuhan berbilang
+Klik bahagian atas — sentuhan atas
+PS + Options atau tahan PS 10 saat — putuskan pengawal (Bluetooth sahaja)
+Sentuh pad sentuh + PS — matikan gerakan tetikus (klik masih berfungsi)
+Klik kanan bawah — klik kanan
+Dua jari ke atas/bawah* — tatal
+Ketik dan tahan* — seret dengan butang kiri
+Leret dua jari ke kiri atau kanan* — tukar profil
+
+* Jika dihidupkan</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Dilesenkan di bawah GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Kod sumber</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Aplikasi</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Tiada program ditambah</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Apabila dijalankan bersama Windows, hanya ikon dulang muncul, tanpa tetingkap</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Butang tutup menyembunyikan tetingkap ke dulang</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Sambungkan pengawal melalui USB atau Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Pengawal</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Putuskan pengawal</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Warna bar cahaya</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Tetapan tidak dapat dibaca: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Log kosong</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Log disimpan: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Minimumkan ke dulang</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Ambang, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Buka</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Buka folder program</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Atas normal</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Tinggi</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Masa nyata</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Tiada profil ditemui</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Jenis slot</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Pilih program untuk diedit</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Kosong</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Semua monitor</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Kemas kini</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Alamat</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Putuskan Bluetooth apabila disambung melalui USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Leret dua jari ke kiri atau kanan</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Tentang sokongan pengawal maya</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Ya</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Tidak</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Kemudian</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Hidup</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Mati</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Pengawal</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Pengawal kini disembunyikan melalui HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>Senarai HidHide tidak dapat diubah. Tutup tetingkapnya dan sambung semula pengawal</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Pemacu</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Pemacu pengawal maya tidak ditemui. Pasang usbip-win2 atau ViGEmBus untuk membuka tab lain.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Pemacu pengawal maya tidak dipasang. Pengawal maya tidak akan berfungsi</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Gagal mendaftar untuk pemberitahuan peranti</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Gagal mendaftar untuk pemberitahuan kuasa</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Mulakan semula DualGate untuk menggunakan perubahan</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Folder tidak ditemui: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Versi {0} tersedia</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Buka halaman keluaran</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Di mana tetapan dan profil disimpan?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Tetapan ditemui di sebelah program dan dalam AppData. Pilih yang hendak digunakan.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Xbox 360 dan DualShock 4 maya</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Menyembunyikan pengawal sebenar daripada permainan supaya input tidak berganda</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Papan kekunci dan tetikus maya untuk permainan yang mengabaikan emulasi biasa</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Dipasang</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Tidak dipasang</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Pasang</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Pasang semula</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Perkhidmatan dihentikan</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Mulakan perkhidmatan untuk melihat pengawal</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Slot boleh diubah semasa perkhidmatan berjalan</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Jenis peranti</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Pilihan pengawal</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Sambungkan pengawal untuk mengubah pilihannya</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Berasingan</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Bergabung</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Kiri</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Kanan</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Beberapa pengawal</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Peratus bateri</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Denyut</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Denyut</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Nama mengandungi aksara tidak sah</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Nama ini sudah digunakan</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Templat</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Profil baharu</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Tindakan untuk {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Pilih tindakan</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Klik pad sentuh</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Tetikus</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Tetikus</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Tetikus mutlak</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Kekunci lain</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Tekan satu kekunci…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Gerak ke atas</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Gerak ke bawah</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Gerak ke kiri</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Gerak ke kanan</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Butang kiri</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Butang tengah</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Butang kanan</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>Butang ke-4</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>Butang ke-5</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Roda ke atas</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Roda ke bawah</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Kepekaan</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Kepekaan</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Rakam</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Rakam sebelum “{0}”</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Hentikan rakaman</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Tekan kekunci, butang tetikus di atas kotak ini, atau butang pengawal</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Tukar antara program</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Daripada fail…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Hentikan getaran</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Pulihkan warna bar cahaya</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Tiada langkah dirakam</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Edit langkah</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Padam langkah</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Jeda, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Tempoh, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Apabila ditekan</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Apabila dilepaskan</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Tahan, saat</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Argumen</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Warna pada 0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Warna pada 100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Masukkan nama</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Pilih sekurang-kurangnya satu pencetus</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Rakam makro</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Pilih program yang wujud</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Pilih profil</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Pilih kekunci</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Pilih pencetus untuk kembali</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Pilih cara menunjukkan cas</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Warna mesti berbeza</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Tiada tindakan khas</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Padam “{0}”? Ia akan hilang daripada semua profil.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Paksa output maksimum</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Songsangkan</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Songsangkan X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Songsangkan Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Kebulatan</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Titik lengkung</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Buka editor lengkung</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Ambang lantunan</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Apabila bateri lemah</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Berkelip</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Bermula pada cas, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Warna kelipan</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>sedang mengecas</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Semasa mengecas</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Pelangi</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Warna pengecasan</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Warna mengikut bateri</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Kitaran penuh, s</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Ketepuan pelangi, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Pampasan gegaran</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Ketik dua kali</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Kanan bawah sebagai butang kanan tetikus</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Hantar klik kepada permainan</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Mati pada permulaan</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Putaran, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Ambang minimum</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Bola jejak</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Geseran</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Matikan songsangan semasa ditahan</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Mod butang pad sentuh</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Klik</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Sentuh</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Lepas</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Tempoh ketikan, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Kepekaan tatal</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Leret ke atas</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Leret ke bawah</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Leret ke kiri</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Leret ke kanan</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Condong ke atas</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Condong ke bawah</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Condong ke kiri</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Condong ke kanan</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Batang output</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Batang kiri</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Batang kanan</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Paksi batang</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Kedua-duanya</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Mendatar</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Menegak</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>X minimum, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Y minimum, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Skala menegak, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Output maksimum, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Hadkan output maksimum</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Pelicinan</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Kaedah pelicinan</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>Penapis 1€</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Purata berwajaran</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Frekuensi potong, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Lebih rendah lebih stabil semasa diam, tetapi gerakan sedikit lewat</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Membuang gegaran kecil daripada giroskop dan meter pecutan</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Tindak balas kepada gerakan pantas</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Lebih tinggi mengurangkan kelewatan gerakan pantas, tetapi menambah gegaran</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Pemberat pelicinan</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Zon maksimum X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Zon maksimum Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Kembali ke tengah apabila dilepaskan</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Butang penghidup</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Sentiasa hidup</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Butang menghidupkan giroskop</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Syarat</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Semua ditekan</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Mana-mana ditekan</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Stereng</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Julat stereng, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Tentukur</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Penentukuran giroskop</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Letakkan pengawal di permukaan rata sebelum penentukuran</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Gerakan mendatar</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Berpusing</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Condong ke sisi</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Zon mati X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Zon mati Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Kelewatan, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Cegah tekanan berganda, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Kekuatan getaran, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>Kuasa getaran DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Pilih butang dengan menekannya pada pengawal</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Ofset tetikus, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Skala menegak tetikus, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/s, ofset {1:0.##} px/s</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Masa melahu, minit</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Jangan lancarkan</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Tidak ditetapkan</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Sambungkan pengawal dan buka editor daripada kadnya di tab Pengawal</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Gerakkan batang dan lepaskan. Apabila berhenti, tekan Simpan: aplikasi mengingati jaraknya dari tengah dan menolaknya.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Hanyutan dikesan: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Butang dan tetapan semasa dalam profil akan digantikan</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Disongsangkan</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Putar 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Putar -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Pad arah</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Butang tindakan</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Kekunci anak panah</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} atas</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} bawah</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} kiri</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} kanan</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>{0} kanan</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Anak panah</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Butang pengawal</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Klik mana-mana bahagian untuk memberi tindakan. Klik kanan untuk set sedia ada</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Tugasan</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Dwiklik untuk mengubah</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Tugaskan…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: semua sekali</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Tutup editor tanpa menyimpan?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Giroskop</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Meter pecutan</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Menentukur giroskop…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Pengawal tidak disambung atau perkhidmatan dihentikan</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Profil kosong</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Pad sentuh kiri</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Pad sentuh kanan</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Pad sentuh, dua jari</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Pad sentuh, bahagian atas</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Sentuhan bermula</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Sentuhan tamat</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} penuh</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>Tekan {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: gelang luar</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Jari pada pad sentuh</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Dua jari pada pad sentuh</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Papan kekunci</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Gerakan tetikus</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Tunggu {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Tindakan</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Tindakan khas</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Kekunci</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Dilumpuhkan</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Satu peringkat sahaja</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Picu ringan</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Picu ringan</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Tembakan pinggang</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Tembakan pinggang, satu peringkat</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Tekan penuh</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Kelewatan {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Hanya untuk DualShock 3 yang tiada giroskop penuh. Menukar pengawal maya kepada DualShock 4 dan memulakan semula perkhidmatan selepas disimpan</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Nama profil</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Tindakan khas</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Ringan</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Cipta</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Cipta</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Cipta</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>{0} tidak dapat disimpan</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Maksimum</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Hentikan getaran selepas, saat</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Tetikus dikawal oleh butang dan batang</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Kecerahan</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Kekal: pengawal maya kekal dalam sistem apabila profil bertukar atau pad permainan diputuskan. Dinamik: ia dibuang.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Nombor pemain (1–4) yang dilihat permainan pada Xbox 360 maya. DualShock 4 tidak mempunyainya</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Ujian pad permainan</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Pad permainan</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Pad permainan</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Hanyutan</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Kelewatan lebih tinggi daripada biasa</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Tekan butang dan gerakkan batang</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Ditekan: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Paparan sistem</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Semua pad permainan dalam Windows. Yang disembunyikan dalam HidHide hanya dilihat oleh program yang dibenarkan di sana.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Tiada pad permainan dalam sistem</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Segar semula</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Tersembunyi</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Kelihatan kepada permainan</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Tidak diketahui: HidHide sibuk</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Letakkan pengawal di permukaan rata dan jangan sentuh batang. Ujian merakam kedudukan rehatnya selama 10 saat.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Mulakan ujian hanyutan</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Ulang ujian</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Mengukur… {0} s lagi. Jangan sentuh batang.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Hanyutan purata</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Hanyutan terbesar</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Gegaran</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Titik terjauh</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Tiada hanyutan</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Batang kembali ke tengah.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Hanyutan sedikit</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Ini biasa. Zon mati beberapa peratus akan menyembunyikannya.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Hanyutan ketara</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Watak mungkin bergerak sendiri. Besarkan zon mati dalam profil atau tentukur batang.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Hanyutan kuat</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Batang jauh dari tengah. Mungkin perlu dibersihkan atau diganti.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Batang bergerak</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Keputusan tidak tepat. Ulang ujian tanpa menyentuh batang.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Motor kiri</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Getaran kuat dan perlahan</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Rasakan pemegang kiri: motor ini bergegar perlahan dan dalam.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Motor kanan</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Getaran lemah dan pantas</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Rasakan pemegang kanan: motor ini berdengung halus dan pantas.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Klik motor untuk merasainya sendiri, atau tekan picu yang ditunjukkan padanya.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Berfungsi</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Lemah</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Berderak</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Tidak berfungsi</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Kedua-dua motor berfungsi.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Selesai. Keputusan ditunjukkan pada kad motor.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Mulakan pemeriksaan</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Motor {0} daripada {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Sedang bergetar</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Apakah yang anda rasa?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Ulang</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Getaran jelas</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Hampir tidak terasa</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Berderak atau bergesel</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Tiada</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Anda boleh menjawab dengan butang pengawal.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Tukar mod</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Tetap</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Getaran sekata pada kekuatan yang dipilih.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Denyutan</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Getaran pendek satu demi satu.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Degupan jantung</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Dua ketukan pendek dan jeda.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Menaik</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Naik dari sifar ke kekuatan yang dipilih: menunjukkan bila motor mula berputar atau berderak.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Kiri dan kanan</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Motor bergilir-gilir.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Hentaman</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Hentaman tajam yang cepat hilang.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Hidupkan getaran</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Matikan getaran</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Peluncur boleh digerakkan semasa bergetar. Ia berhenti sendiri selepas 30 saat. L2 dan R2 memacu motor masing-masing: lebih kuat ditekan, lebih kuat getarannya.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Getaran ringan</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Getaran sederhana</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Getaran kuat</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Permukaan diliputi</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Jari (kini / maks.)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Klik</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Luruskan</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Ambil arah semasa sebagai lurus ke hadapan</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Condong dan pusingkan pengawal: model sepatutnya mengikut gerakan anda.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Pengawal tidak bergerak. Giroskop menunjukkan {0:0.0} °/s, ini normal.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Pengawal tidak bergerak, tetapi giroskop menunjukkan {0:0.0} °/s. Tentukurkannya.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Pengawal tidak menghantar data gerakan.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Letakkan pengawal beberapa saat: giroskop akan menentukur sendiri.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Angguk</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Pusing</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Guling</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Kiri-kanan (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Atas-bawah (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Depan-belakang (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Keseluruhan</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Pengawal yang ditunjukkan</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>DualSense / Edge maya dan lain-lain. PC perlu dimulakan semula</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Nyahpasang</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Menyahpasang…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Nyahpasang {0}? Penyahpasangnya sendiri akan dibuka. Selepas itu Windows mungkin perlu dimulakan semula.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows tiada penyahpasang untuk {0}: entrinya mungkin hilang semasa kemas kini sistem. Tekan “Pasang semula”, kemudian “Nyahpasang”.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Automatik: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Pemacu pad permainan maya</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Pemacu untuk Xbox 360 dan DS4 maya. Digunakan: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Mikrofon</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Pedal kiri</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Pedal kanan</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Memerlukan pemacu usbip-win2. Tanpanya, pengawal Xbox 360 atau DualShock 4 digunakan</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Haptik</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Picu adaptif</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Hanya DualSense dan DualSense Edge mempunyai picu adaptif. Pada pengawal lain tetapan ini tidak berkesan</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Permainan menghantar kesan picu hanya kepada DualSense. Untuk menerimanya, pilih DualSense maya dalam profil. Kesan profil berfungsi dengan mana-mana pengawal maya</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Kesan daripada permainan</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Permainan menghantarnya apabila profil menggunakan DualSense maya</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Apabila permainan dan profil sama-sama menetapkan kesan</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Utamakan permainan</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Utamakan profil</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Picu bergegar mengikut getaran permainan</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>R2 sahaja</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>L2 sahaja</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Picu bergegar bersama pemegang pada kekuatan motor yang lebih kuat. Sementara itu, kesan picu digantikan</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Kedua-dua picu</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Kesan sedia ada</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Tidak dipilih</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Senjata biasa</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Rintangan lembut</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Rintangan keras</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Pistol</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Raifal</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Mesingan</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Mesingan</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Permukaan jalan</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Kesan</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Tiada kesan</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Tiada kesan</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Rintangan</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Rintangan</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Senjata</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Senjata</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Menaik</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Busur</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Busur</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Diambil daripada permainan</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Kekuatan, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Mula</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Tamat</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Mulakan ujian</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Hentikan ujian</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Picu pengawal mendapat kesan daripada jadual walaupun profil tidak digunakan. Sementara itu butang dan picu tidak melakukan perkara lain</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Kekuatan (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Kekuatan akhir (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Kekuatan sentakan (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Frekuensi, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Cetuskan kesan dalam permainan, kemudian tekan butang</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Ambil kesan permainan terakhir</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Permainan belum menghantar kesan. Profil mesti menggunakan DualSense maya</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>Getaran HD melalui bunyi</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Permainan menghantarnya sebagai bunyi. DualSense memainkannya terus, pengawal lain menggunakan motor biasa</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Getaran biasa yang lembut</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense memainkan dua nada dan bukannya meniru motor</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Kekuatan getaran lembut, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Getaran daripada bunyi</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Pengawal bergetar mengikut bes: letupan, enjin, muzik. Berfungsi dengan mana-mana pengawal</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Yang didengar</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Semua program</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Tetingkap aktif</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Tetingkap skrin penuh</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Kurang memberi hentaman berasingan, lebih memberi gemuruh berterusan</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Apabila permainan sendiri bergetar</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Diam</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Tambah</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Ganti</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Dengung tetap</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Bes</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Penguat hentaman, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Semua bunyi</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Hentaman sahaja</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Frekuensi hingga, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Kelicinan, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Ambang senyap, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Daripada permainan</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Daripada bunyi</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Motor</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Untuk melihat kesan permainan, pilih DualSense maya dalam profil</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Derapan kuda</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Getaran</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Kesan lain</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Tidak ditetapkan</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Ditetapkan permainan</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Ditetapkan profil</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Mengikut getaran permainan</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Sokongan hidup sendiri apabila pengawal pertama kali disambung. Matikannya jika pengawal diurus oleh program lain seperti Steam</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Tetapan lanjutan</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Folder permainan tambahan. Pustaka Steam ditemui tanpanya</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Skrin tempat kursor bergerak. Hanya berkesan jika pad sentuh dalam profil berada dalam mod tetikus mutlak atau tindakan ini diberikan kepada batang atau butang</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>utama</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC ialah protokol rangkaian untuk perisian muzik dan pentas. Program lain boleh menekan butang pengawal dan menerima inputnya</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Menghantar giroskop dan butang kepada program yang menyokong DSU (Cemuhook): emulator Cemu, Dolphin dan Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>Mod permainan DSX</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Mod untuk aplikasi DSX mengawal picu dan lampu. Picu memerlukan DualSense, warna lampu turut berubah pada DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Terima arahan mod</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Sama seperti dalam mod, biasanya 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Mati</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Sedia di 127.0.0.1, port {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Port {0} digunakan oleh program lain, contohnya DSX atau versi lain DS4Windows. Tutup program itu atau pilih nombor lain</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Ditetapkan mod</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Pengawal ini sentiasa bermula dengan profil yang dipilih, walaupun disambung kedua atau selepas yang lain</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Sembunyikan pengawal</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Permainan hanya melihat pengawal maya, jadi input tidak berganda</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Pengawal yang diemulasi</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Pengawal yang dilihat permainan. Disimpan dalam profil</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Tiada emulasi</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Lampu sendiri</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Warna untuk pengawal ini sahaja, menggantikan warna daripada profil</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Edit profil</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Merah</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Hijau</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Biru</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Warna sedia ada</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Pilih program yang memerlukan profil sendiri</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Tambah</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Tiada program baharu ditemui</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows tidak membenarkan folder ini dibaca, program di dalamnya dilangkau:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Sembunyikan</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Tambah program yang disemat pada Mula</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Tekan butang pada pengawal…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Sambungkan pengawal dan mulakan perkhidmatan dahulu.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Butang yang mengembalikan profil sebelumnya</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Butang yang melepaskan kekunci</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Profil hanya aktif selagi butang ditahan</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Untuk stereng di bahagian Giroskop: tengah, 90° kiri dan kanan</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Letakkan pengawal di permukaan rata: hanyutan diukur semula</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Tidak dirakam</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Untuk permainan yang mengabaikan tekanan kekunci biasa</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Makro bermula apabila butang pencetus dilepaskan</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Makro dengan butang yang sama berjalan mengikut giliran, bukan serentak</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Kekunci yang ditinggalkan tertekan oleh makro kekal tertekan selepas tamat</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Selagi butang pencetus ditahan, makro bermula semula</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Sunting</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Jalankan makro</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Hentikan makro</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Tukar ke tetingkap yang betul: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Pautkan</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Batang</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Picu</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Cari</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Ambil</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Kekuatan sepanjang gerakan picu</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: kiri / kanan</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: depan / belakang</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Guna</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Jenis lengkung</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Songsangkan gelang luar</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Pecutan tetikus semasa gerakan pantas</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Masa memperlahan, s</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Mendatar</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Menegak</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Kedua-dua paksi</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Gerakan pengawal yang melakukannya</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Mati: butang menjedanya</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Hidupkan dengan satu tekan</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Tekan sekali lagi untuk mematikan. Butang tidak perlu ditahan</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Mencondongkan pengawal memusingkan stereng. Pilih paksi sasarannya</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Penentukuran stereng</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Gerakan perlahan yang diabaikan</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Melembutkan gerakan kecil supaya tangan yang menggeletar tidak mengganggu</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Kelajuan apabila batang mula bergerak</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Kelajuan apabila batang condong sepenuhnya</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Kecondongan terkecil untuk melepasi zon mati permainan</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Gerakan lebih perlahan tidak dikira leretan</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Jika DualShock 4 atau DualSense diemulasi</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Ketikan singkat menekan butang kiri tetikus</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Batang tidak terus kembali apabila jari diangkat</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Bahagian pad sentuh yang mewakili seluruh skrin</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Tidak berubah</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Warna bertukar berkitar</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Membantu apabila butang yang haus menekan dua kali</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Digunakan selepas disimpan</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Lancarkan program</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Bersama profil ini</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>Getaran DualSense</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Pad permainan yang dilihat permainan. Digunakan selepas disimpan</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Dilaras pada pad permainan itu sendiri</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Warna berubah perlahan apabila bateri berkurang. Bagi pelangi, warnanya memudar</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Mengubah profil dan berkesan serta-merta</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Ujian motor</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Sehingga ditekan lagi atau masa di bawah tamat. Memerlukan pengawal</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Kuat</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Lemah</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Picu pengawal maya</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Tanpa pengubah suai</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — kini {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Penuding bergerak selagi butang atau batang ditahan</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Tempat pada skrin</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>Penuding mengikut kedudukan batang</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Getaran selagi butang ditekan</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Motor kuat, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Motor lemah, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Cuba</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Memerlukan pengawal yang disambung</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Getarkan</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Warna lain selagi butang ditekan</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Berkelip</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — cahaya tetap</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Makro bar cahaya</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Satu tekan memainkan warna yang dirakam satu demi satu</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Ubah kepekaan tetikus</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Untuk penuding yang dikawal butang dan batang, selagi butang ini ditahan</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Ubah</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Anda mengedit tindakan biasa. Untuk menambah yang kedua, pilih pengubah suai: selagi ditahan, tindakan kedua menggantikan yang biasa.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>Anda mengedit tindakan untuk {0}. Untuk membuangnya, tekan “Lalai”, kemudian “Simpan”.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Tambah warna</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>Pengawal yang diemulasi</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>Kadar tinjauan DS4 melalui BT</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Lama</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Ikon</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Slot maya</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Kekal</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Sambung</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>Kembali ke profil lalai bagi program yang tidak dikenali</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Putuskan</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>Sokongan pengawal DS4</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>Sokongan pengawal DualSense</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>Sokongan pengawal JoyCon</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Sokongan pengawal Switch Pro</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Pengawal tiruan</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>Log terperinci</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>Alat</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>Bangun daripada tidur</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>Sokongan pengawal DS3</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Tunjukkan pertukaran profil melalui</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Analog sahaja</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Butang sahaja</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Zon mati</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Zon maksimum</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Anti zon mati</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Mengikut paksi</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Kawalan</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Kubik</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Bentuk zon mati</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Kubik memperlahan</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Kuadratik memperlahan</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Ketepatan dipertingkat</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Linear</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Output maksimum</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Lengkung output</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Mod output</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Kuadratik</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Jejari</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Batang segi empat</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Skala menegak</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Anti lantunan batang</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Masa anti lantunan</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Pad sentuh</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Hanya berfungsi dengan ViGEmBus 1.17.333.0 atau lebih baharu</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Tetikus mutlak</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Pilihan tetikus mutlak</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Jejari dalam</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Rakam makro</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Pilih pengubah suai</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Hidupkan LED Home</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Giroskop pasangan daripada</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Mod gabungan</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Mod LED Mute</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Mod LED pemain</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Leretan berarah</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Benarkan pad sentuh dihidup/matikan</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Tambahan</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>Penuh</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Penapis hingar</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Kawalan (meter pecutan)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Kuat</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Tinggi</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Kelewatan tembakan pinggang</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Putuskan apabila melahu</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Bar cahaya</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Pautkan profil dengan pengawal</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Monitor tetikus mutlak</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Hidupkan pelayan</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Jarak terbesar</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Pengganda terkecil</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Jarak terkecil</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Pecutan tetikus</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Batang sebagai tetikus</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Kepekaan tetikus</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Pengganda</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Lain-lain</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Tindakan gelang luar</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Ambang gelang luar</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Terus</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Tambah getaran</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Ubah warna bar cahaya</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>Butang tetikus ke-5</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>Butang tetikus ke-4</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Sisipkan jeda</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Muat praset</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Main sekali</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Rakam kelewatan</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Ulang selagi ditahan</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Simpan praset</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Gunakan papan kekunci/tetikus + pengawal 1 untuk merakam</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Putaran</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Kod imbasan</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Profil dipilih</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Dengan pengubah suai</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Kembali ke tengah</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Uji motor kuat</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Uji motor lemah</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Togol</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Picu dua peringkat</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>Pelayan UDP</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Tidak ditugaskan</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Guna pelicinan</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Lebar</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>Tengah X</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Tengah Y</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Semasa</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Input no.</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput no.</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Pengawal output</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Diminta</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Folder program</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Tetapan Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Semak bateri</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Putuskan Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Tekan dua kali</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Tahan</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Kekalkan keadaan kekunci</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Lancarkan program</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Muat profil</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Makro dirakam</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Butang pelbagai tindakan</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>menekan pencetus kembali</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Tekan/togol kekunci</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>melepaskan pencetus kembali</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Ulang selagi ditahan</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Jalankan apabila pencetus dilepaskan</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Pilih tindakan-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Tentukur stereng giroskop</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Jalankan mengikut giliran</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Tekan sekali</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Kembalikan apabila pencetus dilepaskan</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Matikan kekunci dengan</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>bar cahaya</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>pemberitahuan</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Tersuai</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Sokongan pengawal maya</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Sokongan lanjutan</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[EKSPERIMEN] Simulasikan giroskop DS3</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Penentukuran batang</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>Ofset paksi X</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Ofset paksi Y</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Tentukur semula batang secara automatik</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Keutamaan proses</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Keutamaan masa nyata memerlukan aplikasi dijalankan sebagai pentadbir.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Beritahu apabila profil bertukar</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Tentukur giroskop</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Batalkan makro semasa</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Sama ada makro ini menghentikan makro yang sedang berjalan</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Eksport tindakan</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Tukar tempat motor</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Semua pengawal yang disambung akan diputuskan. Teruskan?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Sahkan...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Memuat turun *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Memasang...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Tidak ditugaskan</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Pulihkan</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>*Profile name* tidak dapat dipulihkan.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Padam profil?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Gunakan kod imbasan papan kekunci dalam makro</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Penentukuran emulasi stereng</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Benarkan fungsi tetikus dihidup/matikan dengan PS + klik pad sentuh.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Hidupkan semula dengan PS + pad sentuh</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Ketik dan tahan untuk menyeret, ketikan tunggal sedikit lewat</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Terbaik apabila sebelah kanan digunakan sebagai tetikus</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Tindakan dengan nama ini sudah wujud</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>Pengawal</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Alih ke atas</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Alih ke bawah</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>Giroskop</value>
+  </data>
+  <data name="Log" xml:space="preserve">
+    <value>Log</value>
+  </data>
+  <data name="NoControllersConnected" xml:space="preserve">
+    <value>Tiada pengawal disambung (maks. {0})</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>Pemeriksa XInput</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Semak kemas kini</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Pencetus</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Ambang pusingan</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Masa pusingan, s</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Sudut minimum, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Penentukuran pusingan</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Guna</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Pilih permulaan profil baharu</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Hantar cahaya dan getaran kepada pengawal. Matikan jika pengawal tidak menyokongnya</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Hantar data kepada pengawal</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — tiada henti automatik</value>
+  </data>
+  <data name="TouchSlide" xml:space="preserve">
+    <value>Leret</value>
+  </data>
+  <data name="HideUnchecked" xml:space="preserve">
+    <value>Sembunyikan yang tidak ditanda</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Jalankan bersama Windows</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Mula diminimumkan</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Minimumkan apabila ditutup</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Nama exe tersuai</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Semak kemas kini semasa bermula</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analog + butang</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Tepat: lebih hampir dengan DualShock 4 dan Xbox 360, disyorkan. Lama: untuk perisian tegar lama</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Guna juga kekuatan getaran umum</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Lebih baik dimatikan: kekuatan umum dan pelarasan DualSense sendiri akan bergabung</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Sokongan pengawal Xbox</value>
+  </data>
+</root>

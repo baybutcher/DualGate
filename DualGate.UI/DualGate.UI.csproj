@@ -1,0 +1,118 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>DualGate</RootNamespace>
+    <AssemblyName>DualGate</AssemblyName>
+    <!-- Это имя Windows показывает в уведомлениях и диспетчере задач -->
+    <AssemblyTitle>DualGate</AssemblyTitle>
+    <Product>DualGate</Product>
+    <Platforms>x64;x86</Platforms>
+    <Platform Condition="'$(Platform)' == '' Or '$(Platform)' == 'AnyCPU'">x64</Platform>
+    <PlatformTarget>$(Platform)</PlatformTarget>
+    <RuntimeIdentifier>win-$(Platform)</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <LangVersion>14</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0</FileVersion>
+
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>false</WindowsAppSDKSelfContained>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\Core\Resources\DualGate.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <!-- Release несёт .NET и Windows App Runtime с собой: на чужом ПК ничего ставить не нужно -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <SelfContained>true</SelfContained>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <!-- Номера строк для журнала ошибок лежат внутри dll, отдельных pdb нет -->
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <!-- Только нужные части Windows App SDK, без AI/ML/Widgets -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.7.2" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Runtime" Version="2.7.2" />
+  </ItemGroup>
+
+  <!-- Вся логика — в ядре, собранном из ..\Core -->
+  <ItemGroup>
+    <ProjectReference Include="..\Core\Core.csproj" />
+    <Reference Include="Nefarius.ViGEm.Client" HintPath="..\Core\libs\$(Platform)\Nefarius.ViGEm.Client\Nefarius.ViGEm.Client.dll" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\Core\Resources\DualGate*.ico" Link="Assets\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Установщики драйверов на случай, если скачать не выйдет. Только в готовую программу. -->
+    <Content Include="..\extras\*.exe;..\extras\*.msi;..\extras\README.txt;..\extras\**\licenses\*.txt" Link="extras\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <!-- Лицензии обязаны идти вместе с программой. -->
+    <Content Include="..\COPYING;..\NOTICE.txt" Link="%(Filename)%(Extension)" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\Core\BezierCurveEditor\**\*.*" Exclude="..\Core\BezierCurveEditor\**\*.cs" Link="BezierCurveEditor\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- Переводы лежат в Lang\<язык>\Core.resources.dll, как в оригинале, а не россыпью папок рядом с exe.
+       Из обычного списка их убираем, чтобы они не попали в deps.json: загружает их Loc. -->
+  <Target Name="PlaceLanguagesInLang" AfterTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <LanguageFile Include="@(ReferenceSatellitePaths)" Condition="'%(Filename)' == 'Core.resources'" />
+      <ReferenceSatellitePaths Remove="@(LanguageFile)" />
+      <ReferenceCopyLocalPaths Remove="@(LanguageFile)" />
+      <ContentWithTargetPath Include="@(LanguageFile)" TargetPath="Lang\%(DestinationSubDirectory)%(Filename)%(Extension)"
+                             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Туда же — переводы строк нового интерфейса (Translations\Strings.*.resx) -->
+  <Target Name="PlaceOwnLanguagesInLang" AfterTargets="CreateSatelliteAssemblies">
+    <ItemGroup>
+      <OwnLanguageFile Include="@(IntermediateSatelliteAssembliesWithTargetPath)" />
+      <IntermediateSatelliteAssembliesWithTargetPath Remove="@(OwnLanguageFile)" />
+      <ContentWithTargetPath Include="@(OwnLanguageFile)" TargetPath="Lang\%(OwnLanguageFile.Culture)\$(TargetName).resources.dll"
+                             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Папку Lang читает Loc, а не WinUI. Без этого WinUI вносит её в свой указатель ресурсов
+       и предупреждает, что нет английского варианта (PRI257, PRI263): он внутри самих dll. -->
+  <Target Name="KeepLangOutOfPri" BeforeTargets="_GenerateProjectPriConfigurationFiles">
+    <ItemGroup>
+      <LangPriOutput Include="@(PriOutputs)" Condition="$([System.String]::new('%(PriOutputs.TargetPath)').StartsWith('Lang\')) Or $([System.String]::new('%(PriOutputs.TargetPath)').StartsWith('extras\'))" />
+      <PriOutputs Remove="@(LangPriOutput)" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Готовая программа (publish).
+       1. WinUI несёт подписи своих элементов на 80+ языках папками рядом с exe, перенести их нельзя.
+          Оставляем английский и русский, у остальных языков эти подписи будут английскими.
+       2. FakerInputDll нужна VCRUNTIME140.dll. Та же библиотека под другим именем лежит в пакете WPF:
+          скачиваем пакет, но берём из него один файл, сам WPF в программу не попадает. -->
+  <PropertyGroup>
+    <VcRuntimePackageVersion>8.0.34</VcRuntimePackageVersion>
+    <!-- Тот же пакет может скачивать и сам .NET SDK -->
+    <NoWarn>$(NoWarn);NU1505</NoWarn>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(Configuration)' == 'Release'">
+    <PackageDownload Include="Microsoft.WindowsDesktop.App.Runtime.win-$(Platform)" Version="[$(VcRuntimePackageVersion)]" />
+  </ItemGroup>
+  <Target Name="TrimPublish" AfterTargets="ComputeResolvedFilesToPublishList" Condition="'$(Configuration)' == 'Release'">
+    <PropertyGroup>
+      <KeepUiLanguages>(?i)^(en-us|ru-ru)\\</KeepUiLanguages>
+    </PropertyGroup>
+    <ItemGroup>
+      <UiLanguageFile Include="@(ResolvedFileToPublish)" Condition="'%(Extension)' == '.mui'" />
+      <ExtraLanguageFile Include="@(UiLanguageFile)" Condition="!$([System.Text.RegularExpressions.Regex]::IsMatch('%(UiLanguageFile.RelativePath)', '$(KeepUiLanguages)'))" />
+      <ResolvedFileToPublish Remove="@(ExtraLanguageFile)" />
+      <ResolvedFileToPublish Include="$(NuGetPackageRoot)microsoft.windowsdesktop.app.runtime.win-$(Platform)\$(VcRuntimePackageVersion)\runtimes\win-$(Platform)\native\vcruntime140_cor3.dll" RelativePath="vcruntime140.dll" CopyToPublishDirectory="PreserveNewest" />
+    </ItemGroup>
+  </Target>
+
+</Project>

@@ -1,0 +1,2629 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Névjegy</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>{0} verzió</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Készítők és összetevők</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Gyorsműveletek</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Kattintás az érintőpad bal oldalán — bal érintés
+Kattintás a jobb oldalán — jobb érintés
+Kattintás két ujjal — többujjas érintés
+Kattintás a felső részen — felső érintés
+PS + Options vagy a PS 10 másodperces nyomva tartása — a kontroller leválasztása (csak Bluetooth)
+Az érintőpad érintése + PS — egérmozgás kikapcsolása (a kattintás működik)
+Kattintás jobb alul — jobb gomb
+Két ujj fel/le* — görgetés
+Koppintás és tartás* — húzás a bal gombbal
+Húzás két ujjal balra vagy jobbra* — profilváltás
+
+* Ha be van kapcsolva</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>GNU GPL v3 licenc alatt</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Forráskód</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Alkalmazás</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Nincs hozzáadott program</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>A Windowszal együtt induláskor csak a tálcaikon jelenik meg, az ablak nem</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>A bezárás gomb a tálcára rejti az ablakot</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Csatlakoztasson egy kontrollert USB-n vagy Bluetoothon</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Kontrollerek</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Kontroller leválasztása</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Fénysáv színe</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>A beállítások nem olvashatók: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>A napló üres</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Napló mentve: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Kis méret az értesítési területre</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Küszöb, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Megnyitás</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Programmappa megnyitása</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Normál feletti</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Magas</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normál</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normál</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normál</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Valós idejű</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Nem található profil</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Foglalat típusa</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Válasszon szerkesztendő programot</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Üres</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Minden kijelző</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Frissítések</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Cím</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Bluetooth bontása USB-csatlakozáskor</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Húzás két ujjal balra vagy jobbra</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>A virtuális kontrollerekről</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Igen</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Nem</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Később</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Be</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Ki</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Kontroller</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>A kontrollert a HidHide elrejtette: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>A HidHide listája nem módosítható. Zárja be az ablakát, és csatlakoztassa újra a kontrollert</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Illesztőprogramok</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Nem található virtuális kontroller illesztőprogramja. Telepítse az usbip-win2 vagy a ViGEmBus programot a többi lap feloldásához.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Nincs telepítve virtuális kontroller illesztőprogramja. A virtuális kontrollerek nem fognak működni</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Nem sikerült feliratkozni az eszközértesítésekre</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Nem sikerült feliratkozni az energiaellátási értesítésekre</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>A módosításhoz indítsa újra a DualGate programot</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>A mappa nem található: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Elérhető a(z) {0} verzió</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Kiadások oldalának megnyitása</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Hol legyenek a beállítások és a profilok?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>A program mellett és az AppData mappában is vannak beállítások. Válassza ki, melyiket használja.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Virtuális Xbox 360 és DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Elrejti a valódi kontrollert a játékok elől, hogy a bevitel ne duplázódjon</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Virtuális billentyűzet és egér olyan játékokhoz, amelyek nem veszik figyelembe a szokásos emulációt</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Telepítve</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Nincs telepítve</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Telepítés</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Újratelepítés</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>A szolgáltatás leállt</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Indítsa el a kontrollerek megjelenítéséhez</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>A foglalatok a szolgáltatás futása közben módosíthatók</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Eszköz típusa</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Kontroller beállításai</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Csatlakoztasson kontrollert a beállításai módosításához</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Külön</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Együtt</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Bal</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Jobb</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Több kontroller</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Töltöttség százalékban</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Lüktetés</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Lüktetés</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>A név érvénytelen karaktereket tartalmaz</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Ez a név már foglalt</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Sablonok</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Új profil</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Művelet: {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Válasszon műveletet</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Érintőpad kattintása</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Egér</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Egér</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Abszolút egér</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Másik billentyű</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Nyomjon meg egy billentyűt…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Mozgás felfelé</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Mozgás lefelé</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Mozgás balra</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Mozgás jobbra</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Bal gomb</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Középső gomb</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Jobb gomb</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4. gomb</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5. gomb</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Görgő fel</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Görgő le</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Érzékenység</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Érzékenység</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Makró</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Makró</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Felvétel</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Felvétel „{0}” elé</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Felvétel leállítása</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Nyomjon billentyűket, egérgombokat e mező felett vagy a kontroller gombjait</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Váltás a programok között</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Fájlból…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Rezgés leállítása</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Fénysáv színének visszaállítása</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Nincs felvett lépés</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Lépés szerkesztése</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Lépés törlése</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Várakozás, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Időtartam, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Lenyomáskor</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Felengedéskor</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Tartás, másodperc</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Argumentumok</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Szín 0%-nál</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Szín 100%-nál</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Adjon meg egy nevet</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Válasszon legalább egy indítógombot</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Vegyen fel egy makrót</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Válasszon létező programot</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Válasszon profilt</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Válasszon billentyűt</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Válasszon visszaállító gombot</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Válassza ki a töltöttség megjelenítését</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>A színeknek különbözniük kell</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Nincsenek különleges műveletek</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Törli ezt: „{0}”? Minden profilból eltűnik.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Legnagyobb kimenet kényszerítése</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Megfordítás</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>X megfordítása</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Y megfordítása</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Kerekség</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Görbe pontjai</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Görbeszerkesztő megnyitása</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Visszapattanás küszöbe</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Alacsony töltöttségnél</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Villogás</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Kezdő töltöttség, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Villogás színe</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>töltés alatt</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Töltés közben</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Szivárvány</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Töltés színe</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Szín a töltöttség szerint</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Teljes kör, mp</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Szivárvány telítettsége, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Remegés kiegyenlítése</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Dupla koppintás</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Jobb alsó rész mint jobb egérgomb</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Kattintás továbbítása a játéknak</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Induláskor kikapcsolva</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Elforgatás, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Legkisebb küszöb</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Hanyattegér</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Súrlódás</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Megfordítás kikapcsolása tartás közben</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Érintőpadgomb módja</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Kattintás</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Érintés</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Felengedés</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Koppintás hossza, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Görgetés érzékenysége</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Húzás felfelé</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Húzás lefelé</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Húzás balra</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Húzás jobbra</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Döntés felfelé</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Döntés lefelé</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Döntés balra</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Döntés jobbra</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Kimeneti kar</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Bal kar</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Jobb kar</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Kar tengelyei</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Mindkettő</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Vízszintes</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Függőleges</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Legkisebb X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Legkisebb Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Függőleges lépték, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Legnagyobb kimenet, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Legnagyobb kimenet korlátozása</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Simítás</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Simítás módja</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€ szűrő</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Súlyozott átlag</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Vágási frekvencia, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>A kisebb nyugalomban stabilabb, de a mozgás kissé késik</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Eltünteti a giroszkóp és a gyorsulásmérő apró remegését</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Reagálás gyors mozgásra</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>A nagyobb csökkenti a gyors mozgások késését, de növeli a remegést</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Simítás súlya</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Legnagyobb zóna X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Legnagyobb zóna Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Vissza középre felengedéskor</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Bekapcsoló gombok</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Mindig bekapcsolva</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>A gombok bekapcsolják a giroszkópot</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Feltétel</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Mind lenyomva</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Bármelyik lenyomva</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Kormány</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Kormány tartománya, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Kalibrálás</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Giroszkóp kalibrálása</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Kalibrálás előtt tegye a kontrollert sima felületre</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Vízszintes mozgás</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Fordítás</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Oldalra döntés</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Holtzóna X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Holtzóna Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Késleltetés, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Kettős lenyomás elleni védelem, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Rezgés ereje, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>DualSense rezgésteljesítménye</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Gomb kiválasztása a kontrolleren megnyomva</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Egér eltolása, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Egér függőleges léptéke, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/mp, eltolás {1:0.##} px/mp</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Tétlenségi idő, perc</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Ne induljon</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Nincs megadva</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Csatlakoztassa a kontrollert, és nyissa meg a szerkesztőt a Kontrollerek lapon lévő kártyájáról</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Mozdítsa meg a kart, majd engedje el. Ha megállt, nyomja meg a Mentés gombot: a program megjegyzi a középponttól való eltérést, és levonja.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Mért elcsúszás: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>A profil jelenlegi gombjai és beállításai lecserélődnek</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Megfordítva</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Elforgatás 90°-kal</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Elforgatás -90°-kal</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Iránygombok</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Akciógombok</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Nyílbillentyűk</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} fel</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} le</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} balra</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} jobbra</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Jobb {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Nyíl</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Kontroller gombjai</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Kattintson egy elemre a művelet megadásához. Jobb gomb: kész készletek</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Hozzárendelések</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Módosítás dupla kattintással</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Hozzárendelés…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: minden egyszerre</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Bezárja a szerkesztőt mentés nélkül?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Giroszkóp</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Gyorsulásmérő</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Giroszkóp kalibrálása…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>A kontroller nincs csatlakoztatva, vagy a szolgáltatás leállt</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Üres profil</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Érintőpad, bal</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Érintőpad, jobb</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Érintőpad, két ujj</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Érintőpad, felső rész</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Érintés kezdete</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Érintés vége</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} ütközésig</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>{0} lenyomása</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: külső gyűrű</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Ujj az érintőpadon</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Két ujj az érintőpadon</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Billentyűzet</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Egérmozgás</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Várakozás {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Művelet</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Különleges művelet</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Program" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Billentyű</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Letiltva</value>
+  </data>
+  <data name="DualSRumbleModeDisabled" xml:space="preserve">
+    <value>Letiltva</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Csak egy fokozat</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Érzékeny ravasz</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Érzékeny ravasz</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Csípőből lövés</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Csípőből lövés, egy fokozat</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Teljes lenyomás</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Késleltetés {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Csak DualShock 3-hoz, amelyben nincs teljes giroszkóp. A virtuális kontrollert DualShock 4-re váltja, és mentéskor újraindítja a szolgáltatást</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Profil neve</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Különleges műveletek</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Enyhe</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Létrehozás</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Létrehozás</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Létrehozás</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>Nem sikerült menteni: {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Legnagyobb</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Rezgés leállítása ennyi idő után, másodperc</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Gombokkal és karokkal irányított egér</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Fényerő</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Állandó: a virtuális kontroller profilváltáskor vagy leválasztáskor is megmarad. Dinamikus: eltávolításra kerül.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Játékosszám (1–4), amelyet a játékok a virtuális Xbox 360-nál látnak. A DualShock 4-nek nincs</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Kontrollerteszt</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Játékvezérlő</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Játékvezérlő</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Elcsúszás</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>A késleltetés nagyobb a szokásosnál</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Nyomja a gombokat, és mozgassa a karokat</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Lenyomva: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Rendszernézet</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>A Windows összes játékvezérlője. A HidHide-ban elrejtettet csak az ott engedélyezett programok látják.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Nincs játékvezérlő a rendszerben</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Rejtett</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>A játékok látják</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Ismeretlen: a HidHide foglalt</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Tegye a kontrollert sima felületre, és ne érjen a karokhoz. A teszt 10 másodpercig rögzíti a nyugalmi helyzetüket.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Elcsúszásteszt indítása</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Teszt ismétlése</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Mérés… még {0} mp. Ne érjen a karokhoz.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Átlagos elcsúszás</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Legnagyobb elcsúszás</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Remegés</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Legtávolabbi pont</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Nincs elcsúszás</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>A kar visszatér középre.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Enyhe elcsúszás</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Ez gyakori. Néhány százalékos holtzóna elrejti.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Észrevehető elcsúszás</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>A karakter magától mozoghat. Növelje a profil holtzónáját, vagy kalibrálja a kart.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Erős elcsúszás</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>A kar messze van a középponttól. Valószínűleg tisztítani vagy cserélni kell.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>A kar elmozdult</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Az eredmény nem pontos. Ismételje meg a tesztet a karok érintése nélkül.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Bal motor</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Erős, lassú rezgés</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Figyelje a bal markolatot: ez a motor lassan és mélyen ráz.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Jobb motor</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Gyenge, gyors rezgés</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Figyelje a jobb markolatot: ez a motor finoman és gyorsan zümmög.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Kattintson egy motorra, hogy külön érezze, vagy húzza meg a rajta jelzett ravaszt.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Működik</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Gyenge</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Zörög</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Nem működik</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Mindkét motor működik.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Kész. Az eredmény a motorok kártyáin látható.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Ellenőrzés indítása</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>{0}. motor / {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Most rezeg</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Mit érzett?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Ismétlés</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Tiszta rezgés</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Alig érezhető</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Zörgés vagy súrlódás</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Semmit</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>A kontroller gombjaival is válaszolhat.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Mód</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Mód</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Módváltás</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Állandó</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Egyenletes rezgés a választott erővel.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Lökések</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Rövid lökések egymás után.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Szívdobogás</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Két rövid dobbanás és szünet.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Növekvő</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Nulláról a választott erőig nő: megmutatja, mikor kezd forogni vagy zörögni a motor.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Bal és jobb</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>A motorok felváltva működnek.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Ütés</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Éles ütés, amely gyorsan elhal.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Rezgés bekapcsolása</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Rezgés kikapcsolása</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>A csúszkák rezgés közben is mozgathatók. 30 másodperc után magától leáll. Az L2 és az R2 a saját motorját hajtja: minél erősebben nyomja, annál erősebb.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Enyhe rezgés</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Közepes rezgés</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Erős rezgés</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Érintett felület</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Ujjak (most / max.)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Kattintások</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Kiegyenesítés</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>A jelenlegi irány legyen az egyenes</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Döntse és fordítsa a kontrollert: a modellnek követnie kell a mozdulatait.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>A kontroller mozdulatlan. A giroszkóp {0:0.0} °/s értéket mutat, ez normális.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>A kontroller mozdulatlan, de a giroszkóp {0:0.0} °/s értéket mutat. Kalibrálja.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>A kontroller nem küld mozgásadatokat.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Tegye le a kontrollert néhány másodpercre: a giroszkóp magától kalibrálódik.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Bólintás</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Elfordulás</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Dőlés</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Bal-jobb (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Fel-le (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Előre-hátra (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Összesen</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Megjelenített kontroller</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Virtuális DualSense / Edge és mások. A számítógépet újra kell indítani</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Eltávolítás…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Eltávolítja ezt: {0}? Megnyílik a saját eltávolítója. Utána szükség lehet a Windows újraindítására.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>A Windowsban nincs eltávolító ehhez: {0}. A bejegyzés egy rendszerfrissítéskor tűnhetett el. Nyomja meg az „Újratelepítés”, majd az „Eltávolítás” gombot.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Automatikus: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Virtuális kontroller illesztőprogramja</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>A virtuális Xbox 360 és DS4 illesztőprogramja. Használatban: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Mikrofon</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Bal lapát</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Jobb lapát</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Az usbip-win2 illesztőprogram szükséges hozzá. Nélküle Xbox 360 vagy DualShock 4 lesz helyette</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Haptika</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Adaptív ravaszok</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Adaptív ravasza csak a DualSense és a DualSense Edge kontrollernek van. Más kontrollereken ezek a beállítások nem csinálnak semmit</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>A játékok csak DualSense-nek küldenek ravaszeffekteket. A fogadásukhoz válasszon virtuális DualSense-t a profilban. A profil effektjei bármely virtuális kontrollerrel működnek</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Effektek a játékból</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>A játékok akkor küldik, ha a profil virtuális DualSense-t használ</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Ha a játék és a profil is megad effektet</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>A játék az első</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>A profil az első</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>A ravaszok a játék rezgésével együtt remegnek</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Csak R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Csak L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>A ravasz a markolatokkal együtt, az erősebb motor erejével remeg. Ez idő alatt a saját effektjét váltja ki</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Mindkét ravasz</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Kész effekt</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Nincs kiválasztva</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Szokásos fegyver</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Lágy ellenállás</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Kemény ellenállás</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Pisztoly</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Puska</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Géppuska</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Géppuska</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Útfelület</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Effekt</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Nincs effekt</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Nincs effekt</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Ellenállás</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Ellenállás</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Fegyver</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Fegyver</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Növekvő</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Íj</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Íj</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>A játékból átvéve</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Erő, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Kezdet</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Vége</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Teszt indítása</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Teszt leállítása</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>A kontroller ravaszai akkor is megkapják a táblázat effektjeit, ha a profil nincs használatban. A gombok és ravaszok közben mást nem csinálnak</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Erő (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Erő a végén (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Visszarúgás ereje (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Frekvencia, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Váltsa ki az effektet a játékban, majd nyomja meg a gombot</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>A játék utolsó effektjének átvétele</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>A játék még nem küldött effektet. A profilnak virtuális DualSense-t kell használnia</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>HD rezgés hangon át</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>A játékok hangként küldik. A DualSense közvetlenül lejátssza, a többi kontroller a szokásos motorjait használja</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Lágyabb szokásos rezgés</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>A DualSense a motorok utánzása helyett két hangot játszik le</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Lágy rezgés ereje, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Rezgés hangból</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>A kontroller a basszusra rezeg: robbanások, motorok, zene. Bármely kontrollerrel működik</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Mit figyeljen</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Minden program</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Aktív ablak</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Teljes képernyős ablak</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>A kevesebb külön ütéseket ad, a több folyamatos morajt</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Ha maga a játék rezeg</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Hallgasson</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Adja hozzá</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Cserélje le</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Állandó zúgás</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Basszus</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Ütések kiemelése, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Minden hang</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Csak ütések</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Frekvenciák eddig, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Simaság, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Csendküszöb, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>A játékból</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Hangból</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Motorok</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>A játék effektjeihez válasszon virtuális DualSense-t a profilban</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Vágta</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Rezgés</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Más effekt</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Nincs megadva</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>A játék adja meg</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>A profil adja meg</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>A játék rezgését követi</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>A támogatás magától bekapcsol, amikor először csatlakoztat kontrollert. Kapcsolja ki, ha a kontrollert más program, például a Steam kezeli</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Speciális beállítások</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>További játékmappa. A Steam-könyvtárakat enélkül is megtalálja</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>A kijelző, amelyen a kurzor mozog. Csak akkor hat, ha a profilban az érintőpad abszolút egér módban van, vagy ez a művelet karhoz vagy gombhoz van rendelve</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>elsődleges</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>Az OSC zenei és színpadi programok hálózati protokollja. Lehetővé teszi, hogy egy másik program megnyomja a kontroller gombjait, és fogadja a bevitelét</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Elküldi a giroszkópot és a gombokat a DSU-t (Cemuhook) támogató programoknak: a Cemu, a Dolphin és a Ryujinx emulátornak</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX játékmodok</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>A DSX alkalmazáshoz készült modok a ravaszokat és a fényt vezérlik. A ravaszokhoz DualSense kell, a szín DualShock 4-en is változik</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Modok parancsainak fogadása</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Ugyanaz, mint a modban, általában 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Kikapcsolva</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Kész: 127.0.0.1, {0} port</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>A(z) {0} portot más program használja, például a DSX vagy a DS4Windows másik változata. Zárja be, vagy válasszon másik számot</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>A mod adja meg</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Ez a kontroller mindig a választott profillal indul, akkor is, ha másodikként vagy egy másik után csatlakozik</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Kontroller elrejtése</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>A játékok csak a virtuális kontrollert látják, így a bevitel nem duplázódik</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Emulált kontroller</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>A kontroller, amelyet a játékok látnak. A profilban tárolódik</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Nincs emuláció</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Saját fény</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Csak ennek a kontrollernek a színe a profil színe helyett</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Profil szerkesztése</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Piros</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Zöld</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Kék</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Kész színek</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Válassza ki a saját profilt igénylő programokat</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Hozzáadás</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Nem található új program</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>A Windows nem engedte olvasni ezeket a mappákat, a bennük lévő programok kimaradtak:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Elrejtés</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Start menüre rögzített programok hozzáadása</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Nyomja meg a gombokat a kontrolleren…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Előbb csatlakoztasson kontrollert, és indítsa el a szolgáltatást.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Gombok, amelyek visszaállítják az előző profilt</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Gombok, amelyek felengedik a billentyűt</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>A profil csak a gombok nyomva tartásáig aktív</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>A Giroszkóp rész kormányához: közép, 90° balra és jobbra</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Tegye a kontrollert sima felületre: az elcsúszás újramérése következik</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Nincs felvéve</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Olyan játékokhoz, amelyek figyelmen kívül hagyják a szokásos billentyűleütéseket</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>A makró az indítógombok felengedésekor indul</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Az azonos gombú makrók egymás után futnak, nem egyszerre</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>A makró által lenyomva hagyott billentyűk a vége után is lenyomva maradnak</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Amíg az indítógombokat tartja, a makró újrakezdődik</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Makró futtatása</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Makró leállítása</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Váltson a megfelelő ablakra: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Összekapcsolás</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Karok</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Ravaszok</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Átvétel</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Erő a ravasz útja mentén</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: bal / jobb</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: előre / hátra</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Használat</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Görbe típusa</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Külső gyűrű megfordítása</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Egérgyorsítás gyors mozgásnál</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Lassulás ideje, mp</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Vízszintesen</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Függőlegesen</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Mindkét tengely</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>A kontroller melyik mozdulata végzi</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Ki: a gombok szüneteltetik</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Bekapcsolás egy lenyomással</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Kikapcsoláshoz nyomja meg újra. A gombot nem kell tartani</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>A kontroller döntése forgatja a kormányt. Válassza ki a kimeneti tengelyt</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Kormány kalibrálása</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Figyelmen kívül hagyott lassú mozgások</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Lágyítja az apró mozgásokat, hogy a kézremegés ne zavarjon</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Sebesség, amelynél a kar mozdulni kezd</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Sebesség, amelynél teljesen kitér</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Legkisebb kitérés a játék holtzónájának leküzdéséhez</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>A lassabb mozgás nem számít húzásnak</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Ha DualShock 4 vagy DualSense emulálása folyik</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Rövid koppintás a bal egérgombot nyomja meg</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>A kar nem tér vissza azonnal az ujj felemelésekor</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Az érintőpad mely része felel meg a teljes képernyőnek</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Nincs változás</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>A színek körben váltakoznak</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Segít, ha egy kopott gomb kétszer nyomódik</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Mentés után lép életbe</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Program indítása</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Ezzel a profillal együtt</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSense rezgése</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Melyik kontrollert látják a játékok. Mentés után lép életbe</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Magában a kontrollerben állítható</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>A szín fokozatosan változik, ahogy az akkumulátor merül. Szivárványnál a színei halványulnak</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Módosítja a profilt, és azonnal hat</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Motorteszt</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>A következő lenyomásig vagy az alábbi idő leteltéig. Kontroller szükséges</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Erős</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Gyenge</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Virtuális kontroller ravaszai</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Módosító nélkül</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — most {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>A mutató mozog, amíg a gombot vagy kart tartja</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Hely a képernyőn</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>A mutató követi a kar helyzetét</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Rezgés, amíg a gomb le van nyomva</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Erős motor, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Gyenge motor, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Kipróbálás</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Csatlakoztatott kontroller szükséges</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Rezgetés</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Másik szín, amíg a gomb le van nyomva</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Villogás</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — folyamatos fény</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Fénysávmakró</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Egy lenyomás sorban lejátssza a felvett színeket</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Egér érzékenységének módosítása</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>A gombokkal és karokkal irányított mutatóhoz, amíg ezt a gombot tartja</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Módosítás</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>A szokásos műveletet szerkeszti. Második hozzáadásához válasszon módosítót: amíg tartja, a második művelet fut a szokásos helyett.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>A(z) {0} műveletét szerkeszti. Eltávolításához nyomja meg az „Alapértelmezett”, majd a „Mentés” gombot.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Szín hozzáadása</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>HidHide-beállító</value>
+  </data>
+  <data name="RenameProfile" xml:space="preserve">
+    <value>Átnevezés</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>Emulált kontroller</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>A módosítás az eszköz csatlakoztatásakor lép életbe</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>Az aktív zónában legalább ennyit kell mozdulnia a karnak, hogy a változás számítson. Segít a kopott karoknál, amelyek nem tartják a helyzetüket. A kar egységeiben.</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>Mindig a legnagyobb kimenetet adja. Hasznos 100%-os kimenetnél és az értékek körre korlátozásához</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>Néha érdemes korlátozni a kimeneti kar legnagyobb értékét. Ez a beállítás csökkenti a végeredményt.</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>A kiegyenlítés adja meg a legkisebb értéket, amelyet a holtzónát elhagyó tengely küld. Ezzel leküzdhető a játék saját holtzónája, amely XInputnál általában kb. 8000 (25%). Nélküle a kart mindkét holtzónán túl kellene kitéríteni.</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>A legkisebb számított mozgás, amely után egéresemény indul</value>
+  </data>
+  <data name="TouchpadRotationTooltip" xml:space="preserve">
+    <value>Az érintőpad mozgását a megadott szöggel elforgatja. Hasznos, ha a szokásos húzás nem egyenes. -180 és 180 között, alapérték 0.</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>Az ujj felemelése után lendületet ad: a kurzor messzebbre jut, mint az érintőpad mérete engedné</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>A virtuális hanyattegér súrlódása. Minél kisebb, annál tovább mozog a kurzor</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>Küszöb, amelynél a művelet elindul</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>A külső gyűrű művelete a küszöb előtt fut, azon túl leáll</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>A művelet, amely a küszöbön túl kitérített karnál fut. Hasznos sétához vagy futáshoz. Megfordítva a küszöbig fut</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>Az aktív zónában legalább ennyit kell mozdulnia a gyorsulásmérőnek, hogy a változás számítson. A gyorsulásmérő egységeiben.</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = az óramutató járásával megegyezően. - = azzal ellentétesen.
+
+Kijavítja a kar irányát, ha a hüvelykujj mozgás közben kissé eltér. Például felfelé tolva jobbra húzhat. Az érték fokban megadott korrekció, -180 és 180 között. Alapérték 0.</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>Csökkenti a nagyon lassú érintőpad-mozgást, hogy a kurzor ne csússzon el, amikor az ujj alig mozog</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>DS4 lekérdezési gyakorisága BT-n</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>A funkció illesztőprogram-hiba miatt ki van kapcsolva. Reméljük, a következő verzióban javul.</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Az általános rezgéserő alkalmazása is</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>Pontos</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Régi</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Jobb kikapcsolva hagyni: az általános erő és a DualSense saját szabályozása összeadódna</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Pontos: közelebb áll a DualShock 4-hez és az Xbox 360-hoz, ajánlott. Régi: régi firmware-hez</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>Elfogadás</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>Fekete</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>Színes</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Alapértelmezett</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>Bluetooth bontása leállításkor</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>Dinamikus</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>Fénysáv villogtatása nagy késleltetésnél</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Ikon</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>Kis méret a tálcára</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>Kis méret a tálcára az értesítési terület helyett</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Virtuális foglalatok</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Állandó</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Csatlakoztatás</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>Ismeretlen programnál vissza az alapprofilra</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>Az automatikus profilok hibakereső üzeneteinek megjelenítése</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>Profilváltás az érintőpadon húzással</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>DualGate ideiglenes kikapcsolása</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Leválasztás</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>Fehér</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>Alkalmazás témája</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>Ellenőrzés gyakorisága</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>Külső OSC-vezérlés és -figyelés</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>Vezérlőkiszolgáló bekapcsolása</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>Figyelési üzenetek értelmezése</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>Figyelőszolgáltatás bekapcsolása</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>DS4 kontrollerek támogatása</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>DualSense kontrollerek támogatása</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>JoyCon kontrollerek támogatása</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Switch Pro kontrollerek támogatása</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Utángyártott</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>Néhány jelzőt módosít a nem Sony gyártmányú DS4 kontrollerekhez. Egyes utánzatoknál megjavíthatja a rezgést és a fényt</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Sötét</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>Nap</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>Eszközbeállítások</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>Részletes napló</value>
+  </data>
+  <data name="EnableVerboseLogTip" xml:space="preserve">
+    <value>További üzenetek kontroller csatlakoztatásakor</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>Óra</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>Másik Steam-mappa használata</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>Eszközök</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Futtatás módja</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>Feladat</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>Folytatás alvás után</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>DS3 kontrollerek támogatása</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Profilváltás megjelenítése</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>Napló + értesítés</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>Értesítés</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Világos</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Csak analóg</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Csak gombok</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analóg + gombok</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Holtzóna</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Legnagyobb zóna</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Holtzóna kiegyenlítése</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Tengelyenként</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Irányítás</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Köbös</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Holtzóna alakja</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Lassuló köbös</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Lassuló négyzetes</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Fokozott pontosság</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Lineáris</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Legnagyobb kimenet</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Kimeneti görbe</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Kimenet módja</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Négyzetes</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Sugárirányú</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Szögletes kar</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Függőleges lépték</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Kar visszapattanásának gátlása</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Visszapattanás-gátlás ideje</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Érintőpad</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Csak ViGEmBus 1.17.333.0 vagy újabb verzióval működik</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Abszolút egér</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Abszolút egér beállításai</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Belső sugár</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Makró felvétele</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Válasszon módosítót</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Home LED bekapcsolása</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>A pár giroszkópja innen</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Összekapcsolás módja</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Mute LED módja</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Játékos LED módja</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Irányhúzások</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Érintőpad ki-be kapcsolásának engedélyezése</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Kiegészítés</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>Ütközésig</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Zajszűrő</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Irányítás (gyorsulásmérő)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Erős</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Magasság</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Csípőből lövés késleltetése</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Leválasztás tétlenségkor</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Fénysáv</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Profil hozzákapcsolása a kontrollerhez</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Abszolút egér kijelzője</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Kiszolgáló bekapcsolása</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Legnagyobb út</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Legkisebb szorzó</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Legkisebb út</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Egérgyorsítás</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Kar mint egér</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Egér érzékenysége</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Szorzó</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Egyéb</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Külső gyűrű művelete</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Külső gyűrű küszöbe</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Közvetlen</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Rezgés hozzáadása</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Fénysáv színének módosítása</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>5. egérgomb</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>4. egérgomb</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Várakozás beszúrása</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Sablon betöltése</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Makró</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Lejátszás egyszer</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Késleltetések felvétele</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Ismétlés tartás közben</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Sablon mentése</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Felvételhez használjon billentyűzetet/egeret + az 1. kontrollert</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Elforgatás</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Billentyűkód</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Kiválasztott profil</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Módosítóval</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Vissza középre</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Erős motor kipróbálása</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Gyenge motor kipróbálása</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Kapcsoló</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Kétfokozatú ravasz</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>UDP-kiszolgáló</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Nincs hozzárendelve</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Simítás használata</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Szélesség</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>X középpont</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Y középpont</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktív</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Jelenlegi</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Bemenet sz.</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput sz.</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Kimeneti kontroller</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Kért</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Programmappa</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Bluetooth-beállítások</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Akkumulátor ellenőrzése</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Bluetooth bontása</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Dupla lenyomás</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Nyomva tartás</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Billentyűk állapotának megőrzése</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Program indítása</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Profil betöltése</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Makró felvéve</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Többműveletes gomb</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>a visszaállító gomb lenyomása</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Billentyű lenyomása/váltása</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>a visszaállító gomb felengedése</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Ismétlés tartás közben</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Futtatás az indítógomb felengedésekor</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Válasszon műveletet-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Giroszkópos kormány kalibrálása</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Futtatás egymás után</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Egyszeri lenyomás</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Visszaállítás az indítógomb felengedésekor</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Billentyű kikapcsolása</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>fénysávval</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>értesítéssel</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Egyéni</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Virtuális kontrollerek támogatása</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Bővített támogatás</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[KÍSÉRLETI] DS3 giroszkóp szimulálása</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Kar kalibrálása</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>X tengely eltolása</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Y tengely eltolása</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Kar automatikus újrakalibrálása</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Folyamat prioritása</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>A valós idejű prioritáshoz az alkalmazást rendszergazdaként kell futtatni.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Értesítés profilváltáskor</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Giroszkóp kalibrálása</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Futó makró megszakítása</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Leállítsa-e ez a makró az éppen futót</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Műveletek exportálása</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Motorok felcserélése</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Minden csatlakoztatott kontroller leválik. Folytatja?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Megerősítés...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Letöltés: *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Telepítés...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Nincs hozzárendelve</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Visszaállítás</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>Nem állítható vissza: *Profile name*.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Törli a profilt?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Billentyűkódok használata a makróban</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Kormányemuláció kalibrálása</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Az egérfunkció ki-be kapcsolásának engedélyezése PS + érintőpad-kattintással.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Visszakapcsolás: PS + érintőpad</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Húzáshoz koppintson és tartsa, az egyszeri koppintás kissé késik</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Akkor a legjobb, ha a jobb oldal egérként működik</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Már van ilyen nevű művelet</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Leállítás</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Nincs</value>
+  </data>
+  <data name="Path" xml:space="preserve">
+    <value>Útvonal</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>XInput-ellenőrző</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Frissítések keresése</value>
+  </data>
+  <data name="Accel" xml:space="preserve">
+    <value>Gyorsulás</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Indítógomb</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Fordulás küszöbe</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Fordulás ideje, mp</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Legkisebb szög, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Fordulás kalibrálása</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Válassza ki, miből induljon az új profil</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Fény és rezgés küldése a kontrollernek. Kapcsolja ki, ha a kontroller ezt nem támogatja</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Adatok küldése a kontrollernek</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — nincs automatikus leállítás</value>
+  </data>
+  <data name="TouchSlide" xml:space="preserve">
+    <value>Csúsztatás</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Indítás a Windowszal</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Indítás kis méretben</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Bezáráskor kis méret</value>
+  </data>
+  <data name="ShowNotifications" xml:space="preserve">
+    <value>Értesítések megjelenítése</value>
+  </data>
+  <data name="CustomExeNameInfo" xml:space="preserve">
+    <value>Egyes játékok figyelmen kívül hagyják a DS4 bevitelét, ha futó DS4Windows.exe vagy InputMapper.exe programot észlelnek. Megoldás a DualGate.exe átnevezése, hogy a játék ellenőrzése ne találja meg. Az itt megadott névvel a DS4Updater az átnevezett példányt is frissíti. A kiterjesztést hagyja el.
+
+Példa: whyme_DualGate</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Frissítések keresése induláskor</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Xbox kontrollerek támogatása</value>
+  </data>
+</root>

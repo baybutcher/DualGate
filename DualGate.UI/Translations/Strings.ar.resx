@@ -1,0 +1,2648 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>حول</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>الإصدار {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>المؤلفون والمكونات</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>اختصارات</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>النقر يسار لوحة اللمس — لمسة يسرى
+النقر يمين لوحة اللمس — لمسة يمنى
+النقر بإصبعين — لمس متعدد
+النقر أعلى اللوحة — لمسة علوية
+PS + Options أو الضغط على PS لمدة 10 ثوانٍ — فصل اليد (بلوتوث فقط)
+لمس اللوحة + PS — إيقاف حركة الفأرة (النقر يبقى يعمل)
+النقر أسفل اليمين — زر الفأرة الأيمن
+إصبعان لأعلى/أسفل* — تمرير
+لمس مع الاستمرار* — سحب بالزر الأيسر
+السحب بإصبعين يسارًا أو يمينًا* — تبديل ملف التعريف
+
+* إذا كان مفعّلًا</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>مرخّص بموجب GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>الشيفرة المصدرية</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>التطبيق</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>لم تتم إضافة برامج</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>عند التشغيل مع Windows تظهر الأيقونة في شريط النظام فقط دون النافذة</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>زر الإغلاق يخفي النافذة في شريط النظام</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>وصّل يد تحكم عبر USB أو البلوتوث</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>أيدي التحكم</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>فصل اليد</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>لون شريط الإضاءة</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>تعذّرت قراءة الإعدادات: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>السجل فارغ</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>حُفظ السجل: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>تصغير إلى شريط النظام</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>العتبة، مللي ثانية</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>فتح</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>فتح مجلد البرنامج</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>أعلى من العادي</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>عالية</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>عادية</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>عادية</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>عادية</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>الوقت الحقيقي</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>لم يُعثر على ملفات تعريف</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>نوع المنفذ</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>اختر برنامجًا لتعديله</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>فارغ</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>كل الشاشات</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>التحديثات</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>العنوان</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>فصل البلوتوث عند التوصيل عبر USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>السحب بإصبعين يسارًا أو يمينًا</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>حول دعم الأيدي الافتراضية</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>موافق</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>لا</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>تم</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>لاحقًا</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>مفعّل</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>متوقف</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>يد التحكم</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>أصبحت اليد مخفية عبر HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>تعذّر تغيير قائمة HidHide. أغلق نافذته وأعد توصيل اليد</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>برامج التشغيل</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>لم يُعثر على برنامج تشغيل للأيدي الافتراضية. ثبّت usbip-win2 أو ViGEmBus لفتح بقية التبويبات.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>برنامج تشغيل الأيدي الافتراضية غير مثبّت. لن تعمل الأيدي الافتراضية</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>تعذّر التسجيل في إشعارات الأجهزة</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>تعذّر التسجيل في إشعارات الطاقة</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>أعد تشغيل DualGate لتطبيق التغيير</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>المجلد غير موجود: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>الإصدار {0} متاح</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>فتح صفحة الإصدارات</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>أين تُحفظ الإعدادات وملفات التعريف؟</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>عُثر على إعدادات بجانب البرنامج وفي AppData. اختر أيها يُستخدم.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Xbox 360 و DualShock 4 افتراضيتان</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>يخفي اليد الحقيقية عن الألعاب حتى لا يتكرر الإدخال</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>لوحة مفاتيح وفأرة افتراضيتان للألعاب التي تتجاهل المحاكاة العادية</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>مثبّت</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>غير مثبّت</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>تثبيت</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>إعادة التثبيت</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>الخدمة متوقفة</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>شغّلها لعرض أيدي التحكم</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>يمكن تغيير المنافذ أثناء عمل الخدمة</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>نوع الجهاز</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>خيارات اليد</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>وصّل يد تحكم لتغيير خياراتها</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>منفصلة</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>معًا</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>اليسرى</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>اليمنى</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>عدة أيدٍ</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>نسبة البطارية</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>نبض</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>نبض</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>يحتوي الاسم على أحرف غير صالحة</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>هذا الاسم مستخدم بالفعل</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>قوالب</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>ملف تعريف جديد</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>إجراء لـ {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>اختر إجراءً</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>نقر لوحة اللمس</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>الفأرة</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>الفأرة</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>فأرة مطلقة</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>مفتاح آخر</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>اضغط مفتاحًا…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>تحريك لأعلى</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>تحريك لأسفل</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>تحريك لليسار</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>تحريك لليمين</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>الزر الأيسر</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>الزر الأوسط</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>الزر الأيمن</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>الزر 4</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>الزر 5</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>العجلة لأعلى</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>العجلة لأسفل</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>الحساسية</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>الحساسية</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>ماكرو</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>ماكرو</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>تسجيل</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>التسجيل قبل «{0}»</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>إيقاف التسجيل</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>اضغط المفاتيح أو أزرار الفأرة فوق هذا المربع أو أزرار اليد</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>التبديل بين البرامج</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>من ملف…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>إيقاف الاهتزاز</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>استعادة لون الشريط</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>لا توجد خطوات مسجّلة</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>تعديل الخطوة</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>حذف الخطوة</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>انتظار، مللي ثانية</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>المدة، مللي ثانية</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>عند الضغط</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>عند الإفلات</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>الاستمرار، ثوانٍ</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>الوسائط</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>اللون عند 0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>اللون عند 100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>أدخل اسمًا</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>اختر زر تشغيل واحدًا على الأقل</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>سجّل ماكرو</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>اختر برنامجًا موجودًا</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>اختر ملف تعريف</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>اختر مفتاحًا</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>اختر زر الرجوع</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>اختر طريقة عرض الشحن</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>يجب أن تختلف الألوان</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>لا توجد إجراءات خاصة</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>حذف «{0}»؟ سيختفي من كل ملفات التعريف.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>فرض أقصى خرج</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>عكس</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>عكس X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>عكس Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>الاستدارة</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>نقاط المنحنى</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>فتح محرر المنحنى</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>عتبة الارتداد</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>عند انخفاض البطارية</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>وميض</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>يبدأ عند شحن، %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>لون الوميض</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>قيد الشحن</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>أثناء الشحن</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>قوس قزح</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>لون الشحن</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>اللون حسب البطارية</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>دورة كاملة، ث</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>تشبّع قوس قزح، %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>تعويض الارتجاف</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>لمسة مزدوجة</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>أسفل اليمين كزر الفأرة الأيمن</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>تمرير النقرة إلى اللعبة</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>متوقف عند البدء</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>الدوران، °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>أدنى عتبة</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>كرة التتبع</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>الاحتكاك</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>إيقاف العكس أثناء الضغط</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>وضع زر لوحة اللمس</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>نقر</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>لمس</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>إفلات</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>مدة اللمسة، مللي ثانية</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>حساسية التمرير</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>سحب لأعلى</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>سحب لأسفل</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>سحب لليسار</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>سحب لليمين</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>إمالة لأعلى</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>إمالة لأسفل</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>إمالة لليسار</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>إمالة لليمين</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>العصا الناتجة</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>العصا اليسرى</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>العصا اليمنى</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>محاور العصا</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>كلاهما</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>أفقي</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>عمودي</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>أدنى X، %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>أدنى Y، %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>المقياس العمودي، %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>أقصى خرج، %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>تحديد أقصى خرج</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>التنعيم</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>طريقة التنعيم</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>مرشّح 1€</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>متوسط موزون</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>تردد القطع، Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>القيمة الأقل أكثر ثباتًا عند السكون، لكن الحركة تتأخر قليلًا</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>يزيل الارتجاف البسيط من الجيروسكوب ومقياس التسارع</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>الاستجابة للحركة السريعة</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>القيمة الأعلى تقلل تأخر الحركات السريعة لكنها تزيد الارتجاف</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>وزن التنعيم</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>أقصى منطقة X، %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>أقصى منطقة Y، %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>العودة إلى المركز عند الإفلات</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>أزرار التفعيل</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>مفعّل دائمًا</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>الأزرار تشغّل الجيروسكوب</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>الشرط</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>ضغط الكل</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>ضغط أي منها</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>عجلة القيادة</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>مدى العجلة، °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>معايرة</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>معايرة الجيروسكوب</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>ضع اليد على سطح مستوٍ قبل المعايرة</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>الحركة الأفقية</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>الدوران</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>الميل الجانبي</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>المنطقة الميتة X، °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>المنطقة الميتة Y، °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>التأخير، مللي ثانية</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>منع الضغط المزدوج، مللي ثانية</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>قوة الاهتزاز، %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>طاقة اهتزاز DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>اختيار الزر بالضغط عليه في اليد</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>إزاحة الفأرة، %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>المقياس العمودي للفأرة، %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} بكسل/ث، إزاحة {1:0.##} بكسل/ث</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>مدة الخمول، دقائق</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>بلا تشغيل</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>غير محدد</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>وصّل اليد وافتح المحرر من بطاقتها في تبويب «أيدي التحكم»</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>حرّك العصا ثم اتركها. عندما تتوقف اضغط «حفظ»: يتذكر التطبيق بُعدها عن المركز ويطرحه.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>الانحراف المكتشف: X {0}، Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>ستُستبدل الأزرار والإعدادات الحالية في ملف التعريف</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>معكوس</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>تدوير 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>تدوير -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>أزرار الاتجاهات</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>أزرار الإجراءات</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>مفاتيح الأسهم</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} أعلى</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} أسفل</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} يسار</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} يمين</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>{0} الأيمن</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>سهم</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>أزرار اليد</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>انقر عنصرًا لتعيين إجراء. انقر بالزر الأيمن للمجموعات الجاهزة</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>التعيينات</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>انقر نقرًا مزدوجًا للتغيير</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>تعيين…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: الكل معًا</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>إغلاق المحرر دون حفظ؟</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>الجيروسكوب</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>مقياس التسارع</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>جارٍ معايرة الجيروسكوب…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>اليد غير متصلة أو الخدمة متوقفة</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>ملف تعريف فارغ</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>يسار لوحة اللمس</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>يمين لوحة اللمس</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>لوحة اللمس، إصبعان</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>لوحة اللمس، الجزء العلوي</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>بداية اللمس</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>نهاية اللمس</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} حتى النهاية</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>ضغط {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: الحلقة الخارجية</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>إصبع على لوحة اللمس</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>إصبعان على لوحة اللمس</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>لوحة المفاتيح</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>حركة الفأرة</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>انتظار {0} مللي ثانية</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>إجراء</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>إجراء خاص</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>برنامج</value>
+  </data>
+  <data name="Program" xml:space="preserve">
+    <value>برنامج</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>ملف تعريف</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>مفتاح</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>معطّل</value>
+  </data>
+  <data name="DualSRumbleModeDisabled" xml:space="preserve">
+    <value>معطّل</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>مرحلة واحدة فقط</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>زناد خفيف</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>زناد خفيف</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>إطلاق من الخصر</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>إطلاق من الخصر، مرحلة واحدة</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>ضغطة كاملة</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>التأخير {0:0.0} مللي ثانية</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>فقط لـ DualShock 3 الذي لا يملك جيروسكوبًا كاملًا. يحوّل اليد الافتراضية إلى DualShock 4 ويعيد تشغيل الخدمة بعد الحفظ</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>اسم ملف التعريف</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>الإجراءات الخاصة</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>خفيف</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>إنشاء</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>إنشاء</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>إنشاء</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>تعذّر حفظ {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>الأقصى</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>مللي ثانية</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>إيقاف الاهتزاز بعد، ثوانٍ</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>فأرة تُدار بالأزرار والعصي</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>السطوع</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>دائم: تبقى اليد الافتراضية في النظام عند تبديل ملف التعريف أو فصل اليد. ديناميكي: تُزال.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>رقم اللاعب (1–4) الذي تراه الألعاب في Xbox 360 الافتراضية. لا يوجد في DualShock 4</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>اختبار اليد</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>يد ألعاب</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>يد ألعاب</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>الانحراف</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>التأخير أعلى من المعتاد</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>اضغط الأزرار وحرّك العصي</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>المضغوط: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>كما يراها النظام</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>كل أيدي الألعاب في Windows. اليد المخفية في HidHide لا تراها إلا البرامج المسموح لها هناك.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>لا توجد أيدي ألعاب في النظام</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>مخفية</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>مرئية للألعاب</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>غير معروف: HidHide مشغول</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>ضع اليد على سطح مستوٍ ولا تلمس العصي. يسجّل الاختبار موضع سكونها لمدة 10 ثوانٍ.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>بدء اختبار الانحراف</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>إعادة الاختبار</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>جارٍ القياس… بقي {0} ث. لا تلمس العصي.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>متوسط الانحراف</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>أكبر انحراف</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>الارتجاف</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>أبعد نقطة</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>لا يوجد انحراف</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>العصا تعود إلى المركز.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>انحراف طفيف</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>هذا شائع. منطقة ميتة بنسبة قليلة ستخفيه.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>انحراف ملحوظ</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>قد تتحرك الشخصية وحدها. زد المنطقة الميتة في ملف التعريف أو عاير العصا.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>انحراف قوي</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>العصا بعيدة عن المركز. غالبًا تحتاج إلى تنظيف أو استبدال.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>تحركت العصا</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>النتيجة غير دقيقة. أعد الاختبار دون لمس العصي.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>المحرك الأيسر</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>اهتزاز قوي وبطيء</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>تحسّس المقبض الأيسر: هذا المحرك يهتز ببطء وعمق.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>المحرك الأيمن</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>اهتزاز ضعيف وسريع</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>تحسّس المقبض الأيمن: هذا المحرك يهتز بخفة وسرعة.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>انقر محركًا لتشعر به وحده، أو اضغط الزناد الظاهر عليه.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>يعمل</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>ضعيف</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>يخشخش</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>لا يعمل</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>المحركان يعملان.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>تم. النتيجة ظاهرة على بطاقات المحركات.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>بدء الفحص</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>المحرك {0} من {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>يهتز الآن</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>بمَ شعرت؟</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>إعادة</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>اهتزاز واضح</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>بالكاد محسوس</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>خشخشة أو احتكاك</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>لا شيء</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>يمكنك الإجابة بأزرار اليد.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>رجوع</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>رجوع</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>الوضع</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>الوضع</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>تبديل الوضع</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>ثابت</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>اهتزاز متساوٍ بالقوة المختارة.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>نبضات</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>دفعات قصيرة متتالية.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>نبض القلب</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>دقتان قصيرتان ثم توقف.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>متصاعد</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>يرتفع من الصفر إلى القوة المختارة: يبيّن متى يبدأ المحرك بالدوران أو الخشخشة.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>يسار ويمين</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>يعمل المحركان بالتناوب.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>ضربة</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>ضربة حادة تتلاشى بسرعة.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>تشغيل الاهتزاز</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>إيقاف الاهتزاز</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>يمكنك تحريك أشرطة التمرير أثناء الاهتزاز. يتوقف وحده بعد 30 ثانية. يشغّل L2 و R2 محركيهما: كلما زاد الضغط زادت القوة.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>اهتزاز خفيف</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>اهتزاز متوسط</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>اهتزاز قوي</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>المساحة المغطاة</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>الأصابع (الآن / الأقصى)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>النقرات</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>ضبط الاستقامة</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>اعتبار الاتجاه الحالي مستقيمًا</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>أمِل اليد وأدرها: يجب أن يتبع النموذج حركاتك.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>اليد ساكنة. يعرض الجيروسكوب {0:0.0} °/s، وهذا طبيعي.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>اليد ساكنة لكن الجيروسكوب يعرض {0:0.0} °/s. عايره.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>لا ترسل اليد بيانات الحركة.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>اترك اليد لبضع ثوانٍ: سيعاير الجيروسكوب نفسه.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>الميل</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>الالتفاف</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>التدحرج</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>يسار-يمين (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>أعلى-أسفل (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>أمام-خلف (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>الإجمالي</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>اليد المعروضة</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>DualSense / Edge افتراضية وغيرها. يلزم إعادة تشغيل الحاسوب</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>إلغاء التثبيت</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>جارٍ إلغاء التثبيت…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>إلغاء تثبيت {0}؟ سيُفتح برنامج الإزالة الخاص به. قد يلزم بعدها إعادة تشغيل Windows.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>لا يوجد في Windows برنامج إزالة لـ {0}: ربما اختفى السجل أثناء تحديث النظام. اضغط «إعادة التثبيت» ثم «إلغاء التثبيت».</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>تلقائي: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>برنامج تشغيل اليد الافتراضية</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>برنامج تشغيل Xbox 360 و DS4 الافتراضيتين. المستخدم: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>الميكروفون</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>الزر الخلفي الأيسر</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>الزر الخلفي الأيمن</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>يتطلب برنامج التشغيل usbip-win2. بدونه تُستخدم Xbox 360 أو DualShock 4</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>الاستجابة اللمسية</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>الأزندة التكيفية</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>الأزندة التكيفية موجودة فقط في DualSense و DualSense Edge. في الأيدي الأخرى لا تفعل هذه الإعدادات شيئًا</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>ترسل الألعاب تأثيرات الأزندة إلى DualSense فقط. لتلقّيها اختر DualSense افتراضية في ملف التعريف. تأثيرات ملف التعريف تعمل مع أي يد افتراضية</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>تأثيرات من اللعبة</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>ترسلها الألعاب عندما يستخدم ملف التعريف DualSense افتراضية</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>عندما تحدد اللعبة وملف التعريف تأثيرًا معًا</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>الأولوية للعبة</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>الأولوية لملف التعريف</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>اهتزاز الأزندة مع اهتزاز اللعبة</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>R2 فقط</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>L2 فقط</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>يهتز الزناد مع المقابض بقوة المحرك الأقوى. خلال ذلك يحل هذا محل تأثيره</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>كلا الزنادين</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>تأثير جاهز</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>غير مختار</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>سلاح عادي</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>مقاومة ناعمة</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>مقاومة صلبة</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>مسدس</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>بندقية</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>رشاش</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>رشاش</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>سطح الطريق</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>التأثير</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>بلا تأثير</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>بلا تأثير</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>مقاومة</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>مقاومة</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>سلاح</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>سلاح</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>متصاعد</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>قوس</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>قوس</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>مأخوذ من اللعبة</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>القوة، %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>البداية</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>النهاية</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>بدء الاختبار</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>إيقاف الاختبار</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>تتلقى أزندة اليد التأثيرات من الجدول حتى لو لم يكن ملف التعريف مستخدمًا. خلال ذلك لا تفعل الأزرار والأزندة شيئًا آخر</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>القوة (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>القوة عند النهاية (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>قوة الارتداد (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>التردد، Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>أحدث التأثير في اللعبة ثم اضغط الزر</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>أخذ آخر تأثير من اللعبة</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>لم ترسل اللعبة أي تأثيرات بعد. يجب أن يستخدم ملف التعريف DualSense افتراضية</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>اهتزاز HD عبر الصوت</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>ترسله الألعاب كصوت. يشغّله DualSense مباشرة، وتستخدم الأيدي الأخرى محركاتها العادية</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>اهتزاز عادي ناعم</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>يعزف DualSense نغمتين بدلًا من تقليد المحركات</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>قوة الاهتزاز الناعم، %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>اهتزاز من الصوت</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>تهتز اليد مع الأصوات الجهيرة: انفجارات ومحركات وموسيقى. يعمل مع أي يد</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>مصدر الاستماع</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>كل البرامج</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>النافذة النشطة</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>نافذة بملء الشاشة</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>الأقل يعطي ضربات منفصلة، والأكثر هديرًا متواصلًا</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>عندما تهتز اللعبة نفسها</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>الصمت</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>الإضافة</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>الاستبدال</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>طنين ثابت</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>الأصوات الجهيرة</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>تعزيز الضربات، %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>كل الصوت</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>الضربات فقط</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>الترددات حتى، Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>السلاسة، مللي ثانية</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>عتبة الصمت، %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>من اللعبة</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>من الصوت</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>المحركات</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>لرؤية تأثيرات اللعبة اختر DualSense افتراضية في ملف التعريف</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>عدو الخيل</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>اهتزاز</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>تأثير آخر</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>غير محدد</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>تحدده اللعبة</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>يحدده ملف التعريف</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>يتبع اهتزاز اللعبة</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>يعمل الدعم وحده عند توصيل اليد لأول مرة. أوقفه إذا كان برنامج آخر مثل Steam يدير اليد</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>إعدادات متقدمة</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>مجلد ألعاب إضافي. يُعثر على مكتبات Steam بدونه</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>الشاشة التي يتحرك عليها المؤشر. يعمل فقط إذا كانت لوحة اللمس في ملف التعريف بوضع الفأرة المطلقة أو كان هذا الإجراء معيّنًا لعصا أو زر</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>الأساسية</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC بروتوكول شبكي لبرامج الموسيقى والمسرح. يتيح لبرنامج آخر ضغط أزرار اليد وتلقّي إدخالها</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>يرسل الجيروسكوب والأزرار إلى البرامج التي تدعم DSU (Cemuhook): المحاكيات Cemu و Dolphin و Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>تعديلات ألعاب DSX</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>التعديلات المصممة لتطبيق DSX تتحكم بالأزندة والإضاءة. الأزندة تتطلب DualSense، ويتغير اللون أيضًا في DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>قبول أوامر التعديلات</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>مثل المحدد في التعديل، عادة 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>متوقف</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>جاهز على 127.0.0.1، المنفذ {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>المنفذ {0} يستخدمه برنامج آخر، مثل DSX أو نسخة أخرى من DS4Windows. أغلقه أو اختر رقمًا آخر</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>يحدده التعديل</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>تبدأ هذه اليد دائمًا بملف التعريف المختار، حتى لو وُصّلت ثانية أو بعد أخرى</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>إخفاء اليد</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>ترى الألعاب اليد الافتراضية فقط، فلا يتكرر الإدخال</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>اليد المحاكاة</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>اليد التي تراها الألعاب. تُحفظ في ملف التعريف</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>بلا محاكاة</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>إضاءة خاصة</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>لون لهذه اليد فقط بدلًا من لون ملف التعريف</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>تعديل ملف التعريف</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>أحمر</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>أخضر</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>أزرق</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>ألوان جاهزة</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>اختر البرامج التي تحتاج إلى ملف تعريف خاص بها</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>إضافة</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>لم يُعثر على برامج جديدة</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>لم يسمح Windows بقراءة هذه المجلدات، وتم تخطي البرامج فيها:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>إخفاء</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>إضافة البرامج المثبّتة في قائمة ابدأ</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>اضغط الأزرار في اليد…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>وصّل يدًا وشغّل الخدمة أولًا.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>أزرار تعيد ملف التعريف السابق</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>أزرار تفلت المفتاح</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>ملف التعريف نشط فقط أثناء الضغط على الأزرار</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>لعجلة القيادة في قسم الجيروسكوب: المركز، 90° يسارًا ويمينًا</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>ضع اليد على سطح مستوٍ: يُقاس الانحراف من جديد</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>غير مسجّل</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>للألعاب التي تتجاهل ضغطات المفاتيح العادية</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>يبدأ الماكرو عند إفلات أزرار التشغيل</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>وحدات الماكرو ذات الأزرار نفسها تعمل بالتتابع لا معًا</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>المفاتيح التي يتركها الماكرو مضغوطة تبقى مضغوطة بعد انتهائه</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>ما دامت أزرار التشغيل مضغوطة يبدأ الماكرو من جديد</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>تشغيل الماكرو</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>إيقاف الماكرو</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>انتقل إلى النافذة المطلوبة: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>ربط</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>العصي</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>الأزندة</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>أخذ</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>القوة على طول مسار الزناد</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: يسار / يمين</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: أمام / خلف</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>استخدام</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>نوع المنحنى</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>عكس الحلقة الخارجية</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>تسريع الفأرة عند الحركة السريعة</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>زمن التباطؤ، ث</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>أفقيًا</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>عموديًا</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>كلا المحورين</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>أي حركة لليد تفعل ذلك</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>متوقف: الأزرار توقفه مؤقتًا</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>التشغيل بضغطة واحدة</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>اضغط مرة أخرى للإيقاف. لا حاجة لإبقاء الزر مضغوطًا</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>إمالة اليد تدير عجلة القيادة. اختر المحور الناتج</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>معايرة عجلة القيادة</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>الحركات البطيئة التي تُتجاهل</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>ينعّم الحركات الصغيرة حتى لا يزعج ارتجاف اليدين</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>السرعة التي تبدأ عندها العصا بالحركة</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>السرعة التي تميل عندها بالكامل</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>أصغر ميل لتجاوز المنطقة الميتة في اللعبة</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>الحركات الأبطأ لا تُعد سحبًا</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>عند محاكاة DualShock 4 أو DualSense</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>لمسة قصيرة تضغط زر الفأرة الأيسر</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>لا تعود العصا فورًا عند رفع الإصبع</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>الجزء من لوحة اللمس الذي يقابل الشاشة كلها</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>بلا تغيير</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>تتبدل الألوان بشكل دوري</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>يفيد عندما يضغط زر متهالك مرتين</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>يُطبَّق بعد الحفظ</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>تشغيل برنامج</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>مع هذا ملف التعريف</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>اهتزاز DualSense</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>اليد التي تراها الألعاب. تُطبَّق بعد الحفظ</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>يُضبط في اليد نفسها</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>يتغير اللون تدريجيًا مع نفاد البطارية. ومع قوس قزح تبهت ألوانه</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>يغيّر ملف التعريف ويسري فورًا</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>اختبار المحركات</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>حتى الضغط مجددًا أو انتهاء الوقت أدناه. يتطلب يدًا</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>قوي</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>ضعيف</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>أزندة اليد الافتراضية</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>بلا زر تبديل</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — الآن {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>يتحرك المؤشر ما دام الزر أو العصا مضغوطًا</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>موضع على الشاشة</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>يتبع المؤشر موضع العصا</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>اهتزاز أثناء ضغط الزر</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>المحرك القوي، %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>المحرك الضعيف، %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>تجربة</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>يتطلب يدًا متصلة</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>اهتزاز</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>لون آخر أثناء ضغط الزر</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>وميض</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — ضوء ثابت</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>ماكرو شريط الإضاءة</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>ضغطة واحدة تعرض الألوان المسجّلة بالتتابع</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>تغيير حساسية الفأرة</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>للمؤشر الذي تديره الأزرار والعصي، أثناء ضغط هذا الزر</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>تغيير</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>أنت تعدّل الإجراء العادي. لإضافة إجراء ثانٍ اختر زر تبديل: أثناء ضغطه يعمل الإجراء الثاني بدل العادي.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>أنت تعدّل الإجراء لـ {0}. لإزالته اضغط «افتراضي» ثم «حفظ».</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>إضافة لون</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>أداة إعداد HidHide</value>
+  </data>
+  <data name="RenameProfile" xml:space="preserve">
+    <value>إعادة التسمية</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>اليد المحاكاة</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>تسري التغييرات عند توصيل الجهاز</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>أقل مقدار يجب أن تتحركه العصا في المنطقة النشطة ليُحتسب التغيير. يفيد مع العصي المتهالكة التي لا تثبت. بوحدات العصا.</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>فرض أقصى خرج دائمًا. مفيد مع خرج 100% ولحصر القيم في دائرة</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>قد يفيد أحيانًا تحديد أعلى قيمة ترسلها العصا الناتجة. يصغّر هذا الخيار النتيجة النهائية.</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>يحدد التعويض أصغر قيمة تُرسل عندما يغادر المحور المنطقة الميتة. يتجاوز ذلك المنطقة الميتة للعبة نفسها، وهي مع XInput عادة نحو 8000 (25%). بدونه يجب إمالة العصا إلى ما بعد المنطقتين.</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>أصغر حركة محسوبة يُرسل بعدها حدث الفأرة</value>
+  </data>
+  <data name="TouchpadRotationTooltip" xml:space="preserve">
+    <value>يدير الحركة على لوحة اللمس بالزاوية المحددة. يفيد عندما لا يكون السحب العادي مستقيمًا. من -180 إلى 180، والافتراضي 0.</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>يمنح الحركة زخمًا بعد رفع الإصبع: يتحرك المؤشر أبعد مما يسمح به حجم لوحة اللمس</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>احتكاك كرة التتبع الافتراضية. كلما قلّ طالت حركة المؤشر</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>العتبة التي يُشغَّل عندها الإجراء</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>يعمل إجراء الحلقة الخارجية قبل العتبة ويتوقف بعدها</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>إجراء يعمل عندما تتجاوز العصا العتبة. مفيد للمشي أو الجري. وعند العكس يعمل حتى العتبة</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>أقل مقدار يجب أن يتحركه مقياس التسارع في المنطقة النشطة ليُحتسب التغيير. بوحدات مقياس التسارع.</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = مع عقارب الساعة. - = عكسها.
+
+يصحح اتجاه العصا إذا انحرف الإبهام قليلًا أثناء الحركة. مثلًا عند الدفع لأعلى قد ينحرف الإبهام يمينًا. القيمة تصحيح بالدرجات من -180 إلى 180. الافتراضي 0.</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>يقلل الحركات البطيئة جدًا على لوحة اللمس حتى لا ينزلق المؤشر والإصبع شبه ثابت</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>معدل استقصاء DS4 عبر BT</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>هذه الميزة معطّلة بسبب مشكلات في برنامج التشغيل. نأمل إصلاحها في إصدار قادم.</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>مراعاة قوة الاهتزاز العامة أيضًا</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>دقيق</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>قديم</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>يُفضَّل عدم تشغيله: ستجتمع القوة العامة مع ضبط DualSense نفسه</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>دقيق: أقرب إلى DualShock 4 و Xbox 360، موصى به. قديم: للبرامج الثابتة القديمة</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>قبول</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>سوداء</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>ملونة</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>افتراضي</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>فصل البلوتوث عند الإيقاف</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>ديناميكي</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>وميض شريط الإضاءة عند ارتفاع التأخير</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>الأيقونة</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>تصغير إلى شريط المهام</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>التصغير إلى شريط المهام بدل شريط النظام</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>المنافذ الافتراضية</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>دائم</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>توصيل</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>العودة إلى ملف التعريف الافتراضي مع البرامج غير المعروفة</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>إظهار رسائل التصحيح لملفات التعريف التلقائية</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>تبديل ملفات التعريف بالسحب على لوحة اللمس</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>إيقاف DualGate مؤقتًا</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>فصل</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>بيضاء</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>مظهر التطبيق</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>الفحص كل</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>التحكم والمراقبة الخارجية عبر OSC</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>تفعيل خادم التحكم</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>تفسير رسائل المراقبة</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>تفعيل خدمة المراقبة</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>دعم أيدي DS4</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>دعم أيدي DualSense</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>دعم أيدي JoyCon</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>دعم أيدي Switch Pro</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>يد مقلّدة</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>يغيّر بعض الأعلام لأيدي DS4 من غير Sony. قد يصلح الاهتزاز والإضاءة في بعض النسخ المقلّدة</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>داكن</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>أيام</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>خيارات الأجهزة</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>سجل مفصّل</value>
+  </data>
+  <data name="EnableVerboseLogTip" xml:space="preserve">
+    <value>إظهار رسائل إضافية عند توصيل يد</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>ساعات</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>استخدام مجلد Steam آخر</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>أدوات</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>التشغيل كـ</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>مهمة</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>الاستئناف بعد السكون</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>دعم أيدي DS3</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>إظهار تبديل ملف التعريف عبر</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>السجل + إشعار</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>إشعار</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>فاتح</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>تناظري فقط</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>الأزرار فقط</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>تناظري + أزرار</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>المنطقة الميتة</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>أقصى منطقة</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>تعويض المنطقة الميتة</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>لكل محور</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>التحكم</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>تكعيبي</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>شكل المنطقة الميتة</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>تكعيبي متباطئ</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>تربيعي متباطئ</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>دقة معززة</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>خطي</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>أقصى خرج</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>منحنى الخرج</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>وضع الخرج</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>تربيعي</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>دائري</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>عصا مربعة</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>المقياس العمودي</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>منع ارتداد العصا</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>زمن منع الارتداد</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>لوحة اللمس</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>يعمل فقط مع ViGEmBus 1.17.333.0 أو أحدث</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>فأرة مطلقة</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>خيارات الفأرة المطلقة</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>نصف القطر الداخلي</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>تسجيل ماكرو</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>اختر زر التبديل</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>تشغيل ضوء Home</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>جيروسكوب الزوج من</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>وضع الدمج</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>وضع ضوء Mute</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>وضع ضوء اللاعب</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>السحب بالاتجاهات</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>السماح بتشغيل لوحة اللمس وإيقافها</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>إضافات</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>حتى النهاية</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>مرشّح الضجيج</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>التحكم (مقياس التسارع)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>قوي</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>الارتفاع</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>تأخير الإطلاق من الخصر</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>الفصل عند الخمول</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>شريط الإضاءة</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>ربط ملف التعريف باليد</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>شاشة الفأرة المطلقة</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>تفعيل الخادم</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>أطول مسافة</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>أصغر مضاعف</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>أقصر مسافة</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>تسريع الفأرة</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>العصا كفأرة</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>حساسية الفأرة</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>المضاعف</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>أخرى</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>إجراء الحلقة الخارجية</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>عتبة الحلقة الخارجية</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>تمرير مباشر</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>المنفذ</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>إضافة اهتزاز</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>تغيير لون الشريط</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>زر الفأرة 5</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>زر الفأرة 4</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>إدراج انتظار</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>تحميل قالب</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>ماكرو</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>تشغيل مرة واحدة</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>تسجيل التأخيرات</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>التكرار أثناء الضغط</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>حفظ قالب</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>استخدم لوحة المفاتيح/الفأرة + اليد 1 للتسجيل</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>الدوران</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>رمز المسح</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>ملف التعريف المختار</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>مع زر التبديل</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>العودة إلى المركز</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>اختبار المحرك القوي</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>اختبار المحرك الضعيف</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>تبديل</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>زناد بمرحلتين</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>خادم UDP</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>غير معيّن</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>استخدام التنعيم</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>العرض</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>مركز X</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>مركز Y</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>الحالي</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>الإدخال رقم</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput رقم</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>اليد الناتجة</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>المطلوب</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>مجلد البرنامج</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>إعدادات البلوتوث</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>فحص البطارية</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>فصل البلوتوث</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>ضغطة مزدوجة</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>ضغط مستمر</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>الحفاظ على حالة المفاتيح</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>تشغيل برنامج</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>تحميل ملف تعريف</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>سُجّل الماكرو</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>زر متعدد الإجراءات</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>الضغط على زر الرجوع</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>ضغط/تبديل مفتاح</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>إفلات زر الرجوع</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>التكرار أثناء الضغط</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>التشغيل عند إفلات الزر</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-اختر إجراءً-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>معايرة عجلة الجيروسكوب</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>التشغيل بالتتابع</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>ضغطة واحدة</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>الرجوع عند إفلات الزر</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>إيقاف المفتاح عبر</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>شريط الإضاءة</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>إشعار</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>مخصص</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>دعم الأيدي الافتراضية</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>دعم متقدم</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[تجريبي] محاكاة جيروسكوب DS3</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>معايرة العصا</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>إزاحة المحور X</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>إزاحة المحور Y</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>إعادة معايرة العصا تلقائيًا</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>أولوية العملية</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>تتطلب أولوية الوقت الحقيقي تشغيل التطبيق كمسؤول.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>الإشعار عند تبديل ملف التعريف</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>معايرة الجيروسكوب</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>إلغاء الماكرو الحالي</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>هل يوقف هذا الماكرو ما يعمل حاليًا</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>تصدير الإجراءات</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>تبديل المحركين</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>ستُفصل كل الأيدي المتصلة. هل تريد المتابعة؟</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>تأكيد...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>جارٍ التنزيل *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>جارٍ التثبيت...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>غير معيّن</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>استعادة</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>تعذّرت استعادة *Profile name*.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>حذف ملف التعريف؟</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>استخدام رموز مسح لوحة المفاتيح في الماكرو</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>معايرة محاكاة عجلة القيادة</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>السماح بتشغيل وظيفة الفأرة وإيقافها عبر PS + نقر لوحة اللمس.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>أعد التفعيل عبر PS + لوحة اللمس</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>المس مع الاستمرار للسحب، وتتأخر اللمسات المفردة قليلًا</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>الأفضل عند استخدام الجانب الأيمن كفأرة</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>يوجد إجراء بهذا الاسم بالفعل</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>أيدي التحكم</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>تحريك لأعلى</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>تحريك لأسفل</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>الجيروسكوب</value>
+  </data>
+  <data name="NoControllersConnected" xml:space="preserve">
+    <value>لا توجد أيدٍ متصلة (الأقصى {0})</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>مدقق XInput</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>البحث عن تحديثات</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>استيراد</value>
+  </data>
+  <data name="Rumble" xml:space="preserve">
+    <value>الاهتزاز</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>زر التشغيل</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>عتبة الالتفاف</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>زمن الالتفاف، ث</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>أصغر زاوية، °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>معايرة الالتفاف</value>
+  </data>
+  <data name="NewAction" xml:space="preserve">
+    <value>إجراء جديد</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>اختر ما يبدأ به ملف التعريف الجديد</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>إرسال الإضاءة والاهتزاز إلى اليد. أوقفه إذا كانت اليد لا تدعم ذلك</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>إرسال البيانات إلى اليد</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — بلا إيقاف تلقائي</value>
+  </data>
+  <data name="TouchSlide" xml:space="preserve">
+    <value>السحب</value>
+  </data>
+  <data name="TouchTap" xml:space="preserve">
+    <value>النقر باللمس</value>
+  </data>
+  <data name="AddSteamGames" xml:space="preserve">
+    <value>إضافة ألعاب Steam</value>
+  </data>
+  <data name="AutoProfPathTip" xml:space="preserve">
+    <value>مسار العملية. ^ABC — مطابقة البداية، ABC$ — النهاية، *ABC — يحتوي</value>
+  </data>
+  <data name="AutoProfTitleTip" xml:space="preserve">
+    <value>عنوان النافذة. ^ABC — مطابقة البداية، ABC$ — النهاية، *ABC — يحتوي</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>التشغيل مع Windows</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>البدء مصغّرًا</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>التصغير عند الإغلاق</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>اسم exe مخصص</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>البحث عن تحديثات عند التشغيل</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>دعم أيدي Xbox</value>
+  </data>
+</root>

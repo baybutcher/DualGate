@@ -1,0 +1,2774 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accel" xml:space="preserve">
+    <value>Acceleration</value>
+  </data>
+  <data name="AddDirectory" xml:space="preserve">
+    <value>Lägg till mapp</value>
+  </data>
+  <data name="AddPrograms" xml:space="preserve">
+    <value>Lägg till program</value>
+  </data>
+  <data name="AddSteamGames" xml:space="preserve">
+    <value>Lägg till Steam-spel</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alla</value>
+  </data>
+  <data name="AutoProfiles" xml:space="preserve">
+    <value>Autoprofiler</value>
+  </data>
+  <data name="Battery" xml:space="preserve">
+    <value>Batteri</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Bläddra</value>
+  </data>
+  <data name="BrowseOtherPrograms" xml:space="preserve">
+    <value>Välj andra program</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Sök efter uppdateringar</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Sök efter uppdateringar vid start</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Rensa</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Minimera vid stängning</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>Färg</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>Handkontroller</value>
+  </data>
+  <data name="ControlPanel" xml:space="preserve">
+    <value>Kontrollpanelen</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Ta bort</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>Duplicera</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Redigera</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Exportera</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>Gyroskop</value>
+  </data>
+  <data name="HideUnchecked" xml:space="preserve">
+    <value>Dölj omarkerade</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>Importera</value>
+  </data>
+  <data name="Log" xml:space="preserve">
+    <value>Logg</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Namn</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Ny</value>
+  </data>
+  <data name="NewAction" xml:space="preserve">
+    <value>Ny åtgärd</value>
+  </data>
+  <data name="NewProfile" xml:space="preserve">
+    <value>Ny profil</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Ingen</value>
+  </data>
+  <data name="Path" xml:space="preserve">
+    <value>Sökväg</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="ProfileFolder" xml:space="preserve">
+    <value>Profilmapp</value>
+  </data>
+  <data name="QuickCharge" xml:space="preserve">
+    <value>Snabbladdning</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Ta bort</value>
+  </data>
+  <data name="Rumble" xml:space="preserve">
+    <value>Vibration</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Starta med Windows</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Spara</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="ShowNotifications" xml:space="preserve">
+    <value>Visa aviseringar</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Starta minimerad</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>Starta</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Stoppa</value>
+  </data>
+  <data name="TouchScroll" xml:space="preserve">
+    <value>Rulla</value>
+  </data>
+  <data name="TouchSlide" xml:space="preserve">
+    <value>Dra</value>
+  </data>
+  <data name="TouchTap" xml:space="preserve">
+    <value>Tryck</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Utlösare</value>
+  </data>
+  <data name="WarningsOnly" xml:space="preserve">
+    <value>Endast varningar</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — stoppa inte automatiskt</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>Fönstertitel</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Flytta upp</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Flytta ner</value>
+  </data>
+  <data name="AutoProfPathTip" xml:space="preserve">
+    <value>Processens sökväg. ^ABC — matchar i början, ABC$ — i slutet, *ABC — innehåller</value>
+  </data>
+  <data name="AutoProfTitleTip" xml:space="preserve">
+    <value>Fönstertitel. ^ABC — matchar i början, ABC$ — i slutet, *ABC — innehåller</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Skicka data till handkontrollen</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Skicka ljus och vibration till handkontrollen. Stäng av om den inte stöder det</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Verkställ</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Eget exe-namn</value>
+  </data>
+  <data name="CustomExeNameInfo" xml:space="preserve">
+    <value>Vissa spel ignorerar inmatning från DS4 om de upptäcker att DS4Windows.exe eller InputMapper.exe körs. Det går att komma runt genom att byta namn på DualGate.exe. Anger du ett eget namn här uppdaterar DS4Updater även kopian med det namnet. Utelämna filändelsen.
+
+Exempel: whyme_DualGate</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>XInput-kontroll</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Beskrivning</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Välj vad den nya profilen utgår från</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>Ändringslogg</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profiler</value>
+  </data>
+  <data name="NoControllersConnected" xml:space="preserve">
+    <value>Inga anslutna handkontroller (max {0})</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Tröskel för vridning</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Vridtid, s</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Minsta vinkel, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Kalibrering av vridning</value>
+  </data>
+  <data name="HidHide" xml:space="preserve">
+    <value>HidHide</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>HidHide konfigurationsklient</value>
+  </data>
+  <data name="RenameProfile" xml:space="preserve">
+    <value>Döp om</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>Emulerad handkontroll</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>Ändringar träder i kraft vid ny enhetsanslutning</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>Fuzz specificerar det minsta antalet enheter som den analoga spaken flyttar, i aktiv zon, innan utgången registreras som ändrad i mapparen. Denna inställning kan vara användbar för slitna spakar som inte kan bibehålla en konstant position. Värdet uttrycks i råspakenheter.</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>Genomför alltid inställningen för maxeffekt. Användbar för 100 % Max Output och begränsar värdet till ett cirkulärt outputvärde</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>I vissa situationer kan det vara användbart att begränsa det maximala värdet som matas ut av den analoga utgångsspaken. Max Output tillåter strypning av det slutliga utgångsvärdet för den analoga spaken.</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>En anti-dödzon fungerar som en offset för användning med en axel för att beteckna det lägsta utgångsvärdet som genereras efter att en axel har lämnat sin tilldelade dödzon. Detta är främst tänkt att hjälpa till med att kartlägga en axel till det tilldelade dödzonsvärdet som används för en axel i ett videospel. Till exempel är den typiska tilldelade dödzonen för XInput LS i ett videospel runt 8000 (25%). Utan någon anti-dödzon tilldelad skulle en axel behöva flytta förbi den tilldelade dödzonen i DualGate tillsammans med spelets tilldelade dödzon.</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>Minsta beräknade uteffekt innan en mushändelse skickas till systemet</value>
+  </data>
+  <data name="TouchpadRotationTooltip" xml:space="preserve">
+    <value>Justerar en pekplattas svepning med en given rotationsvinkel. Användbart när en vanlig pekplatta inte är en rak linje över. Värden tillåter intervall från -180 till 180. Standard är 0.</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>Lägger fart på ett pekplattasvep när ett finger lyfts. Lägger till extra muspekarrörelse än vad som skulle vara möjligt med det begränsade utrymmet på pekplattan</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>Lägg till friktion till virtuell styrkula. Minskad friktion ökar den slutliga muspekarens restid</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>Tröskel där åtgärden utlöses</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>Ha yttre bindeld innan du når en tröskel. Åtgärden släpps när tröskeln har överskridits</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>Åtgärd som ska utföras när pinnrörelse når förbi en tröskel. Användbar för att kartlägga nycklar för Walk- eller Sprint-åtgärder. Invert får handlingen att skjuta upp till tröskeln</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>Fuzz specificerar det minsta antalet enhetsenheter, i aktiv zon, som Accel måste roteras innan utgången registreras som ändrad i mapparen. Värdet uttrycks i råa Accel-enheter.</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>Rotationsinställningen är avsedd att hjälpa till att korrigera orienteringen av en analog sticka om din tumme förskjuts något när du flyttar en analog sticka. Till exempel kan din tumme vara något förskjuten från mitten när den analoga spaken förs helt norrut. Mina tummar förskjuts något åt ​​höger när jag flyttar en analog sticka helt norrut på grund av hur mina händer greppar DS4. Värdet som används anger antalet grader som används för att justera det slutliga axelutgångsvärdet. Värden tillåter intervall från -180 till 180. Standard är 0.</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>Gasreglaget på den nedre delen av pekplattans rörelse. Minskar oavsiktlig muspekarrörelse när du håller en mestadels fast position på pekplattan</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>Pollningsfrekvens för DS4 via BT</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>Inte tillgängligt med den installerade drivrutinsversionen</value>
+  </data>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Upphovspersoner och komponenter</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Genvägar</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Klick till vänster på pekplattan — vänster beröring
+Klick till höger — höger beröring
+Klick med två fingrar — multitouch
+Klick upptill — övre beröring
+PS + Options eller PS intryckt i 10 sekunder — koppla från handkontrollen (endast Bluetooth)
+Beröring av pekplattan + PS — stäng av musrörelsen (klick fungerar fortfarande)
+Klick nere till höger — högerklick
+Två fingrar upp/ner* — rulla
+Tryck och håll* — dra med vänsterknappen
+Svep med två fingrar åt vänster eller höger* — byt profil
+
+* Om det är aktiverat</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Licensierat under GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Källkod</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>App</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Inga program tillagda</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Vid start med Windows visas bara ikonen i meddelandefältet, utan fönster</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Stängknappen döljer fönstret i meddelandefältet</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Anslut en handkontroll via USB eller Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Handkontroller</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Koppla från handkontrollen</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Avsluta</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Ljusrampens färg</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Inställningarna kunde inte läsas: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Loggen är tom</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Loggen sparad: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Minimera till meddelandefältet</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Tröskel, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Öppna</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Öppna programmappen</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Högre än normal</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Hög</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Realtid</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Inga profiler hittades</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Platstyp</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Välj ett program att redigera</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Tomt</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Alla skärmar</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Uppdateringar</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Adress</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Koppla från Bluetooth vid anslutning via USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Svep med två fingrar åt vänster eller höger</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Om stöd för virtuella handkontroller</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Nej</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Senare</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>På</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Av</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Handkontroll</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Handkontrollen är nu dold via HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>HidHide-listan kunde inte ändras. Stäng dess fönster och anslut handkontrollen igen</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Drivrutiner</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Ingen drivrutin för virtuella handkontroller hittades. Installera usbip-win2 eller ViGEmBus för att låsa upp de andra flikarna.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Ingen drivrutin för virtuella handkontroller är installerad. Virtuella handkontroller fungerar inte</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Det gick inte att registrera enhetsaviseringar</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Det gick inte att registrera strömaviseringar</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Starta om DualGate för att ändringen ska gälla</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Mappen hittades inte: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Version {0} finns</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Öppna sidan med versioner</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Var ska inställningar och profiler sparas?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Inställningar hittades både bredvid programmet och i AppData. Välj vilka som ska användas.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Virtuell Xbox 360 och DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Döljer den riktiga handkontrollen för spel så att inmatningen inte dubbleras</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Virtuellt tangentbord och virtuell mus för spel som ignorerar vanlig emulering</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Installerat</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Inte installerat</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Installera</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Installera om</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Tjänsten är stoppad</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Starta den för att se handkontroller</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Platser kan ändras när tjänsten körs</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Enhetstyp</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Alternativ för handkontrollen</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Anslut en handkontroll för att ändra dess alternativ</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Var för sig</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Ihop</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Vänster</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Höger</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Flera handkontroller</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Batteriprocent</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Pulserande</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Pulserande</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Namnet innehåller ogiltiga tecken</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Namnet används redan</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Mallar</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Ny profil</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Åtgärd för {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Välj en åtgärd</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Klick på pekplattan</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Mus</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Mus</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Absolut mus</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Annan tangent</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Tryck på en tangent…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Flytta uppåt</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Flytta nedåt</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Flytta åt vänster</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Flytta åt höger</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Vänsterknapp</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Mittknapp</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Högerknapp</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>Knapp 4</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>Knapp 5</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Hjul uppåt</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Hjul nedåt</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Känslighet</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Känslighet</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Spela in</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Spela in före ”{0}”</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Stoppa inspelningen</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Tryck på tangenter, musknappar över det här fältet eller knappar på handkontrollen</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Växla mellan program</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Från fil…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Stoppa vibration</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Återställ ljusrampens färg</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Inga inspelade steg</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Redigera steg</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Ta bort steg</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Vänta, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Längd, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Vid tryck</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Vid släpp</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Håll, sekunder</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Argument</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Färg vid 0 %</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Färg vid 100 %</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Ange ett namn</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Välj minst en utlösare</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Spela in ett makro</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Välj ett befintligt program</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Välj en profil</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Välj en tangent</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Välj en knapp för att återgå</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Välj hur laddningen ska visas</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Färgerna måste skilja sig</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Inga specialåtgärder</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Ta bort ”{0}”? Den försvinner från alla profiler.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Tvinga maximal utsignal</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Invertera</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Invertera X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Invertera Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Rundhet</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Kurvpunkter</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Öppna kurvredigeraren</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Studströskel</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Vid låg batterinivå</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Blinkning</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Från laddning, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Blinkfärg</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>laddas</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Vid laddning</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Regnbåge</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Laddningsfärg</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Färg efter batteri</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Helt varv, s</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Regnbågens mättnad, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Skakkompensation</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Dubbeltryck</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Nedre högra delen som höger musknapp</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Skicka klicket till spelet</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Av vid start</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Rotation, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Lägsta tröskel</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Styrkula</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Friktion</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Stäng av inverteringen medan knappen hålls</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Läge för pekplattans knapp</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Klick</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Beröring</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Släpp</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Trycktid, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Rullningskänslighet</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Svep uppåt</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Svep nedåt</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Svep åt vänster</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Svep åt höger</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Luta uppåt</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Luta nedåt</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Luta åt vänster</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Luta åt höger</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Utgående spak</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Vänster spak</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Höger spak</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Spakens axlar</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Båda</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Vågrät</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Lodrät</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Minsta X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Minsta Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Lodrät skala, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Maximal utsignal, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Begränsa maximal utsignal</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Utjämning</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Utjämningsmetod</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€-filter</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Viktat medelvärde</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Gränsfrekvens, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Lägre är stabilare i vila, men rörelsen släpar lite</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Tar bort små skakningar från gyroskop och accelerometer</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Reaktion på snabb rörelse</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Högre minskar fördröjningen vid snabba rörelser men ger mer skakningar</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Utjämningens vikt</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Maxzon X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Maxzon Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Återgå till mitten vid släpp</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Aktiveringsknappar</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Alltid på</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Knapparna slår på gyroskopet</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Villkor</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Alla nedtryckta</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Någon nedtryckt</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Ratt</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Rattens område, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Kalibrera</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Kalibrering av gyroskop</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Lägg handkontrollen på en plan yta före kalibreringen</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Vågrät rörelse</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Vridning</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Sidolutning</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Dödzon X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Dödzon Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Fördröjning, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Skydd mot dubbeltryck, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Vibrationsstyrka, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>DualSense vibrationseffekt</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Välj knapp genom att trycka på den på handkontrollen</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Musförskjutning, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Musens lodräta skala, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/s, förskjutning {1:0.##} px/s</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Tid utan aktivitet, minuter</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Starta inte</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Inte angivet</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Anslut handkontrollen och öppna redigeraren från dess kort på fliken Handkontroller</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Rör spaken och släpp den. Tryck på Spara när den stannat: appen minns avståndet från mitten och drar av det.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Uppmätt drift: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Profilens nuvarande knappar och inställningar ersätts</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Inverterad</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Rotera 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Rotera -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Styrkors</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Åtgärdsknappar</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Piltangenter</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} upp</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} ner</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} vänster</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} höger</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Höger {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Pil</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Handkontrollens knappar</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Klicka på en del för att tilldela en åtgärd. Högerklicka för färdiga uppsättningar</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Tilldelningar</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Dubbelklicka för att ändra</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Tilldela…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: allt på en gång</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Stäng redigeraren utan att spara?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Gyroskop</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Accelerometer</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Kalibrerar gyroskopet…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Handkontrollen är inte ansluten eller tjänsten är stoppad</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Tom profil</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Pekplatta vänster</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Pekplatta höger</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Pekplatta, två fingrar</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Pekplatta, övre delen</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Beröring börjar</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Beröring slutar</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} i botten</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>Tryck på {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: yttre ring</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Finger på pekplattan</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Två fingrar på pekplattan</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Tangentbord</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Musrörelse</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Vänta {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Åtgärd</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Specialåtgärd</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Program" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Tangent</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Inaktiverad</value>
+  </data>
+  <data name="DualSRumbleModeDisabled" xml:space="preserve">
+    <value>Inaktiverad</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Bara ett steg</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Lätt avtryckare</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Lätt avtryckare</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Skott från höften</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Skott från höften, ett steg</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Fullt tryck</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Fördröjning {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Endast för DualShock 3 som saknar fullt gyroskop. Byter den virtuella handkontrollen till DualShock 4 och startar om tjänsten när du sparar</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Profilnamn</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Specialåtgärder</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Lätt</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Skapa</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Skapa</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Skapa</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>{0} kunde inte sparas</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Maximal</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Stoppa vibrationen efter, sekunder</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Mus som styrs med knappar och spakar</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Ljusstyrka</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Permanent: den virtuella handkontrollen finns kvar när profilen byts eller handkontrollen kopplas från. Dynamisk: den tas bort.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Spelarnummer (1–4) som spel ser på en virtuell Xbox 360. DualShock 4 har inget</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Test av handkontroll</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Spelkontroll</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Spelkontroll</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Drift</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Fördröjningen är högre än vanligt</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Tryck på knappar och rör spakarna</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Nedtryckt: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Så ser systemet den</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Alla handkontroller i Windows. En som är dold i HidHide syns bara för program som tillåts där.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Inga handkontroller i systemet</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Uppdatera</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Dold</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Synlig för spel</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Okänt: HidHide är upptaget</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Lägg handkontrollen på en plan yta och rör inte spakarna. Testet registrerar deras viloläge i 10 sekunder.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Starta drifttest</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Gör om testet</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Mäter… {0} s kvar. Rör inte spakarna.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Genomsnittlig drift</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Största drift</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Skakning</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Längst bort</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Ingen drift</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Spaken går tillbaka till mitten.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Liten drift</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Det är vanligt. En dödzon på några procent döljer det.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Märkbar drift</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Figuren kan röra sig av sig själv. Öka dödzonen i profilen eller kalibrera spaken.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Stark drift</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Spaken är långt från mitten. Den behöver troligen rengöras eller bytas.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Spaken rörde sig</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Resultatet är inte exakt. Gör om testet utan att röra spakarna.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Vänster motor</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Stark, långsam vibration</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Känn på vänster grepp: den här motorn skakar långsamt och djupt.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Höger motor</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Svag, snabb vibration</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Känn på höger grepp: den här motorn surrar fint och snabbt.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Klicka på en motor för att känna den för sig, eller tryck på avtryckaren som visas på den.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Fungerar</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Svag</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Skramlar</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Fungerar inte</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Båda motorerna fungerar.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Klart. Resultatet visas på motorernas kort.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Starta kontrollen</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Motor {0} av {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Vibrerar nu</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Vad kände du?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Upprepa</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Tydlig vibration</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Knappt märkbar</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Skrammel eller skrapande</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Ingenting</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Du kan svara med handkontrollens knappar.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Tillbaka</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Tillbaka</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Läge</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Läge</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Byt läge</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Konstant</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Jämn vibration med vald styrka.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Pulser</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Korta stötar efter varandra.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Hjärtslag</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Två korta slag och en paus.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Ökande</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Ökar från noll till vald styrka: visar när motorn börjar snurra eller skramla.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Vänster och höger</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Motorerna turas om.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Smäll</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>En hård smäll som snabbt klingar av.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Slå på vibration</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Stäng av vibration</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Reglagen kan flyttas medan det vibrerar. Det slutar av sig självt efter 30 sekunder. L2 och R2 styr varsin motor: ju hårdare du trycker, desto starkare.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Lätt vibration</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Medelstark vibration</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Stark vibration</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Täckt yta</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Fingrar (nu / max)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Klick</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Räta upp</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Räkna nuvarande riktning som rakt fram</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Luta och vrid handkontrollen: modellen ska följa dina rörelser.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Handkontrollen ligger stilla. Gyroskopet visar {0:0.0} °/s, det är normalt.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Handkontrollen ligger stilla men gyroskopet visar {0:0.0} °/s. Kalibrera det.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Handkontrollen skickar inga rörelsedata.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Lägg ifrån dig handkontrollen några sekunder: gyroskopet kalibrerar sig självt.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Lutning</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Vridning</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Rullning</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Vänster-höger (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Upp-ner (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Fram-bak (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Totalt</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Handkontroll som visas</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Virtuell DualSense / Edge med flera. Datorn måste startas om</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Avinstallera</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Avinstallerar…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Avinstallera {0}? Dess egen avinstallerare öppnas. Windows kan behöva startas om efteråt.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows har ingen avinstallerare för {0}: posten kan ha försvunnit vid en systemuppdatering. Tryck på ”Installera om” och sedan ”Avinstallera”.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Automatiskt: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Drivrutin för virtuell handkontroll</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Drivrutin för virtuell Xbox 360 och DS4. Används: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Mikrofon</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Vänster paddel</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Höger paddel</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Kräver drivrutinen usbip-win2. Utan den används Xbox 360 eller DualShock 4 i stället</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Haptik</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Adaptiva avtryckare</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Bara DualSense och DualSense Edge har adaptiva avtryckare. På andra handkontroller gör inställningarna ingenting</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Spel skickar avtryckareffekter bara till DualSense. Välj en virtuell DualSense i profilen för att ta emot dem. Profilens effekter fungerar med vilken virtuell handkontroll som helst</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Effekter från spelet</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Spel skickar dem när profilen använder en virtuell DualSense</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>När både spelet och profilen anger en effekt</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Spelet går före</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Profilen går före</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Avtryckarna skakar med spelets vibration</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Bara R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Bara L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Avtryckaren skakar tillsammans med greppen med den starkare motorns styrka. Under tiden ersätter det dess egen effekt</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Båda avtryckarna</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Färdig effekt</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Inte vald</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Vanligt vapen</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Mjukt motstånd</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Hårt motstånd</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Pistol</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Gevär</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Kulspruta</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Kulspruta</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Vägyta</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Effekt</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Ingen effekt</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Ingen effekt</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Motstånd</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Motstånd</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Vapen</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Vapen</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Ökande</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Båge</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Båge</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Hämtad från spelet</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Styrka, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Början</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Slut</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Starta test</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Stoppa test</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Handkontrollens avtryckare får effekterna i tabellen även om profilen inte används. Knappar och avtryckare gör inget annat under tiden</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Styrka (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Slutstyrka (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Rekylstyrka (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Frekvens, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Framkalla effekten i spelet och tryck sedan på knappen</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Hämta spelets senaste effekt</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Spelet har inte skickat några effekter än. Profilen måste använda en virtuell DualSense</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>HD-vibration via ljud</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Spel skickar den som ljud. DualSense spelar upp det direkt, andra handkontroller använder sina vanliga motorer</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Mjukare vanlig vibration</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense spelar två toner i stället för att härma motorer</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Styrka för mjuk vibration, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Vibration från ljud</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Handkontrollen vibrerar med basen: explosioner, motorer, musik. Fungerar med alla handkontroller</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Ljudkälla</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Alla program</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Aktivt fönster</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Fönster i helskärm</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Mindre ger enskilda slag, mer ger ett jämnt muller</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>När spelet självt vibrerar</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Var tyst</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Lägg till</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Ersätt</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Jämnt brum</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Bas</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Förstärkning av slag, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Allt ljud</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Bara slag</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Frekvenser upp till, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Mjukhet, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Tystnadströskel, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Från spelet</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Från ljud</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Motorer</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Välj en virtuell DualSense i profilen för att se spelets effekter</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Galopp</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Vibration</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Annan effekt</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Inte angiven</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Angiven av spelet</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Angiven av profilen</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Följer spelets vibration</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Stödet slås på av sig självt första gången du ansluter en handkontroll. Stäng av det om ett annat program, till exempel Steam, sköter handkontrollen</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Avancerade inställningar</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Extra mapp med spel. Steam-bibliotek hittas utan den</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Skärmen som markören rör sig på. Gäller bara om pekplattan i profilen är i absolut musläge eller om åtgärden är tilldelad en spak eller knapp</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>primär</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC är ett nätverksprotokoll för musik- och scenprogram. Det låter ett annat program trycka på handkontrollens knappar och ta emot dess inmatning</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Skickar gyroskop och knappar till program med stöd för DSU (Cemuhook): emulatorerna Cemu, Dolphin och Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX-moddar för spel</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>Moddar för appen DSX styr avtryckare och ljus. Avtryckarna kräver DualSense, färgen ändras även på DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Ta emot kommandon från moddar</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Samma som i modden, oftast 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Av</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Redo på 127.0.0.1, port {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Port {0} används av ett annat program, till exempel DSX eller en annan version av DS4Windows. Stäng det eller välj ett annat nummer</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Angiven av modden</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Handkontrollen startar alltid med vald profil, även om den ansluts som nummer två eller efter en annan</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Dölj handkontrollen</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Spel ser bara den virtuella handkontrollen, så inmatningen dubbleras inte</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Emulerad handkontroll</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Handkontrollen som spel ser. Sparas i profilen</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Ingen emulering</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Eget ljus</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>En färg bara för den här handkontrollen i stället för profilens</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Redigera profil</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Röd</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Grön</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Blå</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Färdiga färger</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Välj program som behöver en egen profil</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Lägg till</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Inga nya program hittades</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows tillät inte att mapparna lästes, programmen i dem hoppades över:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Dölj</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Lägg till program som är fästa på Start</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Tryck på knapparna på handkontrollen…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Anslut en handkontroll och starta tjänsten först.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Knappar som återställer föregående profil</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Knappar som släpper tangenten</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Profilen är aktiv bara medan knapparna hålls ned</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>För ratten i avsnittet Gyroskop: mitten, 90° vänster och höger</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Lägg handkontrollen på en plan yta: driften mäts på nytt</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Inte inspelat</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>För spel som ignorerar vanliga tangenttryckningar</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Makrot startar när utlösarknapparna släpps</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Makron med samma knappar körs efter varandra, inte samtidigt</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Tangenter som makrot lämnar nedtryckta förblir nedtryckta efteråt</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Så länge utlösarknapparna hålls ned börjar makrot om</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Redigera</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Kör makro</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Stoppa makro</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Byt till rätt fönster: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Koppla</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Spakar</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Avtryckare</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Sök</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Hämta</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Styrka längs avtryckarens väg</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: vänster / höger</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: fram / bak</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Använd</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Kurvtyp</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Invertera yttre ringen</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Musacceleration vid snabb rörelse</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Inbromsningstid, s</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Vågrätt</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Lodrätt</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Båda axlarna</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Vilken rörelse av handkontrollen som gör det</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Av: knapparna pausar det</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Slå på med ett tryck</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Tryck igen för att stänga av. Knappen behöver inte hållas ned</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>När handkontrollen lutas vrids ratten. Välj vilken axel den skickas till</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Kalibrering av ratt</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Långsamma rörelser som ignoreras</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Mjukar upp små rörelser så att skakiga händer inte stör</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Hastighet där spaken börjar röra sig</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Hastighet där den är fullt utslagen</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Minsta utslag för att ta sig förbi spelets dödzon</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Långsammare rörelser räknas inte som svep</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Om en DualShock 4 eller DualSense emuleras</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Ett kort tryck klickar med vänster musknapp</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Spaken går inte tillbaka direkt när fingret lyfts</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Vilken del av pekplattan som motsvarar hela skärmen</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Oförändrat</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Färgerna växlar i ett varv</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Hjälper när en sliten knapp trycker två gånger</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Gäller efter att du sparat</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Starta ett program</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Tillsammans med den här profilen</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSense-vibration</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Vilken handkontroll spel ser. Gäller efter att du sparat</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Ställs in i själva handkontrollen</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Färgen ändras mjukt när batteriet laddas ur. Med regnbåge bleknar färgerna</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Ändrar profilen och gäller direkt</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Motortest</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Till nästa tryck eller tills tiden nedan gått. Kräver en handkontroll</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Stark</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Svag</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Den virtuella handkontrollens avtryckare</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Utan modifieringsknapp</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — nu {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Pekaren rör sig medan knappen eller spaken hålls</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Plats på skärmen</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>Pekaren följer spakens läge</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Vibration medan knappen är nedtryckt</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Stark motor, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Svag motor, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Prova</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Kräver en ansluten handkontroll</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Vibrera</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Annan färg medan knappen är nedtryckt</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Blinkning</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — fast sken</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Ljusrampsmakro</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Ett tryck spelar upp de inspelade färgerna en efter en</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Ändra musens känslighet</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>För pekaren som styrs med knappar och spakar, medan den här knappen hålls</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Ändra</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Du redigerar den vanliga åtgärden. Välj en modifieringsknapp för att lägga till en andra: medan den hålls gäller den andra åtgärden i stället.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>Du redigerar åtgärden för {0}. Ta bort den med ”Standard” och sedan ”Spara”.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Lägg till färg</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Använd även den allmänna vibrationsstyrkan</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>Exakt</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Äldre</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Bäst att lämna av: den allmänna styrkan och DualSense egen reglering läggs ihop</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Exakt: närmare DualShock 4 och Xbox 360, rekommenderas. Äldre: för gammal firmware</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>Acceptera</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>Svart</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>Färgad</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>Koppla från Bluetooth vid stopp</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>Dynamisk</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>Blinka med ljusrampen vid hög fördröjning</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Ikon</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>Minimera till aktivitetsfältet</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>Minimera till aktivitetsfältet i stället för meddelandefältet</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Virtuella platser</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Permanent</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Anslut</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>Återgå till standardprofilen för okända program</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>Visa felsökningsmeddelanden för autoprofiler</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>Byt profil med svep på pekplattan</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>Stäng av DualGate tillfälligt</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Koppla från</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>Vit</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>Appens tema</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>Kontrollera var</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>Extern OSC-styrning och övervakning</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>Slå på styrservern</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>Tolka övervakningsmeddelanden</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>Slå på övervakningstjänsten</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>Stöd för DS4-handkontroller</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>Stöd för DualSense-handkontroller</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>Stöd för JoyCon-handkontroller</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Stöd för Switch Pro-handkontroller</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Kopia</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>Ändrar några flaggor för DS4-handkontroller som inte är från Sony. Kan rätta vibration och ljus på vissa kopior</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Mörkt</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>Dagar</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>Enhetsalternativ</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>Utförlig logg</value>
+  </data>
+  <data name="EnableVerboseLogTip" xml:space="preserve">
+    <value>Visa extra meddelanden när en handkontroll ansluts</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>Timmar</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>Använd en annan Steam-mapp</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>Verktyg</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Kör som</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>Aktivitet</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>Återupptagning efter viloläge</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>Stöd för DS3-handkontroller</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Visa profilbyte via</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>Logg + avisering</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>Avisering</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Ljust</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Bara analog</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Bara knappar</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analog + knappar</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Dödzon</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Maxzon</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Motdödzon</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Per axel</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Kontroller</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Kubisk</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Dödzonens form</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Avtagande kubisk</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Avtagande kvadratisk</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Ökad precision</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Linjär</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Maximal utsignal</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Utsignalens kurva</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Utsignalens läge</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Kvadratisk</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Radiell</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Fyrkantig spak</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Lodrät skala</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Studsskydd för spak</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Studsskyddets tid</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Pekplatta</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Fungerar bara med ViGEmBus 1.17.333.0 eller senare</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Absolut mus</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Alternativ för absolut mus</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Inre radie</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Spela in ett makro</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Välj modifieringsknapp</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Tänd Home-lampan</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Parets gyroskop från</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Ihopkopplingsläge</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Läge för Mute-lampan</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Läge för spelarlampan</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Svep i riktningar</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Tillåt att pekplattan slås av och på</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Extra</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>I botten</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Brusfilter</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Kontroller (accelerometer)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Stark</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Höjd</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Fördröjning för skott från höften</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Koppla från vid inaktivitet</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Språk</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Ljusramp</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Koppla profilen till handkontrollen</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Skärm för absolut mus</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Slå på servern</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Längsta väg</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Minsta multiplikator</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Kortaste väg</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Musacceleration</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Spak som mus</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Musens känslighet</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Multiplikator</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Övrigt</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Åtgärd för yttre ringen</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Tröskel för yttre ringen</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Direkt</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Lägg till vibration</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Ändra ljusrampens färg</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>Musknapp 5</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>Musknapp 4</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Infoga väntan</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Läs in förval</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Spela en gång</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Spela in fördröjningar</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Upprepa medan den hålls</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Spara förval</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Använd tangentbord/mus + handkontroll 1 för att spela in</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Rotation</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Skanningskod</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Vald profil</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Med modifieringsknapp</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Återgå till mitten</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Testa stark motor</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Testa svag motor</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Växla</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Avtryckare i två steg</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>UDP-server</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Inte tilldelad</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Använd utjämning</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Bredd</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>X-mitt</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Y-mitt</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Nuvarande</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Ingång nr</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput nr</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Utgående handkontroll</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Önskad</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Programmapp</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Bluetooth-inställningar</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Kontrollera batteriet</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Koppla från Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Dubbeltryck</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Håll</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Behåll tangenternas läge</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Starta ett program</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Läs in en profil</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Makro inspelat</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Knapp med flera åtgärder</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>tryck på återgångsknappen</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Tryck på/växla tangent</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>släpp av återgångsknappen</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Upprepa medan den hålls</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Kör när utlösaren släpps</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Välj en åtgärd-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Kalibrera gyroskopratten</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Kör i tur och ordning</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Ett tryck</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Återgå när utlösaren släpps</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Stäng av tangenten med</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>ljusrampen</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>avisering</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Egen</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Stöd för virtuella handkontroller</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Avancerat stöd</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[EXPERIMENTELLT] Simulera DS3-gyroskop</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Kalibrering av spak</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>X-axelns förskjutning</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Y-axelns förskjutning</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Kalibrera om spaken automatiskt</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Processprioritet</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Realtidsprioritet kräver att appen körs som administratör.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Avisera när profilen byts</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Kalibrera gyroskopet</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Avbryt pågående makro</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Om det här makrot ska stoppa det som körs just nu</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Exportera åtgärder</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Byt plats på motorerna</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Alla anslutna handkontroller kopplas från. Fortsätta?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Bekräfta...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Laddar ner *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Installerar...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Inte tilldelad</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Återställ</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>*Profile name* kan inte återställas.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Ta bort profilen?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Använd tangentbordets skanningskoder i makrot</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Kalibrering av rattemulering</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Tillåt att musfunktionen slås av och på med PS + klick på pekplattan.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Slå på igen med PS + pekplatta</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Tryck och håll för att dra, enkla tryck får en liten fördröjning</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Bäst när höger sida används som mus</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Det finns redan en åtgärd med det namnet</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Stöd för Xbox-handkontroller</value>
+  </data>
+</root>

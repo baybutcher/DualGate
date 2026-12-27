@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            // F5: собрать Debug и запустить с отладчиком. Работает с настоящими профилями из %APPDATA%\DualGate.
+            "name": "DualGate (WinUI)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "Сборка Debug",
+            "program": "${workspaceFolder}/DualGate.UI/bin/x64/Debug/net8.0-windows10.0.19041.0/win-x64/DualGate.exe",
+            "cwd": "${workspaceFolder}/DualGate.UI/bin/x64/Debug/net8.0-windows10.0.19041.0/win-x64",
+            "console": "internalConsole"
+        }
+    ]
+}

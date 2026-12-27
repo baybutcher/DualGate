@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="DualGate.Pages.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:c="using:DualGate.Controls"
+    xmlns:s="using:DualGate.Services">
+
+    <Page.Resources>
+        <Style TargetType="ToggleSwitch" BasedOn="{StaticResource CardToggleStyle}" />
+        <Style TargetType="c:SteadyComboBox" BasedOn="{StaticResource DefaultComboBoxStyle}">
+            <Setter Property="MinWidth" Value="180" />
+        </Style>
+        <Style x:Key="NumberStyle" TargetType="NumberBox">
+            <Setter Property="SpinButtonPlacementMode" Value="Hidden" />
+            <Setter Property="Width" Value="120" />
+        </Style>
+    </Page.Resources>
+
+    <!-- Без привязки прокрутки: она держала на месте кнопки утилит, и разделы над ними раскрывались вверх -->
+    <ScrollViewer VerticalAnchorRatio="NaN">
+        <Grid>
+            <StackPanel MaxWidth="1040" Padding="20" Spacing="4">
+                <TextBlock Text="{s:Loc Key=Settings}" Style="{StaticResource PageTitleStyle}" />
+
+                <!-- Приложение -->
+                <TextBlock Text="{s:Loc Key=Ui.AppSection}" Style="{StaticResource SectionStyle}" Margin="0,0,0,4" />
+                <c:SettingCard Glyph="&#xF2B7;" Header="{s:Loc Key=LangPackControl.UseLangPack}">
+                    <c:SteadyComboBox x:Name="LanguageBox" SelectionChanged="OnLanguageChanged" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE790;" Header="{s:Loc Key=AppTheme}">
+                    <c:SteadyComboBox SelectedIndex="{x:Bind S.ThemeIndex, Mode=TwoWay}">
+                        <ComboBoxItem Content="{s:Loc Key=Default}" />
+                        <ComboBoxItem Content="{s:Loc Key=Light}" />
+                        <ComboBoxItem Content="{s:Loc Key=Dark}" />
+                    </c:SteadyComboBox>
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE75B;" Header="{s:Loc Key=IconChoice}">
+                    <c:SteadyComboBox SelectedIndex="{x:Bind S.IconIndex, Mode=TwoWay}">
+                        <ComboBoxItem Content="{s:Loc Key=Default}" />
+                        <ComboBoxItem Content="{s:Loc Key=Colored}" />
+                        <ComboBoxItem Content="{s:Loc Key=White}" />
+                        <ComboBoxItem Content="{s:Loc Key=Black}" />
+                        <ComboBoxItem Content="{s:Loc Key=Battery}" />
+                    </c:SteadyComboBox>
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE7E8;" Header="{s:Loc Key=RunAtStartup}">
+                    <ToggleSwitch IsOn="{x:Bind S.RunAtStartup, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE7EF;" Header="{s:Loc Key=RunAs}" Visibility="{x:Bind S.RunAtStartup, Mode=OneWay}">
+                    <c:SteadyComboBox SelectedIndex="{x:Bind S.RunAsIndex, Mode=TwoWay}" IsEnabled="{x:Bind S.CanWriteTask}">
+                        <ComboBoxItem Content="{s:Loc Key=Program}" />
+                        <ComboBoxItem Content="{s:Loc Key=Task}" />
+                    </c:SteadyComboBox>
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE921;" Header="{s:Loc Key=StartMinimized}" Description="{s:Loc Key=Ui.StartMinimizedTip}" Visibility="{x:Bind S.RunAtStartup, Mode=OneWay}">
+                    <ToggleSwitch IsOn="{x:Bind S.StartMinimized, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE90E;" Header="{s:Loc Key=MinimizeToTaskbar}" Description="{s:Loc Key=MinimizeToTaskbarTip}">
+                    <ToggleSwitch IsOn="{x:Bind S.MinimizeToTaskbar, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE8BB;" Header="{s:Loc Key=CloseMinimizes}" Description="{s:Loc Key=Ui.CloseMinimizesTip}">
+                    <ToggleSwitch IsOn="{x:Bind S.CloseMinimizes, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xEA8F;" Header="{s:Loc Key=ShowNotifications}">
+                    <c:SteadyComboBox SelectedIndex="{x:Bind S.NotificationsIndex, Mode=TwoWay}">
+                        <ComboBoxItem Content="{s:Loc Key=None}" />
+                        <ComboBoxItem Content="{s:Loc Key=WarningsOnly}" />
+                        <ComboBoxItem Content="{s:Loc Key=All}" />
+                    </c:SteadyComboBox>
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE77B;" Header="{s:Loc Key=ProfileSwitchNotification}" Visibility="{x:Bind S.NotifyAll, Mode=OneWay}">
+                    <ToggleSwitch IsOn="{x:Bind S.ProfileChangedNotification, Mode=TwoWay}" />
+                </c:SettingCard>
+
+                <!-- Контроллеры -->
+                <TextBlock Text="{s:Loc Key=Ui.ControllersSection}" Style="{StaticResource SectionStyle}" />
+                <c:SettingCard Glyph="&#xEFA5;" Header="{s:Loc Key=SwipeTouchpadToSwitchProfiles}" Description="{s:Loc Key=Ui.SwipeTip}">
+                    <ToggleSwitch IsOn="{x:Bind S.SwipeProfiles, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE702;" Header="{s:Loc Key=DisconnectFromBtWhenStopping}">
+                    <ToggleSwitch IsOn="{x:Bind S.DisconnectBTAtStop, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE945;" Header="{s:Loc Key=QuickCharge}" Description="{s:Loc Key=Ui.QuickChargeTip}">
+                    <ToggleSwitch IsOn="{x:Bind S.QuickCharge, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE781;" Header="{s:Loc Key=FlashLightbarAtHighLatency}">
+                    <ToggleSwitch IsOn="{x:Bind S.FlashWhenLate, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SettingCard Glyph="&#xE916;" Header="{s:Loc Key=Ui.Milliseconds}" Visibility="{x:Bind S.FlashWhenLate, Mode=OneWay}">
+                    <c:SliderField Editable="False" Minimum="10" Maximum="1000" Step="10" Value="{x:Bind S.FlashWhenLateAt, Mode=TwoWay}" />
+                </c:SettingCard>
+                <c:SmoothExpander HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" MinHeight="64" Header="{s:Loc Key=DeviceOptions}">
+                    <StackPanel Spacing="4">
+                        <TextBlock Text="{s:Loc Key=Ui.SupportTip}" Style="{StaticResource SecondaryTextStyle}" TextWrapping="Wrap" Margin="0,0,0,4" />
+                        <c:SettingCard Header="{s:Loc Key=ControllerSupportDS4}"><ToggleSwitch IsOn="{x:Bind S.SupportDS4, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=ControllerSupportDualSense}"><ToggleSwitch IsOn="{x:Bind S.SupportDualSense, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=ControllerSupportSwitchPro}"><ToggleSwitch IsOn="{x:Bind S.SupportSwitchPro, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=ControllerSupportJoyCon}"><ToggleSwitch IsOn="{x:Bind S.SupportJoyCon, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=ControllerSupportDS3}"><ToggleSwitch IsOn="{x:Bind S.SupportDS3, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=Ui.SupportXbox}"><ToggleSwitch IsOn="{x:Bind S.SupportXbox, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=ControllerSupportMoonlight}"><ToggleSwitch IsOn="{x:Bind S.SupportVirtual, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=AdvancedSupport}" Visibility="{x:Bind S.SupportVirtual, Mode=OneWay}"><ToggleSwitch IsOn="{x:Bind S.SupportVirtualAdvanced, Mode=TwoWay}" /></c:SettingCard>
+                        <c:SettingCard Header="{s:Loc Key=EnableVerboseLog}" Description="{s:Loc Key=EnableVerboseLogTip}"><ToggleSwitch IsOn="{x:Bind S.VerboseLog, Mode=TwoWay}" /></c:SettingCard>
+                        <Grid ColumnDefinitions="*,Auto" Margin="0,4,0,0">
+                            <Button Grid.Column="1" Content="{s:Loc Key=Ui.PerControllerOptions}" Click="OnDeviceOptionsClick" />
+                            <HyperlinkButton Content="{s:Loc Key=Ui.VirtualLink}" NavigateUri="https://github.com/baybutcher/DualGate/blob/main/docs/moonlight_support.md" />
+                        </Grid>
+                    </StackPanel>
+                </c:SmoothExpander>
+
+                <!-- Расширенные настройки -->
+                <c:SmoothExpander HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" MinHeight="64" Margin="0,20,0,0" Header="{s:Loc Key=Ui.Advanced}">
+                    <StackPanel Spacing="4">
+                        <c:SettingCard Glyph="&#xE7FC;" Header="{s:Loc Key=UseCustomSteamFolder}" Description="{s:Loc Key=Ui.SteamFolderTip}">
+                            <StackPanel Orientation="Horizontal" Spacing="12">
+                                <TextBox VerticalAlignment="Center" Text="{x:Bind S.CustomSteamFolder, Mode=TwoWay}" Width="260" Visibility="{x:Bind S.UseCustomSteamFolder, Mode=OneWay}" AutomationProperties.Name="{s:Loc Key=UseCustomSteamFolder}" />
+                                <ToggleSwitch IsOn="{x:Bind S.UseCustomSteamFolder, Mode=TwoWay}" AutomationProperties.Name="{s:Loc Key=UseCustomSteamFolder}" />
+                            </StackPanel>
+                        </c:SettingCard>
+                        <c:SettingCard Glyph="&#xE8AC;" Header="{s:Loc Key=CustomExeName}">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBox Text="{x:Bind S.FakeExeName, Mode=TwoWay}" Width="220" AutomationProperties.Name="{s:Loc Key=CustomExeName}" />
+                                <Button Style="{StaticResource IconButtonStyle}" AutomationProperties.Name="?">
+                                    <FontIcon Glyph="&#xE897;" FontSize="14" />
+                                    <Button.Flyout>
+                                        <Flyout>
+                                            <TextBlock Text="{s:Loc Key=CustomExeNameInfo}" TextWrapping="Wrap" MaxWidth="400" />
+                                        </Flyout>
+                                    </Button.Flyout>
+                                </Button>
+                            </StackPanel>
+                        </c:SettingCard>
+                        <c:SettingCard Glyph="&#xE9D9;" Header="{s:Loc Key=ProcessPriority}">
+                            <c:SteadyComboBox SelectedIndex="{x:Bind S.ProcessPriorityIndex, Mode=TwoWay}">
+                                <ComboBoxItem Content="{s:Loc Key=Ui.PriorityNormal}" />
+                                <ComboBoxItem Content="{s:Loc Key=Ui.PriorityAboveNormal}" />
+                                <ComboBoxItem Content="{s:Loc Key=Ui.PriorityHigh}" />
+                                <ComboBoxItem Content="{s:Loc Key=Ui.PriorityRealtime}" />
+                            </c:SteadyComboBox>
+                        </c:SettingCard>
+                        <c:SettingCard Glyph="&#xE7F4;" Header="{s:Loc Key=MainWin.AbsDisplayMonitor}" Description="{s:Loc Key=Ui.AbsMonitorTip}">
+                            <c:SteadyComboBox x:Name="MonitorBox" MaxWidth="320" />
+                        </c:SettingCard>
+                        <!-- Адрес и порт сервер берёт при включении, поэтому у работающего они закрыты -->
+                        <c:SmoothExpander HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" MinHeight="64" Header="{s:Loc Key=OscServerHeading}">
+                            <StackPanel Spacing="4">
+                                <TextBlock Text="{s:Loc Key=Ui.OscTip}" Style="{StaticResource SecondaryTextStyle}" TextWrapping="Wrap" Margin="0,0,0,4" />
+                                <Grid ColumnDefinitions="*,*" ColumnSpacing="4">
+                                    <c:SettingCard Header="{s:Loc Key=EnableOscServer}"><ToggleSwitch IsOn="{x:Bind S.UseOscServer, Mode=TwoWay}" /></c:SettingCard>
+                                    <c:SettingCard Grid.Column="1" Header="{s:Loc Key=Port}"><c:DigitsBox Style="{StaticResource NumberStyle}" Minimum="1" Maximum="65535" IsEnabled="{x:Bind Not(S.UseOscServer), Mode=OneWay}" Value="{x:Bind S.OscServerPort, Mode=TwoWay}" /></c:SettingCard>
+                                </Grid>
+                                <c:SettingCard Header="{s:Loc Key=EnableInterpretingOscMonitoring}"><ToggleSwitch IsEnabled="{x:Bind S.UseOscServer, Mode=OneWay}" IsOn="{x:Bind S.InterpretOscMonitoring, Mode=TwoWay}" /></c:SettingCard>
+                                <c:SettingCard Header="{s:Loc Key=EnableOscSender}"><ToggleSwitch IsOn="{x:Bind S.UseOscSender, Mode=TwoWay}" /></c:SettingCard>
+                                <Grid ColumnDefinitions="*,*" ColumnSpacing="4">
+                                    <c:SettingCard Header="{s:Loc Key=Ui.Address}"><TextBox Width="180" IsEnabled="{x:Bind Not(S.UseOscSender), Mode=OneWay}" Text="{x:Bind S.OscSenderAddress, Mode=TwoWay}" /></c:SettingCard>
+                                    <c:SettingCard Grid.Column="1" Header="{s:Loc Key=Port}"><c:DigitsBox Style="{StaticResource NumberStyle}" Minimum="1" Maximum="65535" IsEnabled="{x:Bind Not(S.UseOscSender), Mode=OneWay}" Value="{x:Bind S.OscSenderPort, Mode=TwoWay}" /></c:SettingCard>
+                                </Grid>
+                            </StackPanel>
+                        </c:SmoothExpander>
+                        <c:SmoothExpander HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" MinHeight="64" Header="{s:Loc Key=UDPServer}">
+                            <StackPanel Spacing="4">
+                                <TextBlock Text="{s:Loc Key=Ui.UdpTip}" Style="{StaticResource SecondaryTextStyle}" TextWrapping="Wrap" Margin="0,0,0,4" />
+                                <c:SettingCard Header="{s:Loc Key=MainWin.EnableServer}"><ToggleSwitch IsOn="{x:Bind S.UseUdpServer, Mode=TwoWay}" /></c:SettingCard>
+                                <Grid ColumnDefinitions="*,*" ColumnSpacing="4">
+                                    <c:SettingCard Header="{s:Loc Key=Ui.Address}"><TextBox Width="180" IsEnabled="{x:Bind Not(S.UseUdpServer), Mode=OneWay}" Text="{x:Bind S.UdpAddress, Mode=TwoWay}" /></c:SettingCard>
+                                    <c:SettingCard Grid.Column="1" Header="{s:Loc Key=Port}"><c:DigitsBox Style="{StaticResource NumberStyle}" Minimum="1" Maximum="65535" IsEnabled="{x:Bind Not(S.UseUdpServer), Mode=OneWay}" Value="{x:Bind S.UdpPort, Mode=TwoWay}" /></c:SettingCard>
+                                </Grid>
+                                <c:SettingCard Header="{s:Loc Key=UseSmoothing}" Description="{s:Loc Key=Ui.UdpSmoothingTip}"><ToggleSwitch IsEnabled="{x:Bind S.UseUdpServer, Mode=OneWay}" IsOn="{x:Bind S.UdpSmoothing, Mode=TwoWay}" /></c:SettingCard>
+                                <c:SettingCard Header="{s:Loc Key=Ui.MinCutoff}" Description="{s:Loc Key=Ui.MinCutoffTip}" Visibility="{x:Bind S.UdpSmoothingActive, Mode=OneWay}"><c:SliderField Editable="False" Minimum="0.1" Maximum="5" Step="0.05" Value="{x:Bind S.UdpMinCutoff, Mode=TwoWay}" /></c:SettingCard>
+                                <c:SettingCard Header="{s:Loc Key=Ui.Beta}" Description="{s:Loc Key=Ui.BetaTip}" Visibility="{x:Bind S.UdpSmoothingActive, Mode=OneWay}"><c:SliderField Editable="False" Minimum="0" Maximum="1" Step="0.01" Value="{x:Bind S.UdpBeta, Mode=TwoWay}" /></c:SettingCard>
+                            </StackPanel>
+                        </c:SmoothExpander>
+                        <c:SmoothExpander HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" MinHeight="64" Header="{s:Loc Key=Ui.Dsx}">
+                            <StackPanel Spacing="4">
+                                <TextBlock Text="{s:Loc Key=Ui.DsxTip}" Style="{StaticResource SecondaryTextStyle}" TextWrapping="Wrap" Margin="0,0,0,4" />
+                                <c:SettingCard Header="{s:Loc Key=Ui.DsxEnable}" Description="{x:Bind S.DsxStatus, Mode=OneWay}"><ToggleSwitch IsOn="{x:Bind S.DsxMods, Mode=TwoWay}" /></c:SettingCard>
+                                <c:SettingCard Header="{s:Loc Key=Port}" Description="{s:Loc Key=Ui.DsxPortTip}"><c:DigitsBox Style="{StaticResource NumberStyle}" Minimum="1" Maximum="65535" Value="{x:Bind S.DsxPort, Mode=TwoWay}" /></c:SettingCard>
+                            </StackPanel>
+                        </c:SmoothExpander>
+                    </StackPanel>
+                </c:SmoothExpander>
+
+                <!-- Обновления -->
+                <StackPanel Spacing="4">
+                    <TextBlock Text="{s:Loc Key=Ui.UpdatesSection}" Style="{StaticResource SectionStyle}" />
+                    <c:SettingCard Glyph="&#xE895;" Header="{s:Loc Key=CheckUpdateStartup}">
+                        <ToggleSwitch IsOn="{x:Bind S.CheckUpdates, Mode=TwoWay}" />
+                    </c:SettingCard>
+                    <c:SettingCard Glyph="&#xE823;" Header="{s:Loc Key=CheckEvery}" Visibility="{x:Bind S.CheckUpdates, Mode=OneWay}">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <c:SliderField Minimum="1" Maximum="30" Value="{x:Bind S.CheckEvery, Mode=TwoWay}" AutomationProperties.Name="{s:Loc Key=CheckEvery}" />
+                            <c:SteadyComboBox MinWidth="110" SelectedIndex="{x:Bind S.CheckEveryUnit, Mode=TwoWay}" AutomationProperties.Name="{s:Loc Key=CheckEvery}">
+                                <ComboBoxItem Content="{s:Loc Key=Hours}" />
+                                <ComboBoxItem Content="{s:Loc Key=Days}" />
+                            </c:SteadyComboBox>
+                        </StackPanel>
+                    </c:SettingCard>
+                </StackPanel>
+
+                <!-- Утилиты -->
+                <TextBlock Text="{s:Loc Key=Utils}" Style="{StaticResource SectionStyle}" />
+                <Border Style="{StaticResource CardStyle}">
+                    <ItemsRepeater x:Name="Tools">
+                        <ItemsRepeater.Layout>
+                            <UniformGridLayout MinItemWidth="260" MinColumnSpacing="8" MinRowSpacing="8" ItemsStretch="Fill" />
+                        </ItemsRepeater.Layout>
+                        <ItemsRepeater.ItemTemplate>
+                            <DataTemplate x:DataType="x:String">
+                                <Button Content="{x:Bind}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Left" Click="OnToolClick" />
+                            </DataTemplate>
+                        </ItemsRepeater.ItemTemplate>
+                    </ItemsRepeater>
+                </Border>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

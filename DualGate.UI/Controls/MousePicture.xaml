@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="DualGate.Controls.MousePicture"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:s="using:DualGate.Services"
+    FlowDirection="LeftToRight">
+
+    <!-- Цвета те же, что у чёрного DualShock 4 в GamepadPicture. Выбранное — такой же контур поверх, по умолчанию прозрачный -->
+    <UserControl.Resources>
+        <LinearGradientBrush x:Key="Body" StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="#303238" /><GradientStop Offset="1" Color="#17181B" />
+        </LinearGradientBrush>
+        <LinearGradientBrush x:Key="Screen" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#2B3550" /><GradientStop Offset="1" Color="#1A1E2C" />
+        </LinearGradientBrush>
+        <SolidColorBrush x:Key="Line" Color="#71747D" />
+        <Style x:Key="Part" TargetType="Path">
+            <Setter Property="Fill" Value="#17181B" />
+            <Setter Property="Stroke" Value="{StaticResource Line}" />
+            <Setter Property="StrokeThickness" Value="1.9" />
+            <Setter Property="StrokeLineJoin" Value="Round" />
+        </Style>
+        <Style x:Key="On" TargetType="Path">
+            <Setter Property="Fill">
+                <Setter.Value><SolidColorBrush Color="{ThemeResource SystemAccentColor}" Opacity="0.6" /></Setter.Value>
+            </Setter>
+            <Setter Property="Stroke" Value="{ThemeResource AccentFillColorDefaultBrush}" />
+            <Setter Property="StrokeThickness" Value="1.9" />
+            <Setter Property="StrokeLineJoin" Value="Round" />
+            <Setter Property="Opacity" Value="0" />
+        </Style>
+        <Style x:Key="Mark" TargetType="Path">
+            <Setter Property="Stroke" Value="#C9CBD1" />
+            <Setter Property="StrokeThickness" Value="1.9" />
+            <Setter Property="StrokeLineJoin" Value="Round" />
+            <Setter Property="StrokeStartLineCap" Value="Round" />
+            <Setter Property="StrokeEndLineCap" Value="Round" />
+        </Style>
+        <Style x:Key="Caption" TargetType="TextBlock" BasedOn="{StaticResource BodyStrongTextBlockStyle}">
+            <Setter Property="TextAlignment" Value="Center" />
+        </Style>
+        <Style x:Key="Hint" TargetType="TextBlock" BasedOn="{StaticResource SecondaryTextStyle}">
+            <Setter Property="TextAlignment" Value="Center" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+    </UserControl.Resources>
+
+    <Canvas>
+        <!-- Мышь -->
+        <Path Style="{StaticResource Part}" Fill="{StaticResource Body}" Data="M190,50 C232,50 253,72 255,110 C257,150 257,180 255,215 C252,262 228,290 190,290 C152,290 128,262 125,215 C123,180 123,150 125,110 C127,72 148,50 190,50 Z" />
+        <Path Style="{StaticResource Part}" Data="M123,176 C119,176 118,179 118,183 L118.5,199 C119,204 121,206 125,206 L128.6,206 L128,176 Z" />
+        <Path x:Name="ForwardPart" Style="{StaticResource On}" Data="M123,176 C119,176 118,179 118,183 L118.5,199 C119,204 121,206 125,206 L128.6,206 L128,176 Z" />
+        <Path Style="{StaticResource Part}" Data="M124,212 C120,212 119,215 119,219 L121,234 C122,239 124,241 128,241 L131,241 L129,212 Z" />
+        <Path x:Name="BackPart" Style="{StaticResource On}" Data="M124,212 C120,212 119,215 119,219 L121,234 C122,239 124,241 128,241 L131,241 L129,212 Z" />
+        <Path Style="{StaticResource Part}" Data="M186,54 C150,55 130,74 129,110 C128,130 127.5,145 127.5,158 C147,164 167,166 186,166 Z" />
+        <Path x:Name="LeftPart" Style="{StaticResource On}" Data="M186,54 C150,55 130,74 129,110 C128,130 127.5,145 127.5,158 C147,164 167,166 186,166 Z" />
+        <Path Style="{StaticResource Part}" Data="M194,54 C230,55 250,74 251,110 C252,130 252.5,145 252.5,158 C233,164 213,166 194,166 Z" />
+        <Path x:Name="RightPart" Style="{StaticResource On}" Data="M194,54 C230,55 250,74 251,110 C252,130 252.5,145 252.5,158 C233,164 213,166 194,166 Z" />
+        <Path Style="{StaticResource Part}" Data="M190,58 A13,13 0 0 1 203,71 V149 A13,13 0 0 1 177,149 V71 A13,13 0 0 1 190,58 Z" />
+        <Path Style="{StaticResource Part}" Fill="#3A3D45" Data="M190,84 A9,9 0 0 1 199,93 V127 A9,9 0 0 1 181,127 V93 A9,9 0 0 1 190,84 Z" />
+        <Path Stroke="#17181B" StrokeThickness="1.5" Data="M183,96 H197 M182,103 H198 M182,110 H198 M182,117 H198 M183,124 H197" />
+        <Path x:Name="WheelPart" Style="{StaticResource On}" Data="M190,84 A9,9 0 0 1 199,93 V127 A9,9 0 0 1 181,127 V93 A9,9 0 0 1 190,84 Z" />
+        <Path Style="{StaticResource Mark}" Data="M182,75 L190,67 L198,75" />
+        <Path x:Name="WheelUpPart" Style="{StaticResource On}" Fill="{x:Null}" StrokeThickness="3.5" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M182,75 L190,67 L198,75" />
+        <Path Style="{StaticResource Mark}" Data="M182,145 L190,153 L198,145" />
+        <Path x:Name="WheelDownPart" Style="{StaticResource On}" Fill="{x:Null}" StrokeThickness="3.5" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M182,145 L190,153 L198,145" />
+        <Path Style="{StaticResource Part}" Data="M173,22 A17,17 0 1 1 207,22 A17,17 0 1 1 173,22 Z" />
+        <Path x:Name="MoveUp" Style="{StaticResource On}" Data="M173,22 A17,17 0 1 1 207,22 A17,17 0 1 1 173,22 Z" />
+        <Path Style="{StaticResource Mark}" Data="M183,25 L190,18 L197,25" />
+        <Path Style="{StaticResource Part}" Data="M173,318 A17,17 0 1 1 207,318 A17,17 0 1 1 173,318 Z" />
+        <Path x:Name="MoveDown" Style="{StaticResource On}" Data="M173,318 A17,17 0 1 1 207,318 A17,17 0 1 1 173,318 Z" />
+        <Path Style="{StaticResource Mark}" Data="M183,315 L190,322 L197,315" />
+        <Path Style="{StaticResource Part}" Data="M65,170 A17,17 0 1 1 99,170 A17,17 0 1 1 65,170 Z" />
+        <Path x:Name="MoveLeft" Style="{StaticResource On}" Data="M65,170 A17,17 0 1 1 99,170 A17,17 0 1 1 65,170 Z" />
+        <Path Style="{StaticResource Mark}" Data="M85,163 L78,170 L85,177" />
+        <Path Style="{StaticResource Part}" Data="M281,170 A17,17 0 1 1 315,170 A17,17 0 1 1 281,170 Z" />
+        <Path x:Name="MoveRight" Style="{StaticResource On}" Data="M281,170 A17,17 0 1 1 315,170 A17,17 0 1 1 281,170 Z" />
+        <Path Style="{StaticResource Mark}" Data="M295,163 L302,170 L295,177" />
+
+        <!-- Экран -->
+        <Path Style="{StaticResource Part}" Fill="{StaticResource Body}" Data="M562,262 H608 L614,296 H556 Z" />
+        <Path Style="{StaticResource Part}" Fill="{StaticResource Body}" Data="M531,296 H639 A5,5 0 0 1 639,306 H531 A5,5 0 0 1 531,296 Z" />
+        <Path Style="{StaticResource Part}" Fill="{StaticResource Body}" Data="M440,60 H730 A10,10 0 0 1 740,70 V252 A10,10 0 0 1 730,262 H440 A10,10 0 0 1 430,252 V70 A10,10 0 0 1 440,60 Z" />
+        <Path Fill="{StaticResource Screen}" Data="M443,70 H727 A3,3 0 0 1 730,73 V249 A3,3 0 0 1 727,252 H443 A3,3 0 0 1 440,249 V73 A3,3 0 0 1 443,70 Z" />
+        <Path Fill="#F2F3F5" Stroke="#17181B" StrokeThickness="1.5" StrokeLineJoin="Round" Data="M578,145 V171 L584,165.5 L588.5,175.5 L593,173.5 L588.7,163.8 L597,163.5 Z" />
+        <Path Style="{StaticResource Part}" Data="M568,95 A17,17 0 1 1 602,95 A17,17 0 1 1 568,95 Z" />
+        <Path x:Name="ScreenUp" Style="{StaticResource On}" Data="M568,95 A17,17 0 1 1 602,95 A17,17 0 1 1 568,95 Z" />
+        <Path Style="{StaticResource Mark}" Data="M578,98 L585,91 L592,98" />
+        <Path Style="{StaticResource Part}" Data="M568,227 A17,17 0 1 1 602,227 A17,17 0 1 1 568,227 Z" />
+        <Path x:Name="ScreenDown" Style="{StaticResource On}" Data="M568,227 A17,17 0 1 1 602,227 A17,17 0 1 1 568,227 Z" />
+        <Path Style="{StaticResource Mark}" Data="M578,224 L585,231 L592,224" />
+        <Path Style="{StaticResource Part}" Data="M448,161 A17,17 0 1 1 482,161 A17,17 0 1 1 448,161 Z" />
+        <Path x:Name="ScreenLeft" Style="{StaticResource On}" Data="M448,161 A17,17 0 1 1 482,161 A17,17 0 1 1 448,161 Z" />
+        <Path Style="{StaticResource Mark}" Data="M468,154 L461,161 L468,168" />
+        <Path Style="{StaticResource Part}" Data="M688,161 A17,17 0 1 1 722,161 A17,17 0 1 1 688,161 Z" />
+        <Path x:Name="ScreenRight" Style="{StaticResource On}" Data="M688,161 A17,17 0 1 1 722,161 A17,17 0 1 1 688,161 Z" />
+        <Path Style="{StaticResource Mark}" Data="M702,154 L709,161 L702,168" />
+
+        <TextBlock Canvas.Left="40" Canvas.Top="346" Width="300" Style="{StaticResource Caption}" Text="{s:Loc Key=Ui.MouseMove}" />
+        <TextBlock Canvas.Left="40" Canvas.Top="368" Width="300" Style="{StaticResource Hint}" Text="{s:Loc Key=Ui.MouseMoveNote}" />
+        <TextBlock Canvas.Left="435" Canvas.Top="346" Width="300" Style="{StaticResource Caption}" Text="{s:Loc Key=Ui.MousePlace}" />
+        <TextBlock Canvas.Left="435" Canvas.Top="368" Width="300" Style="{StaticResource Hint}" Text="{s:Loc Key=Ui.MousePlaceNote}" />
+    </Canvas>
+</UserControl>

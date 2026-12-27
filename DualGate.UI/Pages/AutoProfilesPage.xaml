@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="DualGate.Pages.AutoProfilesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:c="using:DualGate.Controls" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:m="using:DualGate.Models"
+    xmlns:s="using:DualGate.Services">
+
+    <Grid RowDefinitions="Auto,*" Padding="20">
+        <Grid ColumnDefinitions="*,Auto">
+            <TextBlock Text="{s:Loc Key=AutoProfiles}" Style="{StaticResource PageTitleStyle}" />
+            <StackPanel Grid.Column="1" VerticalAlignment="Top" Margin="0,-4,0,0" Orientation="Horizontal" Spacing="8">
+                <DropDownButton x:Name="AddButton" Content="{s:Loc Key=AddPrograms}">
+                    <DropDownButton.Flyout>
+                        <MenuFlyout>
+                            <MenuFlyoutItem Text="{s:Loc Key=AddSteamGames}" Click="OnAddSteam" />
+                            <MenuFlyoutItem Text="{s:Loc Key=Ui.AddPinned}" Click="OnAddStartMenu" />
+                            <MenuFlyoutItem Text="{s:Loc Key=AddDirectory}" Click="OnAddFolder" />
+                            <MenuFlyoutItem Text="{s:Loc Key=BrowseOtherPrograms}" Click="OnAddFile" />
+                        </MenuFlyout>
+                    </DropDownButton.Flyout>
+                </DropDownButton>
+                <Button x:Name="HideButton" Content="{s:Loc Key=HideUnchecked}" Click="OnHideUnchecked" />
+            </StackPanel>
+        </Grid>
+
+        <Grid Grid.Row="1" ColumnDefinitions="*,320" ColumnSpacing="16">
+            <!-- Список программ -->
+            <Grid>
+                <Border Style="{StaticResource CardStyle}" Padding="4">
+                    <Grid>
+                        <ListView x:Name="List" SelectionChanged="OnSelectionChanged" ContextRequested="OnMenu">
+                            <ListView.ItemContainerStyle>
+                                <Style TargetType="ListViewItem" BasedOn="{StaticResource DefaultListViewItemStyle}">
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                </Style>
+                            </ListView.ItemContainerStyle>
+                            <ListView.ItemTemplate>
+                                <DataTemplate x:DataType="m:AutoProfileItem">
+                                    <Grid ColumnDefinitions="24,*,Auto" ColumnSpacing="12" Padding="0,8">
+                                        <Image Source="{x:Bind Icon}" Width="24" Height="24" />
+                                        <StackPanel Grid.Column="1" Spacing="2">
+                                            <TextBlock Text="{x:Bind Name, Mode=OneWay}" TextTrimming="CharacterEllipsis" />
+                                            <TextBlock Text="{x:Bind Path, Mode=OneWay}" ToolTipService.ToolTip="{x:Bind Path, Mode=OneWay}" TextWrapping="NoWrap" Style="{StaticResource SecondaryTextStyle}" TextTrimming="CharacterEllipsis" />
+                                        </StackPanel>
+                                        <FontIcon Grid.Column="2" Glyph="&#xE73E;" FontSize="14" Visibility="{x:Bind IsSaved, Mode=OneWay}"
+                                                  ToolTipService.ToolTip="{s:Loc Key=Active}" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                        <TextBlock x:Name="EmptyText" Text="{s:Loc Key=Ui.AutoEmpty}"
+                                   Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                   HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        <ProgressRing x:Name="Searching" IsActive="False" />
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <!-- Настройки выбранной программы -->
+            <ScrollViewer Grid.Column="1" Margin="0,0,-20,0" Padding="0,0,20,0">
+                <StackPanel Spacing="12">
+                    <Border Style="{StaticResource CardStyle}">
+                        <StackPanel Spacing="12">
+                            <TextBlock x:Name="EditorTitle" Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis" />
+                            <ContentControl x:Name="Editor" IsEnabled="False" IsTabStop="False" HorizontalContentAlignment="Stretch">
+                                <StackPanel Spacing="12">
+                                    <TextBox x:Name="PathBox" Header="{s:Loc Key=Path}" ToolTipService.ToolTip="{s:Loc Key=AutoProfPathTip}" />
+                                    <TextBox x:Name="TitleBox" Header="{s:Loc Key=WindowTitle}" ToolTipService.ToolTip="{s:Loc Key=AutoProfTitleTip}" />
+                                    <ItemsControl x:Name="Slots" IsTabStop="False">
+                                        <ItemsControl.ItemsPanel>
+                                            <ItemsPanelTemplate><StackPanel Spacing="8" /></ItemsPanelTemplate>
+                                        </ItemsControl.ItemsPanel>
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate x:DataType="m:AutoProfileSlot">
+                                                <Grid ColumnDefinitions="110,*">
+                                                    <TextBlock Text="{x:Bind Label}" VerticalAlignment="Center" />
+                                                    <c:SteadyComboBox Grid.Column="1" HorizontalAlignment="Stretch"
+                                                              ItemsSource="{x:Bind Choices}"
+                                                              SelectedIndex="{x:Bind Index, Mode=TwoWay}"
+                                                              AutomationProperties.Name="{x:Bind Label}" />
+                                                </Grid>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                    <CheckBox x:Name="TurnOffBox">
+                                        <TextBlock Text="{s:Loc Key=TurnOffDS4WindowsTemporarily}" TextWrapping="Wrap" />
+                                    </CheckBox>
+                                    <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                                        <Button x:Name="RemoveButton" Content="{s:Loc Key=Remove}" HorizontalAlignment="Stretch" Click="OnRemove" />
+                                        <Button Grid.Column="1" Content="{s:Loc Key=Save}" HorizontalAlignment="Stretch"
+                                                Style="{ThemeResource AccentButtonStyle}" Click="OnSave" />
+                                    </Grid>
+                                </StackPanel>
+                            </ContentControl>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource CardStyle}">
+                        <StackPanel Spacing="8">
+                            <CheckBox IsChecked="{x:Bind S.AutoRevertDefault, Mode=TwoWay}">
+                                <TextBlock Text="{s:Loc Key=RevertToDefaultProfileOnUnknown}" TextWrapping="Wrap" />
+                            </CheckBox>
+                            <CheckBox IsChecked="{x:Bind S.AutoDebugMessages, Mode=TwoWay}">
+                                <TextBlock Text="{s:Loc Key=ShowAutoProfileDebugMessages}" TextWrapping="Wrap" />
+                            </CheckBox>
+                            <c:SteadyComboBox Header="{s:Loc Key=AutoProfiles.DisplaySwitchVia}" HorizontalAlignment="Stretch"
+                                      SelectedIndex="{x:Bind S.AutoSwitchNotifyIndex, Mode=TwoWay}">
+                                <ComboBoxItem Content="{s:Loc Key=None}" />
+                                <ComboBoxItem Content="{s:Loc Key=Log}" />
+                                <ComboBoxItem Content="{s:Loc Key=Notification}" />
+                                <ComboBoxItem Content="{s:Loc Key=AutoProfiles.LogAndNotification}" />
+                            </c:SteadyComboBox>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</Page>

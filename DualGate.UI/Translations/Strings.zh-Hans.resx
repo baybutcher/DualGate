@@ -1,0 +1,2390 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>版本 {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>作者与组件</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>快捷操作</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>点击触摸板左侧 — 左触摸
+点击触摸板右侧 — 右触摸
+双指点击 — 多点触摸
+点击上部 — 上部触摸
+PS + Options 或按住 PS 10 秒 — 断开手柄（仅蓝牙）
+触摸触摸板 + PS — 关闭鼠标移动（点击仍有效）
+点击右下角 — 右键
+双指上/下滑* — 滚动
+轻触并按住* — 左键拖动
+双指向左或向右滑动* — 切换配置
+
+* 需已启用</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>以 GNU GPL v3 许可发布</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>源代码</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>未添加程序</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>随 Windows 启动时只显示托盘图标，不打开窗口</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>关闭按钮将窗口隐藏到托盘</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>请通过 USB 或蓝牙连接手柄</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>手柄</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>断开手柄</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>灯条颜色</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>无法读取设置：{0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>日志为空</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>日志已保存：{0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>最小化到托盘</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>阈值，毫秒</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>打开程序文件夹</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>高于正常</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>实时</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>未找到配置</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>插槽类型</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>选择要编辑的程序</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>所有显示器</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>地址</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>USB 连接后断开蓝牙</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>双指向左或向右滑动</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>关于虚拟手柄支持</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>稍后</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>手柄</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>手柄已通过 HidHide 隐藏：{0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>无法更改 HidHide 列表。请关闭其窗口并重新连接手柄</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>驱动程序</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>未找到虚拟手柄驱动。请安装 usbip-win2 或 ViGEmBus 以解锁其他标签页。</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>未安装虚拟手柄驱动，虚拟手柄将无法工作</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>无法注册设备通知</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>无法注册电源通知</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>重启 DualGate 以应用更改</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>未找到文件夹：{0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>有新版本 {0}</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>打开发布页面</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>设置和配置保存在哪里？</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>程序旁边和 AppData 中都找到了设置，请选择要使用的一份。</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>虚拟 Xbox 360 和 DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>对游戏隐藏真实手柄，避免重复输入</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>供忽略普通模拟的游戏使用的虚拟键盘和鼠标</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>已安装</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>未安装</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>安装</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>重新安装</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>服务已停止</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>启动服务以查看手柄</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>服务运行时可以更改插槽</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>设备类型</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>手柄选项</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>连接手柄后可更改其选项</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>分开</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>合并</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>多个手柄</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>电量百分比</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>呼吸</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>呼吸</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>名称包含无效字符</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>该名称已被使用</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>模板</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>新配置</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>{0} 的动作</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>选择动作</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>触摸板点击</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>鼠标</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>绝对鼠标</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>其他按键</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>请按一个键…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>向上移动</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>向下移动</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>向左移动</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>向右移动</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>左键</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>中键</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>右键</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>第 4 键</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>第 5 键</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>滚轮向上</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>滚轮向下</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>灵敏度</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>宏</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>宏</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>录制</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>在“{0}”之前录制</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>停止录制</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>请按键盘按键、在此区域内按鼠标键，或按手柄按键</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>切换程序</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>从文件…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>停止震动</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>恢复灯条颜色</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>没有录制的步骤</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>编辑步骤</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>删除步骤</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>等待，毫秒</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>时长，毫秒</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>按下时</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>松开时</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>按住，秒</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>0% 时的颜色</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>100% 时的颜色</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>输入名称</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>至少选择一个触发键</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>录制宏</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>选择已有的程序</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>选择配置</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>选择按键</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>选择用于恢复的触发键</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>选择电量显示方式</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>颜色必须不同</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>没有特殊动作</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>删除“{0}”？它将从所有配置中消失。</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>强制最大输出</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>反转</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>反转 X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>反转 Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>圆度</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>曲线点</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>打开曲线编辑器</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>回弹阈值</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>电量低时</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>闪烁</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>起始电量，%</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>闪烁颜色</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>正在充电</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>充电时</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>彩虹</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>充电颜色</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>颜色随电量变化</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>完整循环，秒</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>彩虹饱和度，%</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>抖动补偿</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>双击轻触</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>右下角作为鼠标右键</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>将点击传给游戏</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>启动时关闭</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>旋转，°</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>最小阈值</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>轨迹球</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>摩擦</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>按住时取消反转</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>触摸板按键模式</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>点击</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>触摸</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>松开</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>轻触时长，毫秒</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>滚动灵敏度</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>向上滑动</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>向下滑动</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>向左滑动</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>向右滑动</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>向上倾斜</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>向下倾斜</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>向左倾斜</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>向右倾斜</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>输出摇杆</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>左摇杆</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>右摇杆</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>摇杆轴</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>两者</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>X 最小值，%</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Y 最小值，%</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>垂直比例，%</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>最大输出，%</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>限制最大输出</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>平滑</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>平滑方式</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€ 滤波器</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>加权平均</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>截止频率，Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>越低静止时越稳，但移动会略有延迟</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>去除陀螺仪和加速度计的细小抖动</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>对快速移动的响应</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>越高快速移动的延迟越小，但抖动更多</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>平滑权重</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>最大区 X，%</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>最大区 Y，%</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>松开时回中</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>启用按键</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>始终开启</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>按键开启陀螺仪</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>条件</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>全部按下</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>按下任意一个</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>方向盘</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>方向盘范围，°</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>校准</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>陀螺仪校准</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>校准前请将手柄放在平面上</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>水平移动</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>转动</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>侧倾</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>死区 X，°/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>死区 Y，°/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>延迟，毫秒</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>按键去抖，毫秒</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>震动强度，%</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>DualSense 震动功率</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>按手柄上的按键来选择</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>鼠标偏移，%</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>鼠标垂直比例，%</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} 像素/秒，偏移 {1:0.##} 像素/秒</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>空闲时间，分钟</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>不启动</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>未设置</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>请连接手柄，并从“手柄”标签页中的卡片打开编辑器</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>推动摇杆后松开。待其停下后按“保存”：程序会记住它偏离中心的距离并减去。</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>检测到的漂移：X {0}，Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>配置中当前的按键和设置将被替换</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>已反转</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>旋转 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>旋转 -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>方向键</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>动作键</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>箭头键</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} 上</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} 下</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} 左</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} 右</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>右 {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>箭头</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>手柄按键</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>点击元素以分配动作，右键点击可选现成方案</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>按键分配</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>双击以更改</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>分配…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}：全部一起</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>不保存就关闭编辑器？</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>陀螺仪</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>加速度计</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>正在校准陀螺仪…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>手柄未连接或服务已停止</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>空白配置</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>触摸板左侧</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>触摸板右侧</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>触摸板双指</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>触摸板上部</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>触摸开始</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>触摸结束</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} 按到底</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>按下 {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}：外圈</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>手指在触摸板上</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>双指在触摸板上</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>键盘</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>鼠标移动</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>等待 {0} 毫秒</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>动作</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>特殊动作</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>程序</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>按键</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>仅一段</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>轻触扳机</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>轻触扳机</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>腰射</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>腰射，仅一段</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>完全按下</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>延迟 {0:0.0} 毫秒</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>仅用于没有完整陀螺仪的 DualShock 3。会将虚拟手柄切换为 DualShock 4，并在保存后重启服务</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>配置名称</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>特殊动作</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>轻</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>无法保存 {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>毫秒</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>多久后停止震动，秒</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>由按键和摇杆控制的鼠标</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>亮度</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>永久：切换配置或断开手柄时，虚拟手柄保留在系统中。动态：会被移除。</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>游戏看到的虚拟 Xbox 360 玩家编号（1–4）。DualShock 4 没有此编号</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>手柄测试</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>游戏手柄</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>游戏手柄</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>漂移</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>延迟高于平时</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>请按按键并推动摇杆</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>已按下：{0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>系统看到的情况</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Windows 中的所有手柄。在 HidHide 中隐藏的手柄只有那里允许的程序才能看到。</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>系统中没有手柄</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>已隐藏</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>游戏可见</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>未知：HidHide 正忙</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>将手柄放在平面上，不要碰摇杆。测试会用 10 秒记录摇杆静止时的位置。</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>开始漂移测试</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>重新测试</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>正在测量… 剩余 {0} 秒。请勿触碰摇杆。</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>平均漂移</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>最大漂移</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>抖动</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>最远点</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>无漂移</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>摇杆能回到中心。</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>轻微漂移</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>这很常见，几个百分点的死区即可掩盖。</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>明显漂移</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>角色可能会自己移动。请在配置中加大死区或校准摇杆。</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>严重漂移</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>摇杆离中心很远，可能需要清洁或更换。</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>摇杆移动了</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>结果不准确。请在不触碰摇杆的情况下重新测试。</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>左马达</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>强而慢的震动</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>感受左握把：这个马达振得慢而深沉。</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>右马达</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>弱而快的震动</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>感受右握把：这个马达振得细而快。</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>点击马达可单独感受，或按下其上标示的扳机。</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>偏弱</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>有杂音</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>不工作</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>两个马达都正常。</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>完成。结果显示在马达卡片上。</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>开始检查</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>马达 {0} / {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>正在震动</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>你感觉到了什么？</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>重复</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>清晰的震动</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>几乎感觉不到</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>杂音或摩擦</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>什么都没有</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>可以用手柄按键回答。</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>模式</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>切换模式</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>恒定</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>以所选强度平稳震动。</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>脉冲</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>一阵接一阵的短震动。</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>心跳</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>两次短促的跳动加一次停顿。</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>渐强</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>从零升到所选强度：可看出马达何时开始转动或出现杂音。</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>左右交替</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>两个马达轮流工作。</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>冲击</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>一次猛烈冲击后迅速消退。</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>开启震动</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>关闭震动</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>震动时可以拖动滑块。30 秒后自动停止。L2 和 R2 控制各自的马达：按得越重，震动越强。</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>轻度震动</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>中度震动</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>强烈震动</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>覆盖面积</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>手指（当前 / 最多）</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>点击次数</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>摆正</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>将当前方向视为正前方</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>倾斜并转动手柄：模型应跟随你的动作。</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>手柄静止。陀螺仪显示 {0:0.0} °/s，属于正常。</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>手柄静止，但陀螺仪显示 {0:0.0} °/s。请校准。</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>手柄没有发送动作数据。</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>将手柄放下几秒钟：陀螺仪会自动校准。</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>俯仰</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>偏航</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>横滚</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>左右 (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>上下 (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>前后 (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>总计</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>显示哪个手柄</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>虚拟 DualSense / Edge 等。需要重启电脑</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>正在卸载…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>卸载 {0}？将打开它自己的卸载程序，之后可能需要重启 Windows。</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windows 中没有 {0} 的卸载程序：该条目可能在系统更新时丢失。请先按“重新安装”，再按“卸载”。</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>自动：{0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>虚拟手柄驱动</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>虚拟 Xbox 360 和 DS4 的驱动。正在使用：{0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>麦克风</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>左背键</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>右背键</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>需要 usbip-win2 驱动。没有它时将改用 Xbox 360 或 DualShock 4 手柄</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>触觉反馈</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>自适应扳机</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>只有 DualSense 和 DualSense Edge 有自适应扳机。在其他手柄上这些设置不起作用</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>游戏只向 DualSense 发送扳机效果。要接收它们，请在配置中选择虚拟 DualSense。配置中的效果适用于任何虚拟手柄</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>来自游戏的效果</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>配置使用虚拟 DualSense 时，游戏会发送这些效果</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>游戏和配置都设置了效果时</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>游戏优先</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>配置优先</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>扳机随游戏震动而抖动</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>仅 R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>仅 L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>扳机以较强马达的强度与握把一起抖动，期间会取代扳机自身的效果</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>两个扳机</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>现成效果</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>未选择</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>普通武器</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>软阻力</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>硬阻力</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>手枪</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>步枪</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>机枪</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>机枪</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>路面质感</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>效果</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>无效果</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>无效果</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>阻力</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>阻力</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>武器</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>武器</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>渐强</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>弓</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>弓</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>取自游戏</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>强度，%</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>起点</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>终点</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>开始测试</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>停止测试</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>即使未使用该配置，手柄扳机也会获得表中的效果。此时按键和扳机不执行其他操作</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>强度 (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>终点强度 (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>后坐力强度 (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>频率，Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>先在游戏中触发效果，再按此按钮</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>获取最近的游戏效果</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>游戏尚未发送效果。配置必须使用虚拟 DualSense</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>通过声音的 HD 震动</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>游戏以声音形式发送。DualSense 直接播放，其他手柄使用普通马达</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>柔和的普通震动</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense 播放两个音调，而不是模拟马达</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>柔和震动强度，%</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>声音转震动</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>手柄随低音震动：爆炸、引擎、音乐。适用于任何手柄</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>监听来源</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>所有程序</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>活动窗口</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>全屏窗口</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>数值小为分开的冲击，数值大为持续的轰鸣</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>当游戏本身在震动时</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>不震动</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>叠加</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>替换</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>持续低鸣</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>低音</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>冲击增强，%</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>所有声音</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>仅冲击</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>频率上限，Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>平滑，毫秒</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>静音阈值，%</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>来自游戏</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>来自声音</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>马达</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>要查看游戏效果，请在配置中选择虚拟 DualSense</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>奔马</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>震动</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>其他效果</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>未设置</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>由游戏设置</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>由配置设置</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>跟随游戏震动</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>首次连接手柄时会自动开启支持。如果手柄由 Steam 等其他程序管理，请将其关闭</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>高级设置</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>额外的游戏文件夹。不设置也能找到 Steam 库</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>光标移动所在的屏幕。仅当配置中触摸板处于绝对鼠标模式，或此动作已分配给摇杆或按键时有效</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>主</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC 是音乐和舞台软件使用的网络协议。它让其他程序可以按下手柄按键并接收其输入</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>将陀螺仪和按键发送给支持 DSU (Cemuhook) 的程序：模拟器 Cemu、Dolphin 和 Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX 游戏模组</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>为 DSX 应用制作的模组可控制扳机和灯光。扳机需要 DualSense，灯光颜色在 DualShock 4 上也会改变</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>接收模组命令</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>与模组中的相同，通常为 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>已就绪：127.0.0.1，端口 {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>端口 {0} 被其他程序占用，例如 DSX 或 DS4Windows 的其他分支。请关闭它或换一个端口号</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>由模组设置</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>此手柄始终以所选配置启动，即使它是第二个连接或在其他手柄之后连接</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>隐藏手柄</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>游戏只看到虚拟手柄，因此不会重复输入</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>模拟的手柄</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>游戏看到的手柄。保存在配置中</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>不模拟</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>自定义灯光</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>仅用于此手柄的颜色，代替配置中的颜色</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>编辑配置</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>红</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>绿</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>蓝</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>现成颜色</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>选择需要单独配置的程序</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>未找到新程序</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows 不允许读取这些文件夹，已跳过其中的程序：
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>添加固定到“开始”的程序</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>请按手柄上的按键…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>请先连接手柄并启动服务。</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>恢复上一个配置的按键</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>松开按键的按键</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>仅在按住这些按键时配置才生效</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>用于“陀螺仪”部分的方向盘：中心、左 90° 和右 90°</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>将手柄放在平面上：将重新测量漂移</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>未录制</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>适用于忽略普通按键的游戏</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>松开触发键后宏才开始</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>使用相同按键的宏依次执行，而不是同时执行</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>宏结束时仍按着的键会继续保持按下</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>按住触发键期间，宏会反复从头开始</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>运行宏</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>停止宏</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>请切换到目标窗口：{0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>绑定</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>摇杆</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>扳机</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>查找</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>获取</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>扳机行程上的强度</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X：左 / 右</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z：前 / 后</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>使用</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>曲线类型</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>反转外圈</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>快速移动时鼠标加速</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>减速时间，秒</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>两个轴</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>由手柄的哪种动作控制</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>关闭时：按键会暂停它</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>按一次即开启</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>再按一次关闭，无需按住按键</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>倾斜手柄即可转动方向盘。选择输出到哪个轴</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>方向盘校准</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>忽略的缓慢移动</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>柔化细小移动，避免手抖影响</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>摇杆开始移动的速度</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>摇杆推到底的速度</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>克服游戏死区所需的最小偏移</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>更慢的移动不算滑动</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>模拟 DualShock 4 或 DualSense 时</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>短暂轻触即按下鼠标左键</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>抬起手指后摇杆不会立即回中</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>触摸板的哪一部分对应整个屏幕</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>不变</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>颜色循环变化</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>适用于磨损后会连按两次的按键</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>保存后生效</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>启动程序</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>与此配置一起</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSense 震动</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>游戏看到哪种手柄。保存后生效</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>在手柄自身中调节</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>颜色随电量下降平滑变化。开启彩虹时，其颜色会变淡</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>会更改配置并立即生效</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>马达测试</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>直到再次按下或下方时间结束。需要手柄</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>强</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>弱</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>虚拟手柄扳机</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>无组合键</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — 当前 {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>按住按键或摇杆时指针持续移动</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>屏幕上的位置</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>指针跟随摇杆位置</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>按住按键时震动</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>强马达，%</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>弱马达，%</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>试一试</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>需要已连接的手柄</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>震动</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>按住按键时使用其他颜色</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>闪烁</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — 常亮</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>灯条宏</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>按一次即依次播放录制的颜色</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>更改鼠标灵敏度</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>适用于由按键和摇杆控制的指针，在按住此按键期间生效</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>你正在编辑普通动作。要添加第二个动作，请选择组合键：按住它时，第二个动作会代替普通动作。</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>你正在编辑 {0} 的动作。要移除它，请按“默认”，然后按“保存”。</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>添加颜色</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>HidHide 配置客户端</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>模拟的手柄</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>更改将在设备连接时生效</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>在活动区内，摇杆至少要移动多少才算发生变化。对无法保持位置的磨损摇杆很有帮助。单位为摇杆原始单位。</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>始终强制最大输出。适合最大输出为 100% 时使用，也可将数值限制在圆形内</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>有时限制输出摇杆能发送的最大值会很有用。此选项会缩小最终结果。</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>反死区设定轴离开死区后发送的最小值，用来抵消游戏自身的死区。对 XInput 来说通常约为 8000（25%）。没有它，摇杆必须推过两个死区才有输出。</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>发送鼠标事件所需的最小计算移动量</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>手指抬起后让移动带有惯性：光标可以移动得比触摸板的大小更远</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>虚拟轨迹球的摩擦力。越小光标移动得越久</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>触发动作的阈值</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>外圈动作在阈值之前生效，超过阈值后停止</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>摇杆超过阈值时执行的动作，适合行走或奔跑。反转后在到达阈值之前生效</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>在活动区内，加速度计至少要移动多少才算发生变化。单位为加速度计原始单位。</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = 顺时针。- = 逆时针。
+
+当拇指移动时略有偏斜，可用它修正摇杆方向。例如向上推时拇指可能会偏右。数值为修正角度，从 -180 到 180。默认值为 0。</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>减小触摸板上非常缓慢的移动，避免手指几乎不动时光标偏移</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>由于驱动问题，此功能已停用。希望在以后的版本中修复。</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>同时应用通用震动强度</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>精确</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>精确：更接近 DualShock 4 和 Xbox 360，推荐。传统：用于旧固件</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>图标</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>虚拟插槽</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>遇到未知程序时恢复默认配置</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>显示自动配置的调试消息</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>滑动触摸板切换配置</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>断开</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>检查间隔</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>解析监控消息</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>启用监控服务</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>仿制手柄</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>为非索尼的 DS4 手柄更改几个标志。可能修复部分仿制品的震动和灯光</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>详细日志</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>使用其他 Steam 文件夹</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>运行方式</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>从睡眠中恢复</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>显示配置切换的方式</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>仅模拟</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>仅按键</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>模拟 + 按键</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>最大区</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>按轴</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>三次方</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>死区形状</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>三次方缓出</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>二次方缓出</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>增强精度</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>甩动摇杆</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>二次方</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>垂直比例</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>摇杆回弹抑制</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>回弹抑制时间</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>仅适用于 ViGEmBus 1.17.333.0 或更高版本</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>内半径</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>选择组合键</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>开启 Home 指示灯</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>成对手柄的陀螺仪来自</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>合并模式</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>静音指示灯模式</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>玩家指示灯模式</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>允许开关触摸板</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>附加</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>按到底</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>噪声过滤</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>操作（加速度计）</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>强</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>腰射延迟</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>空闲时断开</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>将配置与手柄绑定</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>绝对鼠标显示器</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>最小倍率</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>鼠标加速</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>摇杆作为鼠标</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>鼠标灵敏度</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>外圈动作</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>外圈阈值</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>鼠标第 5 键</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>鼠标第 4 键</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>插入等待</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>宏</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>播放一次</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>按住时重复</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>请使用键盘/鼠标和手柄 1 录制</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>配合组合键</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>回到中心</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>测试强马达</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>测试弱马达</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>两段扳机</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>未分配</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>当前</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>输入编号</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput 编号</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>输出手柄</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>请求的</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>断开蓝牙</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>双击</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>长按</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>保持按键状态</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>多动作按键</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>按下恢复触发键</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>松开恢复触发键</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>按住时重复</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>松开触发键时运行</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-选择动作-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>校准陀螺仪方向盘</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>依次执行</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>单击</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>松开触发键时恢复</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>关闭按键的方式</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>虚拟手柄支持</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>高级支持</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[实验性] 模拟 DS3 陀螺仪</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>摇杆校准</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>X 轴偏移</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Y 轴偏移</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>自动重新校准摇杆</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>进程优先级</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>实时优先级需要以管理员身份运行本应用。</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>切换配置时通知</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>校准陀螺仪</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>取消当前宏</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>此宏是否要停止正在运行的宏</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>导出动作</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>交换马达</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>所有已连接的手柄都将断开。是否继续？</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>确认...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>正在下载 *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>正在安装...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>未分配</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>无法恢复 *Profile name*。</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>删除配置？</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>在宏中使用键盘扫描码</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>方向盘模拟校准</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>允许用 PS + 触摸板点击来开关鼠标功能。</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>用 PS + 触摸板重新开启</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>轻触并按住即可拖动，单次轻触会有轻微延迟</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>将右侧用作鼠标时效果最佳</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>已存在同名动作</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>手柄</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>启动</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>陀螺仪</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>XInput 检查器</value>
+  </data>
+  <data name="ControlPanel" xml:space="preserve">
+    <value>控制面板</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>触发键</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>转动阈值</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>转动时间，秒</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>最小角度，°</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>转动校准</value>
+  </data>
+  <data name="NewAction" xml:space="preserve">
+    <value>新动作</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>选择新配置的起点</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>向手柄发送灯光和震动。如果手柄不支持，请关闭</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>向手柄发送数据</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — 不自动停止</value>
+  </data>
+  <data name="TouchTap" xml:space="preserve">
+    <value>轻触</value>
+  </data>
+  <data name="AddSteamGames" xml:space="preserve">
+    <value>添加 Steam 游戏</value>
+  </data>
+  <data name="AddDirectory" xml:space="preserve">
+    <value>添加文件夹</value>
+  </data>
+  <data name="AutoProfTitleTip" xml:space="preserve">
+    <value>窗口标题。^ABC — 匹配开头，ABC$ — 匹配结尾，*ABC — 包含</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>随 Windows 启动</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>自定义 exe 名称</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>建议保持关闭：通用强度会与 DualSense 自身的调节叠加</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Xbox 手柄支持</value>
+  </data>
+</root>

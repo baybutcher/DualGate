@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="DualGate.Pages.ControllersPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:c="using:DualGate.Controls"
+    xmlns:m="using:DualGate.Models"
+    xmlns:s="using:DualGate.Services"
+    xmlns:v="using:DualGate.Views">
+
+    <Page.Resources>
+        <Style TargetType="ToggleSwitch" BasedOn="{StaticResource CardToggleStyle}" />
+        <Style TargetType="c:SteadyComboBox" BasedOn="{StaticResource DefaultComboBoxStyle}">
+            <Setter Property="Width" Value="220" />
+        </Style>
+    </Page.Resources>
+
+    <Grid>
+        <StackPanel x:Name="EmptyState" VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="8">
+            <FontIcon Glyph="&#xE7FC;" FontSize="48" Foreground="{ThemeResource TextFillColorTertiaryBrush}" />
+            <TextBlock x:Name="EmptyText" Style="{StaticResource BodyStrongTextBlockStyle}" HorizontalAlignment="Center" TextWrapping="Wrap" />
+            <TextBlock x:Name="EmptyHint" Style="{StaticResource SecondaryTextStyle}" HorizontalAlignment="Center" />
+        </StackPanel>
+
+        <ScrollViewer VerticalAnchorRatio="NaN">
+            <Grid>
+                <StackPanel MaxWidth="1040" Padding="20">
+                    <TextBlock Text="{s:Loc Key=Controllers}" Style="{StaticResource PageTitleStyle}" />
+                    <ItemsControl ItemsSource="{x:Bind Items}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate><StackPanel Spacing="8" /></ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="m:ControllerItem">
+                                <c:SmoothExpander HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
+                                                  IsExpanded="{x:Bind Expanded, Mode=TwoWay}" AutomationProperties.Name="{x:Bind Title, Mode=OneWay}">
+                                    <c:SmoothExpander.Header>
+                                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="16" Padding="0,12">
+                                            <FontIcon Glyph="&#xE7FC;" FontSize="24" />
+                                            <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                                                <TextBlock Text="{x:Bind Title, Mode=OneWay}" Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis" />
+                                                <Grid>
+                                                    <TextBlock Text="{x:Bind LatencyText, Mode=OneWay}" Style="{StaticResource SecondaryTextStyle}" />
+                                                    <!-- Задержка выше порога из настроек: красный текст ложится поверх обычного -->
+                                                    <TextBlock Text="{x:Bind LatencyText, Mode=OneWay}" Style="{StaticResource SecondaryTextStyle}"
+                                                               Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                                                               Visibility="{x:Bind Slow, Mode=OneWay}"
+                                                               ToolTipService.ToolTip="{s:Loc Key=Ui.LatencyHigh}" />
+                                                </Grid>
+                                            </StackPanel>
+                                            <!-- Без кнопки отключения значки сами сдвигаются вправо -->
+                                            <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="16" VerticalAlignment="Center">
+                                                <FontIcon Glyph="{x:Bind AccessGlyph, Mode=OneWay}" FontSize="16" ToolTipService.ToolTip="{x:Bind AccessText, Mode=OneWay}" />
+                                                <FontIcon Glyph="{x:Bind ConnectionGlyph}" FontSize="16" ToolTipService.ToolTip="{x:Bind ConnectionName}" />
+                                                <StackPanel Orientation="Horizontal" Spacing="8" Background="Transparent" ToolTipService.ToolTip="{s:Loc Key=Battery}">
+                                                    <c:BatteryIcon Level="{x:Bind Battery, Mode=OneWay}" VerticalAlignment="Center" />
+                                                    <TextBlock Text="{x:Bind BatteryText, Mode=OneWay}" VerticalAlignment="Center" />
+                                                    <FontIcon Glyph="&#xE945;" FontSize="12" VerticalAlignment="Center" Visibility="{x:Bind Charging, Mode=OneWay}" />
+                                                </StackPanel>
+                                                <Button Click="OnDisconnectClick" Style="{StaticResource IconButtonStyle}"
+                                                        Visibility="{x:Bind CanDisconnect, Mode=OneWay}"
+                                                        ToolTipService.ToolTip="{s:Loc Key=Ui.DisconnectMenu}"
+                                                        AutomationProperties.Name="{s:Loc Key=Ui.DisconnectMenu}">
+                                                    <FontIcon Glyph="&#xE7E8;" FontSize="14" />
+                                                </Button>
+                                            </StackPanel>
+                                        </Grid>
+                                    </c:SmoothExpander.Header>
+
+                                    <StackPanel Spacing="4">
+                                        <c:SettingCard Glyph="&#xE71B;" x:Name="LinkCard" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 1), Mode=OneWay}" Header="{s:Loc Key=LinkProfileId}" Description="{s:Loc Key=Ui.LinkProfileTip}">
+                                            <ToggleSwitch IsOn="{x:Bind LinkProfile, Mode=TwoWay}" />
+                                        </c:SettingCard>
+                                        <c:SettingCard Glyph="&#xED1A;" x:Name="HideCard" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 2), Mode=OneWay}" Visibility="{x:Bind CanHide}" Header="{s:Loc Key=Ui.PadHide}" Description="{s:Loc Key=Ui.PadHideTip}">
+                                            <ToggleSwitch IsOn="{x:Bind Hide, Mode=TwoWay}" />
+                                        </c:SettingCard>
+                                        <c:SettingCard Glyph="&#xE77B;" x:Name="ProfileCard" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 3), Mode=OneWay}" Header="{s:Loc Key=SelectedProfile}">
+                                            <c:SteadyComboBox Width="{x:Bind ChoiceWidth, Mode=OneWay}" ItemsSource="{x:Bind Profiles, Mode=OneWay}" SelectedIndex="{x:Bind ProfileIndex, Mode=TwoWay}" />
+                                        </c:SettingCard>
+                                        <c:SettingCard Glyph="&#xE7FC;" x:Name="EmulationCard" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 4), Mode=OneWay}" Header="{s:Loc Key=Ui.Emulation}" Description="{x:Bind OutputTip, Mode=OneWay}">
+                                            <c:SteadyComboBox Width="{x:Bind ChoiceWidth, Mode=OneWay}" ItemsSource="{x:Bind Outputs}" SelectedIndex="{x:Bind OutputIndex, Mode=TwoWay}" />
+                                        </c:SettingCard>
+                                        <!-- Включение разворачивает палитру, выключение сворачивает -->
+                                        <c:SmoothExpander x:Name="LightCard" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 5), Mode=OneWay}" Visibility="{x:Bind HasLight}" MinHeight="64" CornerRadius="8"
+                                                          HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
+                                                          CanExpand="{x:Bind UseCustomColor, Mode=OneWay}" IsExpanded="{x:Bind LightOpen, Mode=TwoWay}" AutomationProperties.Name="{s:Loc Key=Ui.CustomLight}">
+                                            <c:SmoothExpander.Header>
+                                                <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="16">
+                                                    <FontIcon Glyph="&#xE790;" FontSize="18" />
+                                                    <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                                                        <TextBlock Text="{s:Loc Key=Ui.CustomLight}" />
+                                                        <TextBlock Text="{s:Loc Key=Ui.CustomLightTip}" Style="{StaticResource SecondaryTextStyle}" TextWrapping="Wrap" />
+                                                    </StackPanel>
+                                                    <ToggleSwitch Grid.Column="2" IsOn="{x:Bind UseCustomColor, Mode=TwoWay}" VerticalAlignment="Center" Margin="0,-4,-12,-4" AutomationProperties.Name="{s:Loc Key=Ui.CustomLight}" />
+                                                </Grid>
+                                            </c:SmoothExpander.Header>
+                                            <c:ColorPanel x:Name="LightColor" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 8), Mode=OneWay}"
+                                                          Color="{x:Bind CustomColor, Mode=TwoWay}" />
+                                        </c:SmoothExpander>
+                                        <v:HapticsCard x:Name="Haptics" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 6), Mode=OneWay}" Item="{x:Bind}" />
+                                        <StackPanel x:Name="Buttons" x:Load="{x:Bind m:ControllerItem.Ready(BuildStep, 7), Mode=OneWay}" Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right" Margin="0,8,0,0">
+                                            <Button Content="{s:Loc Key=Ui.EditProfile}" Click="OnEditClick" />
+                                            <Button Content="{s:Loc Key=NewProfile}" Click="OnNewProfileClick" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </c:SmoothExpander>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+    </Grid>
+</Page>

@@ -1,0 +1,2663 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>אודות</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>גרסה {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>יוצרים ורכיבים</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>קיצורים</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>לחיצה בצד שמאל של משטח המגע — מגע שמאלי
+לחיצה בצד ימין — מגע ימני
+לחיצה בשתי אצבעות — מגע מרובה
+לחיצה בחלק העליון — מגע עליון
+PS + Options או החזקת PS למשך 10 שניות — ניתוק השלט (Bluetooth בלבד)
+נגיעה במשטח + PS — כיבוי תנועת העכבר (הלחיצות ממשיכות לעבוד)
+לחיצה למטה מימין — לחצן ימני
+שתי אצבעות למעלה/למטה* — גלילה
+הקשה והחזקה* — גרירה בלחצן השמאלי
+החלקה בשתי אצבעות שמאלה או ימינה* — החלפת פרופיל
+
+* אם מופעל</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>ברישיון GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>קוד מקור</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>יישום</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>לא נוספו תוכניות</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>בהפעלה עם Windows מופיע רק הסמל במגש המערכת, ללא החלון</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>לחצן הסגירה מסתיר את החלון במגש המערכת</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>חברו שלט באמצעות USB או Bluetooth</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>שלטים</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>ניתוק השלט</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>יציאה</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>צבע פס התאורה</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>לא ניתן לקרוא את ההגדרות: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>היומן ריק</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>היומן נשמר: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>מזעור למגש המערכת</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>סף, אלפיות שנייה</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>פתיחה</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>פתיחת תיקיית התוכנית</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>מעל הרגיל</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>גבוהה</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>רגילה</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>רגילה</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>רגילה</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>זמן אמת</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>לא נמצאו פרופילים</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>סוג חריץ</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>בחרו תוכנית לעריכה</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>ריק</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>כל המסכים</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>עדכונים</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>כתובת</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>ניתוק Bluetooth בעת חיבור USB</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>החלקה בשתי אצבעות שמאלה או ימינה</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>אודות שלטים וירטואליים</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>אישור</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>כן</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>לא</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>סיום</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>אחר כך</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>פועל</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>כבוי</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>שלט</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>השלט מוסתר כעת באמצעות HidHide: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>לא ניתן לשנות את רשימת HidHide. סגרו את החלון שלו וחברו את השלט מחדש</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>מנהלי התקנים</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>לא נמצא מנהל התקן לשלטים וירטואליים. התקינו usbip-win2 או ViGEmBus כדי לפתוח את שאר הכרטיסיות.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>מנהל התקן לשלטים וירטואליים אינו מותקן. שלטים וירטואליים לא יעבדו</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>הרישום להתראות התקנים נכשל</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>הרישום להתראות חשמל נכשל</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>הפעילו מחדש את DualGate כדי להחיל את השינוי</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>התיקייה לא נמצאה: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>גרסה {0} זמינה</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>פתיחת דף הגרסאות</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>היכן לשמור הגדרות ופרופילים?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>נמצאו הגדרות גם ליד התוכנית וגם ב-AppData. בחרו באילו להשתמש.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Xbox 360 ו-DualShock 4 וירטואליים</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>מסתיר את השלט האמיתי ממשחקים כדי שהקלט לא יוכפל</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>מקלדת ועכבר וירטואליים למשחקים שמתעלמים מהדמיה רגילה</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>מותקן</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>לא מותקן</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>התקנה</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>התקנה מחדש</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>השירות נעצר</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>הפעילו אותו כדי לראות שלטים</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>אפשר לשנות חריצים כשהשירות פועל</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>סוג התקן</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>אפשרויות השלט</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>חברו שלט כדי לשנות את האפשרויות שלו</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>בנפרד</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>יחד</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>שמאל</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>ימין</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>כמה שלטים</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>אחוז סוללה</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>פעימה</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>פעימה</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>השם מכיל תווים לא חוקיים</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>השם הזה כבר בשימוש</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>תבניות</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>פרופיל חדש</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>פעולה עבור {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>בחרו פעולה</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>לחיצת משטח המגע</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>עכבר</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>עכבר</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>עכבר מוחלט</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>מקש אחר</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>לחצו על מקש…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>תנועה למעלה</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>תנועה למטה</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>תנועה שמאלה</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>תנועה ימינה</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>לחצן שמאלי</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>לחצן אמצעי</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>לחצן ימני</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>לחצן 4</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>לחצן 5</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>גלגלת למעלה</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>גלגלת למטה</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>רגישות</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>רגישות</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>מאקרו</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>מאקרו</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>הקלטה</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>הקלטה לפני "{0}"</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>עצירת ההקלטה</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>לחצו על מקשים, על לחצני העכבר מעל אזור זה או על לחצני השלט</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>מעבר בין תוכניות</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>מקובץ…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>עצירת הרטט</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>שחזור צבע הפס</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>לא הוקלטו שלבים</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>עריכת שלב</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>מחיקת שלב</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>המתנה, אלפיות שנייה</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>משך, אלפיות שנייה</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>בלחיצה</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>בשחרור</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>החזקה, שניות</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>ארגומנטים</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>צבע ב-0%</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>צבע ב-100%</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>הזינו שם</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>בחרו לפחות לחצן הפעלה אחד</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>הקליטו מאקרו</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>בחרו תוכנית קיימת</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>בחרו פרופיל</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>בחרו מקש</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>בחרו לחצן לחזרה</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>בחרו כיצד להציג את הטעינה</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>הצבעים חייבים להיות שונים</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>אין פעולות מיוחדות</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>למחוק את "{0}"? הפעולה תיעלם מכל הפרופילים.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>כפיית פלט מרבי</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>היפוך</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>היפוך X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>היפוך Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>עגוליות</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>נקודות העקומה</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>פתיחת עורך העקומה</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>סף ריבאונד</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>כשהסוללה חלשה</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>הבהוב</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>החל מטעינה, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>צבע ההבהוב</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>בטעינה</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>בזמן טעינה</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>קשת</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>צבע הטעינה</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>צבע לפי הסוללה</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>מחזור מלא, שנ'</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>רוויית הקשת, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>פיצוי רעד</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>הקשה כפולה</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>פינה ימנית תחתונה כלחצן עכבר ימני</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>העברת הלחיצה למשחק</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>כבוי בהתחלה</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>סיבוב, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>סף מזערי</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>כדור עקיבה</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>חיכוך</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>ביטול ההיפוך בזמן החזקה</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>מצב לחצן משטח המגע</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>לחיצה</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>מגע</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>שחרור</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>משך ההקשה, אלפיות שנייה</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>רגישות גלילה</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>החלקה למעלה</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>החלקה למטה</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>החלקה שמאלה</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>החלקה ימינה</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>הטיה למעלה</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>הטיה למטה</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>הטיה שמאלה</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>הטיה ימינה</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>מוט פלט</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>מוט שמאלי</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>מוט ימני</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>צירי המוט</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>שניהם</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>אופקי</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>אנכי</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>X מזערי, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Y מזערי, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>קנה מידה אנכי, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>פלט מרבי, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>הגבלת הפלט המרבי</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>החלקה</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>שיטת החלקה</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>מסנן 1€</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>ממוצע משוקלל</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>תדר קיטעון, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>ערך נמוך יציב יותר במנוחה, אבל התנועה מתעכבת מעט</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>מסיר רעד קטן מהג'ירוסקופ וממד התאוצה</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>תגובה לתנועה מהירה</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>ערך גבוה מקטין את ההשהיה בתנועות מהירות אבל מוסיף רעד</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>משקל ההחלקה</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>אזור מרבי X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>אזור מרבי Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>חזרה למרכז בשחרור</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>לחצני הפעלה</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>פועל תמיד</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>הלחצנים מפעילים את הג'ירוסקופ</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>תנאי</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>כולם לחוצים</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>אחד מהם לחוץ</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>הגה</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>טווח ההגה, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>כיול</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>כיול הג'ירוסקופ</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>הניחו את השלט על משטח ישר לפני הכיול</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>תנועה אופקית</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>סיבוב</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>הטיה לצד</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>אזור מת X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>אזור מת Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>השהיה, אלפיות שנייה</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>מניעת לחיצה כפולה, אלפיות שנייה</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>עוצמת הרטט, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>עוצמת מנועי DualSense</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>בחירת לחצן בלחיצה עליו בשלט</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>היסט העכבר, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>קנה מידה אנכי של העכבר, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} פיקסלים/שנ', היסט {1:0.##} פיקסלים/שנ'</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>זמן חוסר פעילות, דקות</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>ללא הפעלה</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>לא הוגדר</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>חברו את השלט ופתחו את העורך מהכרטיס שלו בכרטיסייה "שלטים"</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>הזיזו את המוט ושחררו. כשייעצר לחצו על "שמירה": היישום זוכר את המרחק מהמרכז ומחסיר אותו.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>סחיפה שנמדדה: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>הלחצנים וההגדרות הנוכחיים בפרופיל יוחלפו</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>הפוך</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>סיבוב 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>סיבוב -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>לחצני כיוון</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>לחצני פעולה</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>מקשי חיצים</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} למעלה</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} למטה</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} שמאלה</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} ימינה</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>{0} ימני</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>חץ</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>לחצני השלט</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>לחצו על רכיב כדי להקצות פעולה. לחיצה ימנית לערכות מוכנות</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>הקצאות</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>לחצו לחיצה כפולה לשינוי</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>הקצאה…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: הכול יחד</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>לסגור את העורך בלי לשמור?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>ג'ירוסקופ</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>מד תאוצה</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>מכייל את הג'ירוסקופ…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>השלט אינו מחובר או שהשירות נעצר</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>פרופיל ריק</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>משטח מגע, שמאל</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>משטח מגע, ימין</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>משטח מגע, שתי אצבעות</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>משטח מגע, חלק עליון</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>תחילת מגע</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>סוף מגע</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} עד הסוף</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>לחיצת {0}</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: טבעת חיצונית</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>אצבע על משטח המגע</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>שתי אצבעות על משטח המגע</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>מקלדת</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>תנועת עכבר</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>המתנה {0} אלפיות שנייה</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>פעולה</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>פעולה מיוחדת</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>תוכנית</value>
+  </data>
+  <data name="Program" xml:space="preserve">
+    <value>תוכנית</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>פרופיל</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>מקש</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>מושבת</value>
+  </data>
+  <data name="DualSRumbleModeDisabled" xml:space="preserve">
+    <value>מושבת</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>שלב אחד בלבד</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>הדק רגיש</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>הדק רגיש</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>ירי מהמותן</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>ירי מהמותן, שלב אחד</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>לחיצה מלאה</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>השהיה {0:0.0} אלפיות שנייה</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>רק ל-DualShock 3, שאין בו ג'ירוסקופ מלא. מעביר את השלט הווירטואלי ל-DualShock 4 ומפעיל מחדש את השירות אחרי השמירה</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>שם הפרופיל</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>פעולות מיוחדות</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>קל</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>יצירה</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>יצירה</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>יצירה</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>לא ניתן לשמור את {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>מרבי</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>אלפיות שנייה</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>עצירת הרטט אחרי, שניות</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>עכבר הנשלט בלחצנים ובמוטות</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>בהירות</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>קבוע: השלט הווירטואלי נשאר במערכת בהחלפת פרופיל או בניתוק השלט. דינמי: הוא מוסר.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>מספר השחקן (1–4) שמשחקים רואים ב-Xbox 360 וירטואלי. ל-DualShock 4 אין</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>בדיקת שלט</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>שלט משחק</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>שלט משחק</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>סחיפה</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>ההשהיה גבוהה מהרגיל</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>לחצו על לחצנים והזיזו את המוטות</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>לחוץ: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>כפי שהמערכת רואה</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>כל שלטי המשחק ב-Windows. שלט המוסתר ב-HidHide נראה רק לתוכניות שהותרו שם.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>אין שלטי משחק במערכת</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>רענון</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>מוסתר</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>גלוי למשחקים</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>לא ידוע: HidHide עסוק</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>הניחו את השלט על משטח ישר ואל תיגעו במוטות. הבדיקה מתעדת 10 שניות את מצב המנוחה שלהם.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>התחלת בדיקת סחיפה</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>חזרה על הבדיקה</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>מודד… נותרו {0} שנ'. אל תיגעו במוטות.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>סחיפה ממוצעת</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>הסחיפה הגדולה ביותר</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>רעד</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>הנקודה הרחוקה ביותר</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>אין סחיפה</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>המוט חוזר למרכז.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>סחיפה קלה</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>זה נפוץ. אזור מת של כמה אחוזים יסתיר אותה.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>סחיפה ניכרת</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>הדמות עלולה לזוז מעצמה. הגדילו את האזור המת בפרופיל או כיילו את המוט.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>סחיפה חזקה</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>המוט רחוק מהמרכז. כנראה צריך לנקות או להחליף אותו.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>המוט זז</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>התוצאה אינה מדויקת. חזרו על הבדיקה בלי לגעת במוטות.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>מנוע שמאלי</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>רטט חזק ואיטי</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>הרגישו את הידית השמאלית: מנוע זה רוטט לאט ועמוק.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>מנוע ימני</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>רטט חלש ומהיר</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>הרגישו את הידית הימנית: מנוע זה מזמזם בעדינות ובמהירות.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>לחצו על מנוע כדי להרגיש אותו לבד, או לחצו על ההדק המוצג עליו.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>עובד</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>חלש</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>מקרקש</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>לא עובד</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>שני המנועים עובדים.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>הסתיים. התוצאה מופיעה בכרטיסי המנועים.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>התחלת הבדיקה</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>מנוע {0} מתוך {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>רוטט כעת</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>מה הרגשתם?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>שוב</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>רטט ברור</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>בקושי מורגש</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>קרקוש או חיכוך</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>כלום</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>אפשר לענות בלחצני השלט.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>חזרה</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>חזרה</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>מצב</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>מצב</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>החלפת מצב</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>קבוע</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>רטט אחיד בעוצמה שנבחרה.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>פעימות</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>פרצים קצרים זה אחר זה.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>דופק</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>שתי פעימות קצרות והפסקה.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>מתגבר</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>עולה מאפס לעוצמה שנבחרה: מראה מתי המנוע מתחיל להסתובב או לקרקש.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>שמאל וימין</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>המנועים פועלים לסירוגין.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>מכה</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>מכה חדה שדועכת מהר.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>הפעלת רטט</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>כיבוי רטט</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>אפשר להזיז את המחוונים בזמן הרטט. הוא נעצר מעצמו אחרי 30 שניות. L2 ו-R2 מפעילים את המנועים שלהם: ככל שלוחצים חזק יותר, הרטט חזק יותר.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>רטט קל</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>רטט בינוני</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>רטט חזק</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>שטח מכוסה</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>אצבעות (כעת / מרבי)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>לחיצות</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>יישור</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>קביעת הכיוון הנוכחי כישר קדימה</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>הטו וסובבו את השלט: הדגם אמור לעקוב אחר התנועות.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>השלט נח. הג'ירוסקופ מראה {0:0.0} °/s, וזה תקין.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>השלט נח, אבל הג'ירוסקופ מראה {0:0.0} °/s. כיילו אותו.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>השלט אינו שולח נתוני תנועה.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>הניחו את השלט לכמה שניות: הג'ירוסקופ יכייל את עצמו.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>עלרוד</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>סבסוב</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>גלגול</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>שמאל-ימין (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>למעלה-למטה (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>קדימה-אחורה (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>סך הכול</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>השלט המוצג</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>DualSense / Edge וירטואליים ואחרים. נדרשת הפעלה מחדש של המחשב</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>הסרה</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>מסיר…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>להסיר את {0}? תיפתח תוכנית ההסרה שלו. ייתכן שיהיה צורך להפעיל מחדש את Windows.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>ב-Windows אין תוכנית הסרה עבור {0}: ייתכן שהרשומה נעלמה בעדכון מערכת. לחצו על "התקנה מחדש" ואז על "הסרה".</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>אוטומטי: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>מנהל התקן לשלט וירטואלי</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>מנהל התקן ל-Xbox 360 ו-DS4 וירטואליים. בשימוש: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>מיקרופון</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>לחצן אחורי שמאלי</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>לחצן אחורי ימני</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>נדרש מנהל ההתקן usbip-win2. בלעדיו ייעשה שימוש ב-Xbox 360 או DualShock 4</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>משוב מישושי</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>הדקים מסתגלים</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>הדקים מסתגלים יש רק ב-DualSense וב-DualSense Edge. בשלטים אחרים ההגדרות האלה אינן משפיעות</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>משחקים שולחים אפקטי הדק רק ל-DualSense. כדי לקבל אותם בחרו בפרופיל DualSense וירטואלי. אפקטים של הפרופיל עובדים עם כל שלט וירטואלי</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>אפקטים מהמשחק</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>משחקים שולחים אותם כשהפרופיל משתמש ב-DualSense וירטואלי</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>כשגם המשחק וגם הפרופיל קובעים אפקט</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>המשחק קודם</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>הפרופיל קודם</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>ההדקים רועדים עם רטט המשחק</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>R2 בלבד</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>L2 בלבד</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>ההדק רועד יחד עם הידיות בעוצמת המנוע החזק יותר. בזמן הזה הרטט מחליף את האפקט שלו</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>שני ההדקים</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>אפקט מוכן</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>לא נבחר</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>נשק רגיל</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>התנגדות רכה</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>התנגדות קשה</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>אקדח</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>רובה</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>מקלע</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>מקלע</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>פני כביש</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>אפקט</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>ללא אפקט</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>ללא אפקט</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>התנגדות</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>התנגדות</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>נשק</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>נשק</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>מתגבר</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>קשת</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>קשת</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>נלקח מהמשחק</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>עוצמה, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>התחלה</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>סוף</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>התחלת בדיקה</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>עצירת הבדיקה</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>הדקי השלט מקבלים את האפקטים מהטבלה גם אם הפרופיל אינו בשימוש. בזמן הזה הלחצנים וההדקים אינם עושים דבר אחר</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>עוצמה (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>עוצמה בסוף (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>עוצמת הרתע (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>תדר, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>הפעילו את האפקט במשחק ואז לחצו על הלחצן</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>לקיחת האפקט האחרון מהמשחק</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>המשחק עדיין לא שלח אפקטים. הפרופיל חייב להשתמש ב-DualSense וירטואלי</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>רטט HD דרך צליל</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>משחקים שולחים אותו כצליל. DualSense מנגן אותו ישירות, שלטים אחרים משתמשים במנועים הרגילים</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>רטט רגיל עדין</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense מנגן שני צלילים במקום לחקות מנועים</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>עוצמת הרטט העדין, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>רטט מצליל</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>השלט רוטט לפי הבס: פיצוצים, מנועים, מוזיקה. עובד עם כל שלט</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>למה להאזין</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>כל התוכניות</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>החלון הפעיל</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>חלון במסך מלא</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>פחות נותן מכות נפרדות, יותר נותן רעם רציף</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>כשהמשחק עצמו מרטיט</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>שתיקה</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>הוספה</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>החלפה</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>זמזום קבוע</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>בס</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>הגברת מכות, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>כל הצליל</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>מכות בלבד</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>תדרים עד, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>חלקות, אלפיות שנייה</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>סף שקט, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>מהמשחק</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>מצליל</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>מנועים</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>כדי לראות את אפקטי המשחק בחרו בפרופיל DualSense וירטואלי</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>דהירה</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>רטט</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>אפקט אחר</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>לא הוגדר</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>נקבע במשחק</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>נקבע בפרופיל</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>עוקב אחר רטט המשחק</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>התמיכה מופעלת מעצמה בחיבור הראשון של שלט. כבו אותה אם תוכנית אחרת, כמו Steam, מנהלת את השלט</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>הגדרות מתקדמות</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>תיקיית משחקים נוספת. ספריות Steam נמצאות גם בלעדיה</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>המסך שעליו נע הסמן. משפיע רק אם משטח המגע בפרופיל במצב עכבר מוחלט או אם הפעולה הוקצתה למוט או ללחצן</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>ראשי</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC הוא פרוטוקול רשת של תוכנות מוזיקה ובמה. הוא מאפשר לתוכנית אחרת ללחוץ על לחצני השלט ולקבל את הקלט שלו</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>שולח ג'ירוסקופ ולחצנים לתוכניות התומכות ב-DSU (Cemuhook): האמולטורים Cemu, Dolphin ו-Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>מודים למשחקים של DSX</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>מודים שנוצרו ליישום DSX שולטים בהדקים ובתאורה. ההדקים דורשים DualSense, הצבע משתנה גם ב-DualShock 4</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>קבלת פקודות ממודים</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>כמו במוד, בדרך כלל 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>כבוי</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>מוכן ב-127.0.0.1, יציאה {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>יציאה {0} בשימוש של תוכנית אחרת, למשל DSX או גרסה אחרת של DS4Windows. סגרו אותה או בחרו מספר אחר</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>נקבע במוד</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>השלט הזה תמיד מתחיל בפרופיל שנבחר, גם אם חובר שני או אחרי שלט אחר</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>הסתרת השלט</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>משחקים רואים רק את השלט הווירטואלי, כך שהקלט אינו מוכפל</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>שלט מודמה</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>השלט שמשחקים רואים. נשמר בפרופיל</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>ללא הדמיה</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>תאורה משלו</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>צבע רק לשלט הזה במקום הצבע מהפרופיל</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>עריכת הפרופיל</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>אדום</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>ירוק</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>כחול</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>צבעים מוכנים</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>בחרו תוכניות שצריכות פרופיל משלהן</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>הוספה</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>לא נמצאו תוכניות חדשות</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows לא אפשר לקרוא את התיקיות האלה, והתוכניות שבהן דולגו:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>הסתרה</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>הוספת תוכניות המוצמדות ל"התחל"</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>לחצו על הלחצנים בשלט…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>קודם חברו שלט והפעילו את השירות.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>לחצנים שמחזירים את הפרופיל הקודם</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>לחצנים שמשחררים את המקש</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>הפרופיל פעיל רק כל עוד הלחצנים מוחזקים</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>להגה בחלק "ג'ירוסקופ": מרכז, 90° שמאלה וימינה</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>הניחו את השלט על משטח ישר: הסחיפה נמדדת מחדש</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>לא הוקלט</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>למשחקים שמתעלמים מלחיצות מקשים רגילות</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>המאקרו מתחיל כשלחצני ההפעלה משתחררים</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>מאקרואים עם אותם לחצנים פועלים בזה אחר זה ולא יחד</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>מקשים שהמאקרו השאיר לחוצים נשארים לחוצים גם אחרי הסיום</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>כל עוד לחצני ההפעלה מוחזקים, המאקרו מתחיל מחדש</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>עריכה</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>הפעלת המאקרו</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>עצירת המאקרו</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>עברו לחלון הנכון: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>קישור</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>מוטות</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>הדקים</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>חיפוש</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>לקיחה</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>עוצמה לאורך מהלך ההדק</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: שמאל / ימין</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: קדימה / אחורה</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>שימוש</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>סוג העקומה</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>היפוך הטבעת החיצונית</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>האצת עכבר בתנועה מהירה</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>זמן האטה, שנ'</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>אופקית</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>אנכית</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>שני הצירים</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>איזו תנועה של השלט עושה זאת</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>כבוי: הלחצנים משהים אותו</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>הפעלה בלחיצה אחת</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>לחצו שוב לכיבוי. אין צורך להחזיק את הלחצן</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>הטיית השלט מסובבת את ההגה. בחרו את ציר הפלט</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>כיול ההגה</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>תנועות איטיות שמתעלמים מהן</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>מרכך תנועות קטנות כדי שרעד הידיים לא יפריע</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>המהירות שבה המוט מתחיל לזוז</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>המהירות שבה הוא מוטה עד הסוף</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>ההטיה הקטנה ביותר כדי לעבור את האזור המת של המשחק</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>תנועות איטיות יותר אינן נחשבות החלקה</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>אם מודמה DualShock 4 או DualSense</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>הקשה קצרה לוחצת על לחצן העכבר השמאלי</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>המוט אינו חוזר מיד כשהאצבע מורמת</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>איזה חלק של משטח המגע מייצג את כל המסך</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>ללא שינוי</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>הצבעים מתחלפים במחזור</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>עוזר כשלחצן שחוק נלחץ פעמיים</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>חל אחרי השמירה</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>הפעלת תוכנית</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>יחד עם פרופיל זה</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>רטט DualSense</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>איזה שלט משחקים רואים. חל אחרי השמירה</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>מכוון בשלט עצמו</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>הצבע משתנה בהדרגה ככל שהסוללה מתרוקנת. עם קשת, צבעיה דוהים</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>משנה את הפרופיל ומשפיע מיד</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>בדיקת מנועים</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>עד לחיצה נוספת או עד שיעבור הזמן למטה. נדרש שלט</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>חזק</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>חלש</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>הדקי השלט הווירטואלי</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>ללא מקש משנה</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — כעת {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>המצביע נע כל עוד הלחצן או המוט מוחזק</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>מקום במסך</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>המצביע עוקב אחר מיקום המוט</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>רטט כל עוד הלחצן לחוץ</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>מנוע חזק, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>מנוע חלש, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>ניסיון</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>נדרש שלט מחובר</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>להרטיט</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>צבע אחר כל עוד הלחצן לחוץ</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>הבהוב</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — אור קבוע</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>מאקרו של פס התאורה</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>לחיצה אחת מציגה את הצבעים שהוקלטו בזה אחר זה</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>שינוי רגישות העכבר</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>למצביע הנשלט בלחצנים ובמוטות, כל עוד לחצן זה מוחזק</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>שינוי</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>אתם עורכים את הפעולה הרגילה. כדי להוסיף פעולה שנייה בחרו מקש משנה: כל עוד הוא מוחזק, הפעולה השנייה פועלת במקום הרגילה.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>אתם עורכים את הפעולה עבור {0}. כדי להסיר אותה לחצו על "ברירת מחדל" ואז על "שמירה".</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>הוספת צבע</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>כלי ההגדרה של HidHide</value>
+  </data>
+  <data name="RenameProfile" xml:space="preserve">
+    <value>שינוי שם</value>
+  </data>
+  <data name="EmulatedController" xml:space="preserve">
+    <value>שלט מודמה</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>השינויים חלים בעת חיבור ההתקן</value>
+  </data>
+  <data name="StickFuzzTooltip" xml:space="preserve">
+    <value>בכמה לפחות צריך המוט לזוז באזור הפעיל כדי שהשינוי ייקלט. עוזר למוטות שחוקים שאינם שומרים על מיקום. ביחידות המוט.</value>
+  </data>
+  <data name="StickMaxOutputForceTooltip" xml:space="preserve">
+    <value>תמיד לכפות פלט מרבי. שימושי בפלט 100% וכדי להגביל את הערכים למעגל</value>
+  </data>
+  <data name="StickMaxOutputTooltip" xml:space="preserve">
+    <value>לפעמים כדאי להגביל את הערך המרבי שמוט הפלט שולח. אפשרות זו מקטינה את התוצאה הסופית.</value>
+  </data>
+  <data name="AntiDeadzoneTooltip" xml:space="preserve">
+    <value>הפיצוי קובע את הערך הקטן ביותר שנשלח כשהציר יוצא מהאזור המת. כך עוברים את האזור המת של המשחק עצמו, שב-XInput הוא בדרך כלל כ-8000 (25%). בלעדיו צריך להטות את המוט מעבר לשני האזורים.</value>
+  </data>
+  <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
+    <value>התנועה המחושבת הקטנה ביותר שאחריה נשלח אירוע עכבר</value>
+  </data>
+  <data name="TouchpadRotationTooltip" xml:space="preserve">
+    <value>מסובב את התנועה על משטח המגע בזווית שנקבעה. שימושי כשהחלקה רגילה אינה ישרה. מ--180 עד 180, ברירת המחדל 0.</value>
+  </data>
+  <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
+    <value>נותן לתנועה תנופה אחרי הרמת האצבע: הסמן מגיע רחוק יותר מגודל משטח המגע</value>
+  </data>
+  <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
+    <value>החיכוך של כדור העקיבה הווירטואלי. ככל שהוא קטן יותר, הסמן נע זמן רב יותר</value>
+  </data>
+  <data name="StickOuterBindDeadTooltip" xml:space="preserve">
+    <value>הסף שבו הפעולה מופעלת</value>
+  </data>
+  <data name="StickOuterBindInvertTooltip" xml:space="preserve">
+    <value>פעולת הטבעת החיצונית פועלת לפני הסף ונעצרת אחריו</value>
+  </data>
+  <data name="StickOuterBindTooltip" xml:space="preserve">
+    <value>פעולה שפועלת כשהמוט עובר את הסף. שימושי להליכה או לריצה. בהיפוך היא פועלת עד הסף</value>
+  </data>
+  <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
+    <value>בכמה לפחות צריך מד התאוצה לזוז באזור הפעיל כדי שהשינוי ייקלט. ביחידות מד התאוצה.</value>
+  </data>
+  <data name="StickRotationTooltip" xml:space="preserve">
+    <value>+ = עם כיוון השעון. - = נגדו.
+
+מתקן את כיוון המוט אם האגודל סוטה מעט בזמן התנועה. למשל, בדחיפה למעלה האגודל עלול לסטות ימינה. הערך הוא תיקון במעלות, מ--180 עד 180. ברירת המחדל 0.</value>
+  </data>
+  <data name="TouchpadJitterCompTooltip" xml:space="preserve">
+    <value>מקטין תנועות איטיות מאוד על משטח המגע, כדי שהסמן לא יזלוג כשהאצבע כמעט לא זזה</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>קצב הדגימה של DS4 דרך BT</value>
+  </data>
+  <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
+    <value>התכונה כבויה בגלל בעיות במנהל ההתקן. אנו מקווים לתיקון בגרסה הבאה.</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>להתחשב גם בעוצמת הרטט הכללית</value>
+  </data>
+  <data name="DualSRumbleModeAccurate" xml:space="preserve">
+    <value>מדויק</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>ישן</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>עדיף לא להפעיל: העוצמה הכללית והוויסות של DualSense יפעלו יחד</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>מדויק: קרוב יותר ל-DualShock 4 ול-Xbox 360, מומלץ. ישן: לקושחה ישנה</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>קבלה</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>שחור</value>
+  </data>
+  <data name="Colored" xml:space="preserve">
+    <value>צבעוני</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>ברירת מחדל</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>ניתוק Bluetooth בעצירה</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>דינמי</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>הבהוב פס התאורה בהשהיה גבוהה</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>סמל</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>מזעור לשורת המשימות</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>מזעור לשורת המשימות במקום למגש המערכת</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>חריצים וירטואליים</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>קבוע</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>חיבור</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>חזרה לפרופיל ברירת המחדל בתוכניות לא מוכרות</value>
+  </data>
+  <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
+    <value>הצגת הודעות ניפוי של פרופילים אוטומטיים</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>החלפת פרופילים בהחלקה על משטח המגע</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>כיבוי זמני של DualGate</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>ניתוק</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>לבן</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>ערכת נושא</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>בדיקה כל</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>שליטה וניטור חיצוניים דרך OSC</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>הפעלת שרת השליטה</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>פענוח הודעות ניטור</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>הפעלת שירות הניטור</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>תמיכה בשלטי DS4</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>תמיכה בשלטי DualSense</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>תמיכה בשלטי JoyCon</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>תמיכה בשלטי Switch Pro</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>שלט חיקוי</value>
+  </data>
+  <data name="CopycatTip" xml:space="preserve">
+    <value>משנה כמה דגלים לשלטי DS4 שאינם של Sony. עשוי לתקן רטט ותאורה בחלק מהחיקויים</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>כהה</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>ימים</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>אפשרויות התקנים</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>יומן מפורט</value>
+  </data>
+  <data name="EnableVerboseLogTip" xml:space="preserve">
+    <value>הצגת הודעות נוספות בחיבור שלט</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>שעות</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>שימוש בתיקיית Steam אחרת</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>כלים</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>הפעלה בתור</value>
+  </data>
+  <data name="Task" xml:space="preserve">
+    <value>משימה</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>חזרה ממצב שינה</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>תמיכה בשלטי DS3</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>הצגת החלפת פרופיל באמצעות</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>יומן + התראה</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>התראה</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>בהיר</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>אנלוגי בלבד</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>לחצנים בלבד</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>אנלוגי + לחצנים</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>אזור מת</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>אזור מרבי</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>פיצוי אזור מת</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>לפי ציר</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>שליטה</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>מעוקב</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>צורת האזור המת</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>מעוקב מאט</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>ריבועי מאט</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>דיוק מוגבר</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>ליניארי</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>פלט מרבי</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>עקומת פלט</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>מצב פלט</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>ריבועי</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>מעגלי</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>מוט מרובע</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>קנה מידה אנכי</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>מניעת ריבאונד של המוט</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>זמן מניעת הריבאונד</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>משטח מגע</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>עובד רק עם ViGEmBus 1.17.333.0 ומעלה</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>עכבר מוחלט</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>אפשרויות עכבר מוחלט</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>רדיוס פנימי</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>הקלטת מאקרו</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>בחרו מקש משנה</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>הדלקת נורית Home</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>הג'ירוסקופ של הזוג מתוך</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>מצב צירוף</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>מצב נורית Mute</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>מצב נורית השחקן</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>החלקות לפי כיוון</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>לאפשר הפעלה וכיבוי של משטח המגע</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>תוספות</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>עד הסוף</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>מסנן רעש</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>שליטה (מד תאוצה)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>חזק</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>גובה</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>השהיית ירי מהמותן</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>ניתוק בחוסר פעילות</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>שפה</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>פס תאורה</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>קישור הפרופיל לשלט</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>המסך של העכבר המוחלט</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>הפעלת השרת</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>המהלך הגדול ביותר</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>המכפיל הקטן ביותר</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>המהלך הקטן ביותר</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>האצת עכבר</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>מוט כעכבר</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>רגישות העכבר</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>מכפיל</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>אחר</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>פעולת הטבעת החיצונית</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>סף הטבעת החיצונית</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>העברה ישירה</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>יציאה</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>הוספת רטט</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>שינוי צבע הפס</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>לחצן עכבר 5</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>לחצן עכבר 4</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>הוספת המתנה</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>טעינת תבנית</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>מאקרו</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>ניגון פעם אחת</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>הקלטת השהיות</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>חזרה בזמן החזקה</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>שמירת תבנית</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>להקלטה השתמשו במקלדת/עכבר + שלט 1</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>סיבוב</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>קוד סריקה</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>הפרופיל שנבחר</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>עם מקש משנה</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>חזרה למרכז</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>בדיקת המנוע החזק</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>בדיקת המנוע החלש</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>מתג</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>הדק דו-שלבי</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>שרת UDP</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>לא הוקצה</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>שימוש בהחלקה</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>רוחב</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>מרכז X</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>מרכז Y</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>פעיל</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>נוכחי</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>קלט מס'</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput מס'</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>שלט פלט</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>מבוקש</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>תיקיית התוכנית</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>הגדרות Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>בדיקת הסוללה</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>ניתוק Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>לחיצה כפולה</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>החזקה</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>שמירת מצב המקשים</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>הפעלת תוכנית</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>טעינת פרופיל</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>המאקרו הוקלט</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>לחצן רב-פעולות</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>לחיצה על לחצן החזרה</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>לחיצה/החלפה של מקש</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>שחרור לחצן החזרה</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>חזרה בזמן החזקה</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>הפעלה בשחרור לחצן ההפעלה</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-בחרו פעולה-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>כיול הגה הג'ירוסקופ</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>הפעלה לפי הסדר</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>לחיצה אחת</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>חזרה בשחרור לחצן ההפעלה</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>כיבוי המקש באמצעות</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>פס התאורה</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>התראה</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>מותאם אישית</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>תמיכה בשלטים וירטואליים</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>תמיכה מתקדמת</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[ניסיוני] הדמיית ג'ירוסקופ DS3</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>כיול המוט</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>היסט ציר X</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>היסט ציר Y</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>כיול אוטומטי של המוט</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>עדיפות התהליך</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>עדיפות זמן אמת מחייבת הפעלת היישום כמנהל מערכת.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>התראה בהחלפת פרופיל</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>כיול הג'ירוסקופ</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>ביטול המאקרו הנוכחי</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>האם מאקרו זה יעצור את המאקרו שפועל כעת</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>ייצוא פעולות</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>החלפה בין המנועים</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>כל השלטים המחוברים ינותקו. להמשיך?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>אישור...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>מוריד *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>מתקין...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>לא הוקצה</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>שחזור</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>לא ניתן לשחזר את *Profile name*.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>למחוק את הפרופיל?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>שימוש בקודי הסריקה של המקלדת במאקרו</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>כיול הדמיית ההגה</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>לאפשר הפעלה וכיבוי של פונקציית העכבר עם PS + לחיצת משטח המגע.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>הפעילו שוב עם PS + משטח המגע</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>הקישו והחזיקו כדי לגרור, הקשות בודדות מתעכבות מעט</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>הכי טוב כשהצד הימני משמש כעכבר</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>כבר קיימת פעולה בשם זה</value>
+  </data>
+  <data name="Controllers" xml:space="preserve">
+    <value>שלטים</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>עצירה</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>הפעלה</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>שמירה</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>ג'ירוסקופ</value>
+  </data>
+  <data name="AddPrograms" xml:space="preserve">
+    <value>הוספת תוכניות</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>הסרה</value>
+  </data>
+  <data name="NoControllersConnected" xml:space="preserve">
+    <value>אין שלטים מחוברים (עד {0})</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>בודק XInput</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>בדיקת עדכונים</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>מחיקה</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>ניקוי</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>לחצן הפעלה</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>סף הסיבוב</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>זמן הסיבוב, שנ'</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>זווית מזערית, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>כיול הסיבוב</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>החלה</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>בחרו ממה יתחיל הפרופיל החדש</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>שליחת תאורה ורטט לשלט. כבו אם השלט אינו תומך בכך</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>שליחת נתונים לשלט</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — ללא עצירה אוטומטית</value>
+  </data>
+  <data name="TouchTap" xml:space="preserve">
+    <value>הקשה</value>
+  </data>
+  <data name="AddSteamGames" xml:space="preserve">
+    <value>הוספת משחקי Steam</value>
+  </data>
+  <data name="AddDirectory" xml:space="preserve">
+    <value>הוספת תיקייה</value>
+  </data>
+  <data name="BrowseOtherPrograms" xml:space="preserve">
+    <value>בחירת תוכניות אחרות</value>
+  </data>
+  <data name="HideUnchecked" xml:space="preserve">
+    <value>הסתרת הלא מסומנים</value>
+  </data>
+  <data name="AutoProfPathTip" xml:space="preserve">
+    <value>נתיב התהליך. ^ABC — התאמה בהתחלה, ABC$ — בסוף, *ABC — מכיל</value>
+  </data>
+  <data name="AutoProfTitleTip" xml:space="preserve">
+    <value>כותרת החלון. ^ABC — התאמה בהתחלה, ABC$ — בסוף, *ABC — מכיל</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>הפעלה עם Windows</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>התחלה ממוזערת</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>מזעור בסגירה</value>
+  </data>
+  <data name="ShowNotifications" xml:space="preserve">
+    <value>הצגת התראות</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>בדיקת עדכונים בהפעלה</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>תמיכה בשלטי Xbox</value>
+  </data>
+</root>

@@ -1,0 +1,2586 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Ui.About" xml:space="preserve">
+    <value>Tietoja</value>
+  </data>
+  <data name="Ui.AboutBuild" xml:space="preserve">
+    <value>Versio {0}</value>
+  </data>
+  <data name="Ui.AboutCredits" xml:space="preserve">
+    <value>Tekijät ja osat</value>
+  </data>
+  <data name="Ui.AboutHotkeys" xml:space="preserve">
+    <value>Pikatoiminnot</value>
+  </data>
+  <data name="Ui.AboutHotkeysText" xml:space="preserve">
+    <value>Napsautus kosketuslevyn vasemmalla — vasen kosketus
+Napsautus oikealla — oikea kosketus
+Napsautus kahdella sormella — monikosketus
+Napsautus yläosassa — yläkosketus
+PS + Options tai PS pohjassa 10 sekuntia — katkaise ohjaimen yhteys (vain Bluetooth)
+Kosketus levyyn + PS — hiiren liike pois (napsautukset toimivat yhä)
+Napsautus oikeassa alakulmassa — oikea painike
+Kaksi sormea ylös/alas* — vieritys
+Napauta ja pidä* — vedä vasemmalla painikkeella
+Pyyhkäisy kahdella sormella vasemmalle tai oikealle* — vaihda profiilia
+
+* Jos käytössä</value>
+  </data>
+  <data name="Ui.AboutLicense" xml:space="preserve">
+    <value>Lisenssi GNU GPL v3</value>
+  </data>
+  <data name="Ui.AboutSource" xml:space="preserve">
+    <value>Lähdekoodi</value>
+  </data>
+  <data name="Ui.AppSection" xml:space="preserve">
+    <value>Sovellus</value>
+  </data>
+  <data name="Ui.AutoEmpty" xml:space="preserve">
+    <value>Ei lisättyjä ohjelmia</value>
+  </data>
+  <data name="Ui.StartMinimizedTip" xml:space="preserve">
+    <value>Windowsin mukana käynnistettäessä näkyy vain ilmaisinalueen kuvake ilman ikkunaa</value>
+  </data>
+  <data name="Ui.CloseMinimizesTip" xml:space="preserve">
+    <value>Sulkemispainike piilottaa ikkunan ilmaisinalueelle</value>
+  </data>
+  <data name="Ui.ConnectHint" xml:space="preserve">
+    <value>Liitä ohjain USB:llä tai Bluetoothilla</value>
+  </data>
+  <data name="Ui.ControllersSection" xml:space="preserve">
+    <value>Ohjaimet</value>
+  </data>
+  <data name="Ui.DisconnectMenu" xml:space="preserve">
+    <value>Katkaise ohjaimen yhteys</value>
+  </data>
+  <data name="Ui.Exit" xml:space="preserve">
+    <value>Lopeta</value>
+  </data>
+  <data name="Ui.LightbarColor" xml:space="preserve">
+    <value>Valopalkin väri</value>
+  </data>
+  <data name="Ui.LogConfigError" xml:space="preserve">
+    <value>Asetuksia ei voitu lukea: {0}</value>
+  </data>
+  <data name="Ui.LogEmpty" xml:space="preserve">
+    <value>Loki on tyhjä</value>
+  </data>
+  <data name="Ui.LogExported" xml:space="preserve">
+    <value>Loki tallennettu: {0}</value>
+  </data>
+  <data name="Ui.MinimizeToTray" xml:space="preserve">
+    <value>Pienennä ilmaisinalueelle</value>
+  </data>
+  <data name="Ui.Milliseconds" xml:space="preserve">
+    <value>Kynnys, ms</value>
+  </data>
+  <data name="Ui.Open" xml:space="preserve">
+    <value>Avaa</value>
+  </data>
+  <data name="Ui.OpenProgramFolder" xml:space="preserve">
+    <value>Avaa ohjelman kansio</value>
+  </data>
+  <data name="Ui.PriorityAboveNormal" xml:space="preserve">
+    <value>Normaalia korkeampi</value>
+  </data>
+  <data name="Ui.PriorityHigh" xml:space="preserve">
+    <value>Korkea</value>
+  </data>
+  <data name="Ui.PriorityNormal" xml:space="preserve">
+    <value>Normaali</value>
+  </data>
+  <data name="Ui.PresetNormal" xml:space="preserve">
+    <value>Normaali</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normaali</value>
+  </data>
+  <data name="Ui.PriorityRealtime" xml:space="preserve">
+    <value>Reaaliaikainen</value>
+  </data>
+  <data name="Ui.ProfilesEmpty" xml:space="preserve">
+    <value>Profiileja ei löytynyt</value>
+  </data>
+  <data name="Ui.ReserveType" xml:space="preserve">
+    <value>Paikan tyyppi</value>
+  </data>
+  <data name="Ui.SelectProgram" xml:space="preserve">
+    <value>Valitse muokattava ohjelma</value>
+  </data>
+  <data name="Ui.SlotEmpty" xml:space="preserve">
+    <value>Tyhjä</value>
+  </data>
+  <data name="Ui.SystemMonitor" xml:space="preserve">
+    <value>Kaikki näytöt</value>
+  </data>
+  <data name="Ui.UpdatesSection" xml:space="preserve">
+    <value>Päivitykset</value>
+  </data>
+  <data name="Ui.Address" xml:space="preserve">
+    <value>Osoite</value>
+  </data>
+  <data name="Ui.QuickChargeTip" xml:space="preserve">
+    <value>Katkaise Bluetooth, kun USB liitetään</value>
+  </data>
+  <data name="Ui.SwipeTip" xml:space="preserve">
+    <value>Pyyhkäisy kahdella sormella vasemmalle tai oikealle</value>
+  </data>
+  <data name="Ui.VirtualLink" xml:space="preserve">
+    <value>Tietoja virtuaaliohjaimista</value>
+  </data>
+  <data name="Ui.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Ui.Yes" xml:space="preserve">
+    <value>Kyllä</value>
+  </data>
+  <data name="Ui.No" xml:space="preserve">
+    <value>Ei</value>
+  </data>
+  <data name="Ui.Done" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="Ui.Later" xml:space="preserve">
+    <value>Myöhemmin</value>
+  </data>
+  <data name="Ui.On" xml:space="preserve">
+    <value>Päällä</value>
+  </data>
+  <data name="Ui.Off" xml:space="preserve">
+    <value>Pois</value>
+  </data>
+  <data name="Ui.Controller" xml:space="preserve">
+    <value>Ohjain</value>
+  </data>
+  <data name="Ui.HiddenInHidHide" xml:space="preserve">
+    <value>Ohjain on nyt piilotettu HidHidellä: {0}</value>
+  </data>
+  <data name="Ui.HidHideBusy" xml:space="preserve">
+    <value>HidHiden luetteloa ei voitu muuttaa. Sulje sen ikkuna ja liitä ohjain uudelleen</value>
+  </data>
+  <data name="Ui.Drivers" xml:space="preserve">
+    <value>Ajurit</value>
+  </data>
+  <data name="Ui.DriverRequired" xml:space="preserve">
+    <value>Virtuaaliohjainten ajuria ei löytynyt. Asenna usbip-win2 tai ViGEmBus, niin muut välilehdet avautuvat.</value>
+  </data>
+  <data name="Ui.DriverMissing" xml:space="preserve">
+    <value>Virtuaaliohjainten ajuria ei ole asennettu. Virtuaaliohjaimet eivät toimi</value>
+  </data>
+  <data name="Ui.HotplugFailed" xml:space="preserve">
+    <value>Laiteilmoitusten rekisteröinti epäonnistui</value>
+  </data>
+  <data name="Ui.PowerFailed" xml:space="preserve">
+    <value>Virtailmoitusten rekisteröinti epäonnistui</value>
+  </data>
+  <data name="Ui.RestartNeeded" xml:space="preserve">
+    <value>Käynnistä DualGate uudelleen, jotta muutos tulee voimaan</value>
+  </data>
+  <data name="Ui.FolderNotFound" xml:space="preserve">
+    <value>Kansiota ei löytynyt: {0}</value>
+  </data>
+  <data name="Ui.UpdateFound" xml:space="preserve">
+    <value>Versio {0} on saatavilla</value>
+  </data>
+  <data name="Ui.OpenReleases" xml:space="preserve">
+    <value>Avaa julkaisusivu</value>
+  </data>
+  <data name="Ui.WhereToSave" xml:space="preserve">
+    <value>Minne asetukset ja profiilit tallennetaan?</value>
+  </data>
+  <data name="Ui.TwoConfigs" xml:space="preserve">
+    <value>Asetuksia löytyi sekä ohjelman vierestä että AppDatasta. Valitse, kumpia käytetään.</value>
+  </data>
+  <data name="Ui.ViGEmInfo" xml:space="preserve">
+    <value>Virtuaaliset Xbox 360 ja DualShock 4</value>
+  </data>
+  <data name="Ui.HidHideInfo" xml:space="preserve">
+    <value>Piilottaa oikean ohjaimen peleiltä, jotta syöte ei tule kahteen kertaan</value>
+  </data>
+  <data name="Ui.FakerInputInfo" xml:space="preserve">
+    <value>Virtuaalinen näppäimistö ja hiiri peleille, jotka ohittavat tavallisen emuloinnin</value>
+  </data>
+  <data name="Ui.Installed" xml:space="preserve">
+    <value>Asennettu</value>
+  </data>
+  <data name="Ui.NotInstalled" xml:space="preserve">
+    <value>Ei asennettu</value>
+  </data>
+  <data name="Ui.Install" xml:space="preserve">
+    <value>Asenna</value>
+  </data>
+  <data name="Ui.Reinstall" xml:space="preserve">
+    <value>Asenna uudelleen</value>
+  </data>
+  <data name="Ui.ServiceStopped" xml:space="preserve">
+    <value>Palvelu on pysäytetty</value>
+  </data>
+  <data name="Ui.StartHint" xml:space="preserve">
+    <value>Käynnistä se nähdäksesi ohjaimet</value>
+  </data>
+  <data name="Ui.SlotsNeedService" xml:space="preserve">
+    <value>Paikkoja voi muuttaa palvelun ollessa käynnissä</value>
+  </data>
+  <data name="Ui.DeviceType" xml:space="preserve">
+    <value>Laitteen tyyppi</value>
+  </data>
+  <data name="Ui.PerControllerOptions" xml:space="preserve">
+    <value>Ohjaimen asetukset</value>
+  </data>
+  <data name="Ui.ConnectForOptions" xml:space="preserve">
+    <value>Liitä ohjain muuttaaksesi sen asetuksia</value>
+  </data>
+  <data name="Ui.JoyConSplit" xml:space="preserve">
+    <value>Erikseen</value>
+  </data>
+  <data name="Ui.JoyConJoined" xml:space="preserve">
+    <value>Yhdessä</value>
+  </data>
+  <data name="Ui.Left" xml:space="preserve">
+    <value>Vasen</value>
+  </data>
+  <data name="Ui.Right" xml:space="preserve">
+    <value>Oikea</value>
+  </data>
+  <data name="Ui.LedMultiple" xml:space="preserve">
+    <value>Useita ohjaimia</value>
+  </data>
+  <data name="Ui.LedBattery" xml:space="preserve">
+    <value>Akun prosentit</value>
+  </data>
+  <data name="Ui.LedPulse" xml:space="preserve">
+    <value>Sykintä</value>
+  </data>
+  <data name="Ui.Pulse" xml:space="preserve">
+    <value>Sykintä</value>
+  </data>
+  <data name="Ui.BadName" xml:space="preserve">
+    <value>Nimessä on kiellettyjä merkkejä</value>
+  </data>
+  <data name="Ui.NameTaken" xml:space="preserve">
+    <value>Nimi on jo käytössä</value>
+  </data>
+  <data name="Ui.SelectPreset" xml:space="preserve">
+    <value>Mallit</value>
+  </data>
+  <data name="Ui.NewProfile" xml:space="preserve">
+    <value>Uusi profiili</value>
+  </data>
+  <data name="Ui.SelectAction" xml:space="preserve">
+    <value>Toiminto: {0}</value>
+  </data>
+  <data name="Ui.SelectActionPlain" xml:space="preserve">
+    <value>Valitse toiminto</value>
+  </data>
+  <data name="Ui.TouchpadClick" xml:space="preserve">
+    <value>Kosketuslevyn napsautus</value>
+  </data>
+  <data name="Ui.MouseButtons" xml:space="preserve">
+    <value>Hiiri</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>Hiiri</value>
+  </data>
+  <data name="Ui.AbsMouse" xml:space="preserve">
+    <value>Absoluuttinen hiiri</value>
+  </data>
+  <data name="Ui.OtherKey" xml:space="preserve">
+    <value>Muu näppäin</value>
+  </data>
+  <data name="Ui.PressKey" xml:space="preserve">
+    <value>Paina näppäintä…</value>
+  </data>
+  <data name="Ui.MouseUp" xml:space="preserve">
+    <value>Liike ylös</value>
+  </data>
+  <data name="Ui.MouseDown" xml:space="preserve">
+    <value>Liike alas</value>
+  </data>
+  <data name="Ui.MouseLeft" xml:space="preserve">
+    <value>Liike vasemmalle</value>
+  </data>
+  <data name="Ui.MouseRight" xml:space="preserve">
+    <value>Liike oikealle</value>
+  </data>
+  <data name="Ui.LeftButton" xml:space="preserve">
+    <value>Vasen painike</value>
+  </data>
+  <data name="Ui.MiddleButton" xml:space="preserve">
+    <value>Keskipainike</value>
+  </data>
+  <data name="Ui.RightButton" xml:space="preserve">
+    <value>Oikea painike</value>
+  </data>
+  <data name="Ui.FourthButton" xml:space="preserve">
+    <value>4. painike</value>
+  </data>
+  <data name="Ui.FifthButton" xml:space="preserve">
+    <value>5. painike</value>
+  </data>
+  <data name="Ui.WheelUp" xml:space="preserve">
+    <value>Rulla ylös</value>
+  </data>
+  <data name="Ui.WheelDown" xml:space="preserve">
+    <value>Rulla alas</value>
+  </data>
+  <data name="Ui.MouseSensitivityValue" xml:space="preserve">
+    <value>Herkkyys</value>
+  </data>
+  <data name="Sensitivity" xml:space="preserve">
+    <value>Herkkyys</value>
+  </data>
+  <data name="Ui.Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Macro" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="Ui.Record" xml:space="preserve">
+    <value>Tallenna</value>
+  </data>
+  <data name="Ui.RecordBefore" xml:space="preserve">
+    <value>Tallenna ennen kohtaa ”{0}”</value>
+  </data>
+  <data name="Ui.RecordStop" xml:space="preserve">
+    <value>Lopeta tallennus</value>
+  </data>
+  <data name="Ui.RecordHint" xml:space="preserve">
+    <value>Paina näppäimiä, hiiren painikkeita tämän kentän päällä tai ohjaimen painikkeita</value>
+  </data>
+  <data name="Ui.CyclePrograms" xml:space="preserve">
+    <value>Vaihda ohjelmaa</value>
+  </data>
+  <data name="Ui.FromFile" xml:space="preserve">
+    <value>Tiedostosta…</value>
+  </data>
+  <data name="Ui.StopRumble" xml:space="preserve">
+    <value>Lopeta tärinä</value>
+  </data>
+  <data name="Ui.ResetLightbar" xml:space="preserve">
+    <value>Palauta valopalkin väri</value>
+  </data>
+  <data name="Ui.MacroEmpty" xml:space="preserve">
+    <value>Ei tallennettuja vaiheita</value>
+  </data>
+  <data name="Ui.EditStep" xml:space="preserve">
+    <value>Muokkaa vaihetta</value>
+  </data>
+  <data name="Ui.DeleteStep" xml:space="preserve">
+    <value>Poista vaihe</value>
+  </data>
+  <data name="Ui.WaitMs" xml:space="preserve">
+    <value>Tauko, ms</value>
+  </data>
+  <data name="Ui.LengthMs" xml:space="preserve">
+    <value>Kesto, ms</value>
+  </data>
+  <data name="Ui.TriggerPress" xml:space="preserve">
+    <value>Painettaessa</value>
+  </data>
+  <data name="Ui.TriggerRelease" xml:space="preserve">
+    <value>Vapautettaessa</value>
+  </data>
+  <data name="Ui.HoldSeconds" xml:space="preserve">
+    <value>Pidä pohjassa, sekuntia</value>
+  </data>
+  <data name="Ui.Arguments" xml:space="preserve">
+    <value>Argumentit</value>
+  </data>
+  <data name="Ui.ColorEmpty" xml:space="preserve">
+    <value>Väri, kun 0 %</value>
+  </data>
+  <data name="Ui.ColorFull" xml:space="preserve">
+    <value>Väri, kun 100 %</value>
+  </data>
+  <data name="Ui.ActionNoName" xml:space="preserve">
+    <value>Anna nimi</value>
+  </data>
+  <data name="Ui.ActionNoTrigger" xml:space="preserve">
+    <value>Valitse vähintään yksi laukaisin</value>
+  </data>
+  <data name="Ui.ActionNoMacro" xml:space="preserve">
+    <value>Tallenna makro</value>
+  </data>
+  <data name="Ui.ActionNoProgram" xml:space="preserve">
+    <value>Valitse olemassa oleva ohjelma</value>
+  </data>
+  <data name="Ui.ActionNoProfile" xml:space="preserve">
+    <value>Valitse profiili</value>
+  </data>
+  <data name="Ui.ActionNoKey" xml:space="preserve">
+    <value>Valitse näppäin</value>
+  </data>
+  <data name="Ui.ActionNoUnload" xml:space="preserve">
+    <value>Valitse palautuspainike</value>
+  </data>
+  <data name="Ui.ActionNoStatus" xml:space="preserve">
+    <value>Valitse, miten lataus näytetään</value>
+  </data>
+  <data name="Ui.ActionSameColors" xml:space="preserve">
+    <value>Värien on oltava erilaiset</value>
+  </data>
+  <data name="Ui.ActionsEmpty" xml:space="preserve">
+    <value>Ei erikoistoimintoja</value>
+  </data>
+  <data name="Ui.DeleteActionText" xml:space="preserve">
+    <value>Poistetaanko ”{0}”? Se katoaa kaikista profiileista.</value>
+  </data>
+  <data name="Ui.Force" xml:space="preserve">
+    <value>Pakota suurin ulostulo</value>
+  </data>
+  <data name="Ui.Invert" xml:space="preserve">
+    <value>Käännä</value>
+  </data>
+  <data name="Ui.InvertX" xml:space="preserve">
+    <value>Käännä X</value>
+  </data>
+  <data name="Ui.InvertY" xml:space="preserve">
+    <value>Käännä Y</value>
+  </data>
+  <data name="Ui.SquareRoundness" xml:space="preserve">
+    <value>Pyöreys</value>
+  </data>
+  <data name="Ui.CurveValue" xml:space="preserve">
+    <value>Käyrän pisteet</value>
+  </data>
+  <data name="Ui.CurveEditor" xml:space="preserve">
+    <value>Avaa käyrän muokkain</value>
+  </data>
+  <data name="Ui.Delta" xml:space="preserve">
+    <value>Takaisinkimmahduksen kynnys</value>
+  </data>
+  <data name="Ui.FlashType" xml:space="preserve">
+    <value>Akun ollessa vähissä</value>
+  </data>
+  <data name="Ui.Flash" xml:space="preserve">
+    <value>Vilkkuminen</value>
+  </data>
+  <data name="Ui.FlashAt" xml:space="preserve">
+    <value>Alkaa varauksesta, %</value>
+  </data>
+  <data name="Ui.FlashColor" xml:space="preserve">
+    <value>Vilkkumisen väri</value>
+  </data>
+  <data name="Ui.Charging" xml:space="preserve">
+    <value>latautuu</value>
+  </data>
+  <data name="Ui.WhileCharging" xml:space="preserve">
+    <value>Ladattaessa</value>
+  </data>
+  <data name="Ui.Rainbow" xml:space="preserve">
+    <value>Sateenkaari</value>
+  </data>
+  <data name="Ui.ChargingColor" xml:space="preserve">
+    <value>Latausväri</value>
+  </data>
+  <data name="Ui.ColorByBattery" xml:space="preserve">
+    <value>Väri akun mukaan</value>
+  </data>
+  <data name="Ui.RainbowSeconds" xml:space="preserve">
+    <value>Täysi kierto, s</value>
+  </data>
+  <data name="Ui.RainbowMax" xml:space="preserve">
+    <value>Sateenkaaren kylläisyys, %</value>
+  </data>
+  <data name="Ui.Jitter" xml:space="preserve">
+    <value>Tärinän vaimennus</value>
+  </data>
+  <data name="Ui.DoubleTap" xml:space="preserve">
+    <value>Kaksoisnapautus</value>
+  </data>
+  <data name="Ui.LowerRight" xml:space="preserve">
+    <value>Oikea alakulma hiiren oikeana painikkeena</value>
+  </data>
+  <data name="Ui.PassClick" xml:space="preserve">
+    <value>Välitä napsautus pelille</value>
+  </data>
+  <data name="Ui.StartOff" xml:space="preserve">
+    <value>Alussa pois päältä</value>
+  </data>
+  <data name="Ui.Rotation" xml:space="preserve">
+    <value>Kierto, °</value>
+  </data>
+  <data name="Ui.MinThreshold" xml:space="preserve">
+    <value>Pienin kynnys</value>
+  </data>
+  <data name="Ui.Trackball" xml:space="preserve">
+    <value>Pallohiiri</value>
+  </data>
+  <data name="Ui.Friction" xml:space="preserve">
+    <value>Kitka</value>
+  </data>
+  <data name="Ui.DisableInvert" xml:space="preserve">
+    <value>Poista kääntö pidettäessä</value>
+  </data>
+  <data name="Ui.TouchButtonMode" xml:space="preserve">
+    <value>Kosketuslevyn painikkeen tila</value>
+  </data>
+  <data name="Ui.Click" xml:space="preserve">
+    <value>Napsautus</value>
+  </data>
+  <data name="Ui.Touch" xml:space="preserve">
+    <value>Kosketus</value>
+  </data>
+  <data name="Ui.Release" xml:space="preserve">
+    <value>Vapautus</value>
+  </data>
+  <data name="Ui.TouchTapValue" xml:space="preserve">
+    <value>Napautuksen kesto, ms</value>
+  </data>
+  <data name="Ui.TouchScrollValue" xml:space="preserve">
+    <value>Vierityksen herkkyys</value>
+  </data>
+  <data name="Ui.SwipeUp" xml:space="preserve">
+    <value>Pyyhkäisy ylös</value>
+  </data>
+  <data name="Ui.SwipeDown" xml:space="preserve">
+    <value>Pyyhkäisy alas</value>
+  </data>
+  <data name="Ui.SwipeLeft" xml:space="preserve">
+    <value>Pyyhkäisy vasemmalle</value>
+  </data>
+  <data name="Ui.SwipeRight" xml:space="preserve">
+    <value>Pyyhkäisy oikealle</value>
+  </data>
+  <data name="Ui.TiltUp" xml:space="preserve">
+    <value>Kallistus ylös</value>
+  </data>
+  <data name="Ui.TiltDown" xml:space="preserve">
+    <value>Kallistus alas</value>
+  </data>
+  <data name="Ui.TiltLeft" xml:space="preserve">
+    <value>Kallistus vasemmalle</value>
+  </data>
+  <data name="Ui.TiltRight" xml:space="preserve">
+    <value>Kallistus oikealle</value>
+  </data>
+  <data name="Ui.OutputStick" xml:space="preserve">
+    <value>Kohdesauva</value>
+  </data>
+  <data name="Ui.LeftStick" xml:space="preserve">
+    <value>Vasen sauva</value>
+  </data>
+  <data name="Ui.RightStick" xml:space="preserve">
+    <value>Oikea sauva</value>
+  </data>
+  <data name="Ui.OutputAxes" xml:space="preserve">
+    <value>Sauvan akselit</value>
+  </data>
+  <data name="Ui.AxesBoth" xml:space="preserve">
+    <value>Molemmat</value>
+  </data>
+  <data name="Ui.AxesHorizontal" xml:space="preserve">
+    <value>Vaaka</value>
+  </data>
+  <data name="Ui.AxesVertical" xml:space="preserve">
+    <value>Pysty</value>
+  </data>
+  <data name="Ui.MinimumX" xml:space="preserve">
+    <value>Pienin X, %</value>
+  </data>
+  <data name="Ui.MinimumY" xml:space="preserve">
+    <value>Pienin Y, %</value>
+  </data>
+  <data name="Ui.VerticalScalePercent" xml:space="preserve">
+    <value>Pystysuuntainen skaala, %</value>
+  </data>
+  <data name="Ui.MaxOutputPercent" xml:space="preserve">
+    <value>Suurin ulostulo, %</value>
+  </data>
+  <data name="Ui.LimitOutput" xml:space="preserve">
+    <value>Rajoita suurinta ulostuloa</value>
+  </data>
+  <data name="Ui.Smoothing" xml:space="preserve">
+    <value>Tasoitus</value>
+  </data>
+  <data name="Ui.SmoothMethod" xml:space="preserve">
+    <value>Tasoitustapa</value>
+  </data>
+  <data name="Ui.OneEuro" xml:space="preserve">
+    <value>1€-suodin</value>
+  </data>
+  <data name="Ui.WeightedAverage" xml:space="preserve">
+    <value>Painotettu keskiarvo</value>
+  </data>
+  <data name="Ui.MinCutoff" xml:space="preserve">
+    <value>Rajataajuus, Hz</value>
+  </data>
+  <data name="Ui.MinCutoffTip" xml:space="preserve">
+    <value>Pienempi on vakaampi levossa, mutta liike viivästyy hieman</value>
+  </data>
+  <data name="Ui.UdpSmoothingTip" xml:space="preserve">
+    <value>Poistaa gyroskoopin ja kiihtyvyysanturin pienen tärinän</value>
+  </data>
+  <data name="Ui.Beta" xml:space="preserve">
+    <value>Reagointi nopeaan liikkeeseen</value>
+  </data>
+  <data name="Ui.BetaTip" xml:space="preserve">
+    <value>Suurempi vähentää nopeiden liikkeiden viivettä mutta lisää tärinää</value>
+  </data>
+  <data name="Ui.SmoothWeight" xml:space="preserve">
+    <value>Tasoituksen paino</value>
+  </data>
+  <data name="Ui.MaxZoneX" xml:space="preserve">
+    <value>Enimmäisalue X, %</value>
+  </data>
+  <data name="Ui.MaxZoneY" xml:space="preserve">
+    <value>Enimmäisalue Y, %</value>
+  </data>
+  <data name="Ui.SnapCenter" xml:space="preserve">
+    <value>Palaa keskelle vapautettaessa</value>
+  </data>
+  <data name="Ui.Triggers" xml:space="preserve">
+    <value>Aktivointipainikkeet</value>
+  </data>
+  <data name="Ui.AlwaysOn" xml:space="preserve">
+    <value>Aina päällä</value>
+  </data>
+  <data name="Ui.TurnsGyro" xml:space="preserve">
+    <value>Painikkeet kytkevät gyroskoopin</value>
+  </data>
+  <data name="Ui.EvalCondition" xml:space="preserve">
+    <value>Ehto</value>
+  </data>
+  <data name="Ui.And" xml:space="preserve">
+    <value>Kaikki painettuina</value>
+  </data>
+  <data name="Ui.Or" xml:space="preserve">
+    <value>Mikä tahansa painettuna</value>
+  </data>
+  <data name="Ui.WheelSection" xml:space="preserve">
+    <value>Ratti</value>
+  </data>
+  <data name="Ui.WheelRange" xml:space="preserve">
+    <value>Ratin alue, °</value>
+  </data>
+  <data name="Ui.Calibrate" xml:space="preserve">
+    <value>Kalibroi</value>
+  </data>
+  <data name="Ui.GyroCalibration" xml:space="preserve">
+    <value>Gyroskoopin kalibrointi</value>
+  </data>
+  <data name="Ui.GyroCalibrationNote" xml:space="preserve">
+    <value>Aseta ohjain tasaiselle alustalle ennen kalibrointia</value>
+  </data>
+  <data name="Ui.XAxis" xml:space="preserve">
+    <value>Vaakaliike</value>
+  </data>
+  <data name="Ui.Yaw" xml:space="preserve">
+    <value>Kääntäminen</value>
+  </data>
+  <data name="Ui.Roll" xml:space="preserve">
+    <value>Kallistus sivulle</value>
+  </data>
+  <data name="Ui.DeadZoneXSpeed" xml:space="preserve">
+    <value>Kuollut alue X, °/s</value>
+  </data>
+  <data name="Ui.DeadZoneYSpeed" xml:space="preserve">
+    <value>Kuollut alue Y, °/s</value>
+  </data>
+  <data name="Ui.DelayTime" xml:space="preserve">
+    <value>Viive, ms</value>
+  </data>
+  <data name="Ui.Debouncing" xml:space="preserve">
+    <value>Kaksoispainallusten esto, ms</value>
+  </data>
+  <data name="Ui.RumbleBoost" xml:space="preserve">
+    <value>Tärinän voimakkuus, %</value>
+  </data>
+  <data name="Ui.HapticPower" xml:space="preserve">
+    <value>DualSensen tärinäteho</value>
+  </data>
+  <data name="Ui.UseReadout" xml:space="preserve">
+    <value>Valitse painike painamalla sitä ohjaimessa</value>
+  </data>
+  <data name="Ui.MouseOffsetPercent" xml:space="preserve">
+    <value>Hiiren siirtymä, %</value>
+  </data>
+  <data name="Ui.MouseVerticalPercent" xml:space="preserve">
+    <value>Hiiren pystyskaala, %</value>
+  </data>
+  <data name="Ui.PixelsPerSecond" xml:space="preserve">
+    <value>{0} px/s, siirtymä {1:0.##} px/s</value>
+  </data>
+  <data name="Ui.IdleMinutes" xml:space="preserve">
+    <value>Käyttämättömyysaika, minuuttia</value>
+  </data>
+  <data name="Ui.ClearProgram" xml:space="preserve">
+    <value>Älä käynnistä</value>
+  </data>
+  <data name="Ui.NotSet" xml:space="preserve">
+    <value>Ei asetettu</value>
+  </data>
+  <data name="Ui.ConnectedOnly" xml:space="preserve">
+    <value>Liitä ohjain ja avaa muokkain sen kortista Ohjaimet-välilehdellä</value>
+  </data>
+  <data name="Ui.StickCalibrationText" xml:space="preserve">
+    <value>Liikuta sauvaa ja päästä irti. Kun se pysähtyy, paina Tallenna: sovellus muistaa etäisyyden keskeltä ja vähentää sen.</value>
+  </data>
+  <data name="Ui.DriftFound" xml:space="preserve">
+    <value>Havaittu ajelehtiminen: X {0}, Y {1}</value>
+  </data>
+  <data name="Ui.ConfirmPreset" xml:space="preserve">
+    <value>Profiilin nykyiset painikkeet ja asetukset korvataan</value>
+  </data>
+  <data name="Ui.PresetInverted" xml:space="preserve">
+    <value>Käännetty</value>
+  </data>
+  <data name="Ui.PresetRotate" xml:space="preserve">
+    <value>Kierrä 90°</value>
+  </data>
+  <data name="Ui.PresetRotateBack" xml:space="preserve">
+    <value>Kierrä -90°</value>
+  </data>
+  <data name="Ui.DPad" xml:space="preserve">
+    <value>Ristiohjain</value>
+  </data>
+  <data name="Ui.FaceButtons" xml:space="preserve">
+    <value>Toimintopainikkeet</value>
+  </data>
+  <data name="Ui.ArrowKeys" xml:space="preserve">
+    <value>Nuolinäppäimet</value>
+  </data>
+  <data name="Ui.DirUp" xml:space="preserve">
+    <value>{0} ylös</value>
+  </data>
+  <data name="Ui.DirDown" xml:space="preserve">
+    <value>{0} alas</value>
+  </data>
+  <data name="Ui.DirLeft" xml:space="preserve">
+    <value>{0} vasen</value>
+  </data>
+  <data name="Ui.DirRight" xml:space="preserve">
+    <value>{0} oikea</value>
+  </data>
+  <data name="Ui.RightKey" xml:space="preserve">
+    <value>Oikea {0}</value>
+  </data>
+  <data name="Ui.ArrowKey" xml:space="preserve">
+    <value>Nuoli</value>
+  </data>
+  <data name="Ui.PadMap" xml:space="preserve">
+    <value>Ohjaimen painikkeet</value>
+  </data>
+  <data name="Ui.PadMapHint" xml:space="preserve">
+    <value>Määritä toiminto napsauttamalla osaa. Oikea painike avaa valmiit sarjat</value>
+  </data>
+  <data name="Ui.Mappings" xml:space="preserve">
+    <value>Määritykset</value>
+  </data>
+  <data name="Ui.MappingsHint" xml:space="preserve">
+    <value>Muuta kaksoisnapsauttamalla</value>
+  </data>
+  <data name="Ui.Assign" xml:space="preserve">
+    <value>Määritä…</value>
+  </data>
+  <data name="Ui.AllAtOnce" xml:space="preserve">
+    <value>{0}: kaikki kerralla</value>
+  </data>
+  <data name="Ui.UnsavedText" xml:space="preserve">
+    <value>Suljetaanko muokkain tallentamatta?</value>
+  </data>
+  <data name="Ui.Gyroscope" xml:space="preserve">
+    <value>Gyroskooppi</value>
+  </data>
+  <data name="Ui.Accelerometer" xml:space="preserve">
+    <value>Kiihtyvyysanturi</value>
+  </data>
+  <data name="Ui.Calibrating" xml:space="preserve">
+    <value>Gyroskooppia kalibroidaan…</value>
+  </data>
+  <data name="Ui.ReadingsHint" xml:space="preserve">
+    <value>Ohjainta ei ole liitetty tai palvelu on pysäytetty</value>
+  </data>
+  <data name="Ui.PresetNone" xml:space="preserve">
+    <value>Tyhjä profiili</value>
+  </data>
+  <data name="Ui.TouchLeft" xml:space="preserve">
+    <value>Kosketuslevy, vasen</value>
+  </data>
+  <data name="Ui.TouchRight" xml:space="preserve">
+    <value>Kosketuslevy, oikea</value>
+  </data>
+  <data name="Ui.TouchMulti" xml:space="preserve">
+    <value>Kosketuslevy, kaksi sormea</value>
+  </data>
+  <data name="Ui.TouchUpper" xml:space="preserve">
+    <value>Kosketuslevy, yläosa</value>
+  </data>
+  <data name="Ui.TouchStarted" xml:space="preserve">
+    <value>Kosketus alkaa</value>
+  </data>
+  <data name="Ui.TouchEnded" xml:space="preserve">
+    <value>Kosketus päättyy</value>
+  </data>
+  <data name="Ui.FullPull" xml:space="preserve">
+    <value>{0} pohjaan</value>
+  </data>
+  <data name="Ui.StickPress" xml:space="preserve">
+    <value>{0} painettuna</value>
+  </data>
+  <data name="Ui.OuterRing" xml:space="preserve">
+    <value>{0}: ulkokehä</value>
+  </data>
+  <data name="Ui.FingerOnTouchpad" xml:space="preserve">
+    <value>Sormi kosketuslevyllä</value>
+  </data>
+  <data name="Ui.TwoFingers" xml:space="preserve">
+    <value>Kaksi sormea kosketuslevyllä</value>
+  </data>
+  <data name="Ui.Keyboard" xml:space="preserve">
+    <value>Näppäimistö</value>
+  </data>
+  <data name="Ui.MouseMove" xml:space="preserve">
+    <value>Hiiren liike</value>
+  </data>
+  <data name="Ui.WaitStep" xml:space="preserve">
+    <value>Odota {0} ms</value>
+  </data>
+  <data name="Ui.Action" xml:space="preserve">
+    <value>Toiminto</value>
+  </data>
+  <data name="Ui.SpecialAction" xml:space="preserve">
+    <value>Erikoistoiminto</value>
+  </data>
+  <data name="Ui.ProgramPath" xml:space="preserve">
+    <value>Ohjelma</value>
+  </data>
+  <data name="Ui.LoadedProfile" xml:space="preserve">
+    <value>Profiili</value>
+  </data>
+  <data name="Ui.KeyName" xml:space="preserve">
+    <value>Näppäin</value>
+  </data>
+  <data name="Ui.ModeDisabled" xml:space="preserve">
+    <value>Pois käytöstä</value>
+  </data>
+  <data name="Ui.ModeExclusive" xml:space="preserve">
+    <value>Vain yksi vaihe</value>
+  </data>
+  <data name="Ui.ModeHairTrigger" xml:space="preserve">
+    <value>Herkkä liipaisin</value>
+  </data>
+  <data name="Ui.HxPresetHairTrigger" xml:space="preserve">
+    <value>Herkkä liipaisin</value>
+  </data>
+  <data name="Ui.ModeHipFire" xml:space="preserve">
+    <value>Lonkalta ammunta</value>
+  </data>
+  <data name="Ui.ModeHipFireExclusive" xml:space="preserve">
+    <value>Lonkalta ammunta, yksi vaihe</value>
+  </data>
+  <data name="Ui.HxPresetFullClick" xml:space="preserve">
+    <value>Painallus pohjaan</value>
+  </data>
+  <data name="Ui.InputDelay" xml:space="preserve">
+    <value>Viive {0:0.0} ms</value>
+  </data>
+  <data name="UseDs3PitchRollSimTooltip" xml:space="preserve">
+    <value>Vain DualShock 3:lle, jossa ei ole täyttä gyroskooppia. Vaihtaa virtuaaliohjaimen DualShock 4:ksi ja käynnistää palvelun uudelleen tallennettaessa</value>
+  </data>
+  <data name="Ui.ProfileName" xml:space="preserve">
+    <value>Profiilin nimi</value>
+  </data>
+  <data name="Ui.SpecialActions" xml:space="preserve">
+    <value>Erikoistoiminnot</value>
+  </data>
+  <data name="Ui.RumbleLight" xml:space="preserve">
+    <value>Kevyt</value>
+  </data>
+  <data name="Ui.Create" xml:space="preserve">
+    <value>Luo</value>
+  </data>
+  <data name="Ui.MacroCreate" xml:space="preserve">
+    <value>Luo</value>
+  </data>
+  <data name="Ui.ExtraCreate" xml:space="preserve">
+    <value>Luo</value>
+  </data>
+  <data name="Ui.SaveFailed" xml:space="preserve">
+    <value>Tallennus epäonnistui: {0}</value>
+  </data>
+  <data name="Ui.PollMax" xml:space="preserve">
+    <value>Suurin</value>
+  </data>
+  <data name="Ui.MsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="Ui.HzShort" xml:space="preserve">
+    <value>Hz</value>
+  </data>
+  <data name="Ui.RumbleStop" xml:space="preserve">
+    <value>Lopeta tärinä, kun kulunut sekuntia</value>
+  </data>
+  <data name="Ui.ButtonMouse" xml:space="preserve">
+    <value>Painikkeilla ja sauvoilla ohjattu hiiri</value>
+  </data>
+  <data name="Ui.Brightness" xml:space="preserve">
+    <value>Kirkkaus</value>
+  </data>
+  <data name="Ui.ReserveTip" xml:space="preserve">
+    <value>Pysyvä: virtuaaliohjain jää järjestelmään, kun profiili vaihtuu tai ohjain irrotetaan. Dynaaminen: se poistetaan.</value>
+  </data>
+  <data name="Ui.XInputTip" xml:space="preserve">
+    <value>Pelaajan numero (1–4), jonka pelit näkevät virtuaalisessa Xbox 360:ssä. DualShock 4:ssä sitä ei ole</value>
+  </data>
+  <data name="Ui.GamepadTest" xml:space="preserve">
+    <value>Ohjaimen testi</value>
+  </data>
+  <data name="Ui.TestButtons" xml:space="preserve">
+    <value>Peliohjain</value>
+  </data>
+  <data name="Ui.UnknownGamepad" xml:space="preserve">
+    <value>Peliohjain</value>
+  </data>
+  <data name="Ui.TestDrift" xml:space="preserve">
+    <value>Ajelehtiminen</value>
+  </data>
+  <data name="Ui.LatencyHigh" xml:space="preserve">
+    <value>Viive on tavallista suurempi</value>
+  </data>
+  <data name="Ui.NothingPressed" xml:space="preserve">
+    <value>Paina painikkeita ja liikuta sauvoja</value>
+  </data>
+  <data name="Ui.Pressed" xml:space="preserve">
+    <value>Painettuna: {0}</value>
+  </data>
+  <data name="Ui.SystemView" xml:space="preserve">
+    <value>Järjestelmän näkymä</value>
+  </data>
+  <data name="Ui.SystemViewHint" xml:space="preserve">
+    <value>Kaikki Windowsin peliohjaimet. HidHidessä piilotetun ohjaimen näkevät vain siellä sallitut ohjelmat.</value>
+  </data>
+  <data name="Ui.SystemViewEmpty" xml:space="preserve">
+    <value>Järjestelmässä ei ole peliohjaimia</value>
+  </data>
+  <data name="Ui.Refresh" xml:space="preserve">
+    <value>Päivitä</value>
+  </data>
+  <data name="Ui.GamepadHidden" xml:space="preserve">
+    <value>Piilotettu</value>
+  </data>
+  <data name="Ui.GamepadSeen" xml:space="preserve">
+    <value>Näkyy peleille</value>
+  </data>
+  <data name="Ui.GamepadUnknown" xml:space="preserve">
+    <value>Tuntematon: HidHide on varattu</value>
+  </data>
+  <data name="Ui.DriftHint" xml:space="preserve">
+    <value>Aseta ohjain tasaiselle alustalle äläkä koske sauvoihin. Testi tallentaa niiden lepoasennon 10 sekunnin ajan.</value>
+  </data>
+  <data name="Ui.DriftStart" xml:space="preserve">
+    <value>Aloita ajelehtimistesti</value>
+  </data>
+  <data name="Ui.DriftAgain" xml:space="preserve">
+    <value>Toista testi</value>
+  </data>
+  <data name="Ui.DriftRunning" xml:space="preserve">
+    <value>Mitataan… {0} s jäljellä. Älä koske sauvoihin.</value>
+  </data>
+  <data name="Ui.DriftAverage" xml:space="preserve">
+    <value>Keskimääräinen ajelehtiminen</value>
+  </data>
+  <data name="Ui.DriftPeak" xml:space="preserve">
+    <value>Suurin ajelehtiminen</value>
+  </data>
+  <data name="Ui.DriftJitter" xml:space="preserve">
+    <value>Tärinä</value>
+  </data>
+  <data name="Ui.DriftPlace" xml:space="preserve">
+    <value>Kaukaisin piste</value>
+  </data>
+  <data name="Ui.DriftNone" xml:space="preserve">
+    <value>Ei ajelehtimista</value>
+  </data>
+  <data name="Ui.DriftNoneHint" xml:space="preserve">
+    <value>Sauva palaa keskelle.</value>
+  </data>
+  <data name="Ui.DriftSmall" xml:space="preserve">
+    <value>Lievä ajelehtiminen</value>
+  </data>
+  <data name="Ui.DriftSmallHint" xml:space="preserve">
+    <value>Tämä on yleistä. Muutaman prosentin kuollut alue piilottaa sen.</value>
+  </data>
+  <data name="Ui.DriftVisible" xml:space="preserve">
+    <value>Selvä ajelehtiminen</value>
+  </data>
+  <data name="Ui.DriftVisibleHint" xml:space="preserve">
+    <value>Hahmo voi liikkua itsestään. Suurenna profiilin kuollutta aluetta tai kalibroi sauva.</value>
+  </data>
+  <data name="Ui.DriftStrong" xml:space="preserve">
+    <value>Voimakas ajelehtiminen</value>
+  </data>
+  <data name="Ui.DriftStrongHint" xml:space="preserve">
+    <value>Sauva on kaukana keskeltä. Se on luultavasti puhdistettava tai vaihdettava.</value>
+  </data>
+  <data name="Ui.DriftMoved" xml:space="preserve">
+    <value>Sauva liikkui</value>
+  </data>
+  <data name="Ui.DriftMovedHint" xml:space="preserve">
+    <value>Tulos ei ole tarkka. Toista testi koskematta sauvoihin.</value>
+  </data>
+  <data name="Ui.MotorLeft" xml:space="preserve">
+    <value>Vasen moottori</value>
+  </data>
+  <data name="Ui.MotorLeftHint" xml:space="preserve">
+    <value>Voimakas, hidas tärinä</value>
+  </data>
+  <data name="Ui.MotorLeftFocus" xml:space="preserve">
+    <value>Tunnustele vasenta kahvaa: tämä moottori tärisee hitaasti ja syvästi.</value>
+  </data>
+  <data name="Ui.MotorRight" xml:space="preserve">
+    <value>Oikea moottori</value>
+  </data>
+  <data name="Ui.MotorRightHint" xml:space="preserve">
+    <value>Heikko, nopea tärinä</value>
+  </data>
+  <data name="Ui.MotorRightFocus" xml:space="preserve">
+    <value>Tunnustele oikeaa kahvaa: tämä moottori surisee hienosti ja nopeasti.</value>
+  </data>
+  <data name="Ui.MotorTip" xml:space="preserve">
+    <value>Napsauta moottoria tunteaksesi sen erikseen tai paina siinä näkyvää liipaisinta.</value>
+  </data>
+  <data name="Ui.MotorClear" xml:space="preserve">
+    <value>Toimii</value>
+  </data>
+  <data name="Ui.MotorWeak" xml:space="preserve">
+    <value>Heikko</value>
+  </data>
+  <data name="Ui.MotorRattle" xml:space="preserve">
+    <value>Kolisee</value>
+  </data>
+  <data name="Ui.MotorNothing" xml:space="preserve">
+    <value>Ei toimi</value>
+  </data>
+  <data name="Ui.RumbleAllGood" xml:space="preserve">
+    <value>Molemmat moottorit toimivat.</value>
+  </data>
+  <data name="Ui.RumbleProblem" xml:space="preserve">
+    <value>Valmis. Tulos näkyy moottorien korteissa.</value>
+  </data>
+  <data name="Ui.RumbleBegin" xml:space="preserve">
+    <value>Aloita tarkistus</value>
+  </data>
+  <data name="Ui.RumbleStep" xml:space="preserve">
+    <value>Moottori {0} / {1}</value>
+  </data>
+  <data name="Ui.RumbleFeel" xml:space="preserve">
+    <value>Tärisee nyt</value>
+  </data>
+  <data name="Ui.RumbleQuestion" xml:space="preserve">
+    <value>Mitä tunsit?</value>
+  </data>
+  <data name="Ui.RumbleRepeat" xml:space="preserve">
+    <value>Toista</value>
+  </data>
+  <data name="Ui.FeelClear" xml:space="preserve">
+    <value>Selvä tärinä</value>
+  </data>
+  <data name="Ui.FeelWeak" xml:space="preserve">
+    <value>Tuskin tuntuva</value>
+  </data>
+  <data name="Ui.FeelRattle" xml:space="preserve">
+    <value>Kolinaa tai hankausta</value>
+  </data>
+  <data name="Ui.FeelNothing" xml:space="preserve">
+    <value>Ei mitään</value>
+  </data>
+  <data name="Ui.RumbleAnswerTip" xml:space="preserve">
+    <value>Voit vastata ohjaimen painikkeilla.</value>
+  </data>
+  <data name="Ui.StepBack" xml:space="preserve">
+    <value>Takaisin</value>
+  </data>
+  <data name="Ui.GoBack" xml:space="preserve">
+    <value>Takaisin</value>
+  </data>
+  <data name="Ui.RumbleMode" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="Ui.HxStyle" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="Ui.RumbleModeKeys" xml:space="preserve">
+    <value>Vaihda tilaa</value>
+  </data>
+  <data name="Ui.RumbleSteady" xml:space="preserve">
+    <value>Tasainen</value>
+  </data>
+  <data name="Ui.RumbleSteadyHint" xml:space="preserve">
+    <value>Tasainen tärinä valitulla voimalla.</value>
+  </data>
+  <data name="Ui.RumbleBeat" xml:space="preserve">
+    <value>Sykäykset</value>
+  </data>
+  <data name="Ui.RumbleBeatHint" xml:space="preserve">
+    <value>Lyhyitä sykäyksiä peräkkäin.</value>
+  </data>
+  <data name="Ui.RumbleHeart" xml:space="preserve">
+    <value>Sydämenlyönti</value>
+  </data>
+  <data name="Ui.RumbleHeartHint" xml:space="preserve">
+    <value>Kaksi lyhyttä lyöntiä ja tauko.</value>
+  </data>
+  <data name="Ui.RumbleRamp" xml:space="preserve">
+    <value>Nouseva</value>
+  </data>
+  <data name="Ui.RumbleRampHint" xml:space="preserve">
+    <value>Nousee nollasta valittuun voimaan: näyttää, milloin moottori alkaa pyöriä tai kolista.</value>
+  </data>
+  <data name="Ui.RumbleSides" xml:space="preserve">
+    <value>Vasen ja oikea</value>
+  </data>
+  <data name="Ui.RumbleSidesHint" xml:space="preserve">
+    <value>Moottorit toimivat vuorotellen.</value>
+  </data>
+  <data name="Ui.RumbleHit" xml:space="preserve">
+    <value>Isku</value>
+  </data>
+  <data name="Ui.RumbleHitHint" xml:space="preserve">
+    <value>Terävä isku, joka vaimenee nopeasti.</value>
+  </data>
+  <data name="Ui.RumbleTurnOn" xml:space="preserve">
+    <value>Tärinä päälle</value>
+  </data>
+  <data name="Ui.RumbleTurnOff" xml:space="preserve">
+    <value>Tärinä pois</value>
+  </data>
+  <data name="Ui.RumbleManualTip" xml:space="preserve">
+    <value>Säätimiä voi liikuttaa tärinän aikana. Se loppuu itsestään 30 sekunnin kuluttua. L2 ja R2 ohjaavat omia moottoreitaan: mitä kovemmin painat, sitä voimakkaampi tärinä.</value>
+  </data>
+  <data name="Ui.RumblePulse" xml:space="preserve">
+    <value>Kevyt tärinä</value>
+  </data>
+  <data name="Ui.RumbleMedium" xml:space="preserve">
+    <value>Keskitason tärinä</value>
+  </data>
+  <data name="Ui.RumbleStrong" xml:space="preserve">
+    <value>Voimakas tärinä</value>
+  </data>
+  <data name="Ui.TouchCoverage" xml:space="preserve">
+    <value>Katettu pinta</value>
+  </data>
+  <data name="Ui.TouchFingers" xml:space="preserve">
+    <value>Sormia (nyt / enint.)</value>
+  </data>
+  <data name="Ui.TouchClicks" xml:space="preserve">
+    <value>Napsautuksia</value>
+  </data>
+  <data name="Ui.DegreesPerSecond" xml:space="preserve">
+    <value>{0:0.0} °/s</value>
+  </data>
+  <data name="Ui.GyroLevel" xml:space="preserve">
+    <value>Suorista</value>
+  </data>
+  <data name="Ui.GyroLevelTip" xml:space="preserve">
+    <value>Pidä nykyistä suuntaa suoraan eteenpäin</value>
+  </data>
+  <data name="Ui.GyroMove" xml:space="preserve">
+    <value>Kallista ja käännä ohjainta: mallin pitäisi seurata liikkeitäsi.</value>
+  </data>
+  <data name="Ui.GyroStill" xml:space="preserve">
+    <value>Ohjain on paikallaan. Gyroskooppi näyttää {0:0.0} °/s, mikä on normaalia.</value>
+  </data>
+  <data name="Ui.GyroDrifts" xml:space="preserve">
+    <value>Ohjain on paikallaan, mutta gyroskooppi näyttää {0:0.0} °/s. Kalibroi se.</value>
+  </data>
+  <data name="Ui.GyroNone" xml:space="preserve">
+    <value>Ohjain ei lähetä liiketietoja.</value>
+  </data>
+  <data name="Ui.GyroWait" xml:space="preserve">
+    <value>Laske ohjain hetkeksi: gyroskooppi kalibroituu itsestään.</value>
+  </data>
+  <data name="Ui.MovePitch" xml:space="preserve">
+    <value>Nyökkäys</value>
+  </data>
+  <data name="Ui.MoveYaw" xml:space="preserve">
+    <value>Kääntö</value>
+  </data>
+  <data name="Ui.MoveRoll" xml:space="preserve">
+    <value>Kallistus</value>
+  </data>
+  <data name="Ui.AccelX" xml:space="preserve">
+    <value>Vasen-oikea (X)</value>
+  </data>
+  <data name="Ui.AccelY" xml:space="preserve">
+    <value>Ylös-alas (Y)</value>
+  </data>
+  <data name="Ui.AccelZ" xml:space="preserve">
+    <value>Eteen-taakse (Z)</value>
+  </data>
+  <data name="Ui.PadUniversal" xml:space="preserve">
+    <value>Yhteensä</value>
+  </data>
+  <data name="Ui.PadPicture" xml:space="preserve">
+    <value>Näytettävä ohjain</value>
+  </data>
+  <data name="Ui.UsbipInfo" xml:space="preserve">
+    <value>Virtuaalinen DualSense / Edge ja muita. Tietokone on käynnistettävä uudelleen</value>
+  </data>
+  <data name="Ui.Uninstall" xml:space="preserve">
+    <value>Poista asennus</value>
+  </data>
+  <data name="Ui.Uninstalling" xml:space="preserve">
+    <value>Poistetaan…</value>
+  </data>
+  <data name="Ui.UninstallText" xml:space="preserve">
+    <value>Poistetaanko {0}? Sen oma poisto-ohjelma avautuu. Windows on ehkä käynnistettävä uudelleen sen jälkeen.</value>
+  </data>
+  <data name="Ui.UninstallMissing" xml:space="preserve">
+    <value>Windowsissa ei ole poisto-ohjelmaa kohteelle {0}: merkintä on voinut kadota järjestelmän päivityksessä. Paina ”Asenna uudelleen” ja sitten ”Poista asennus”.</value>
+  </data>
+  <data name="Ui.DriverAuto" xml:space="preserve">
+    <value>Automaattinen: {0}</value>
+  </data>
+  <data name="Ui.DriverBox" xml:space="preserve">
+    <value>Virtuaaliohjaimen ajuri</value>
+  </data>
+  <data name="Ui.DriverBoxTip" xml:space="preserve">
+    <value>Virtuaalisten Xbox 360:n ja DS4:n ajuri. Käytössä: {0}</value>
+  </data>
+  <data name="Ui.MicButton" xml:space="preserve">
+    <value>Mikrofoni</value>
+  </data>
+  <data name="Ui.PaddleLeft" xml:space="preserve">
+    <value>Vasen takapainike</value>
+  </data>
+  <data name="Ui.PaddleRight" xml:space="preserve">
+    <value>Oikea takapainike</value>
+  </data>
+  <data name="Ui.PadNeedsUsbip" xml:space="preserve">
+    <value>Vaatii usbip-win2-ajurin. Ilman sitä käytetään Xbox 360:tä tai DualShock 4:ää</value>
+  </data>
+  <data name="Ui.HxTab" xml:space="preserve">
+    <value>Haptiikka</value>
+  </data>
+  <data name="Ui.HxTriggers" xml:space="preserve">
+    <value>Mukautuvat liipaisimet</value>
+  </data>
+  <data name="Ui.HxOnlyDualSense" xml:space="preserve">
+    <value>Mukautuvat liipaisimet ovat vain DualSensessa ja DualSense Edgessä. Muissa ohjaimissa nämä asetukset eivät tee mitään</value>
+  </data>
+  <data name="Ui.HxNeedsVirtual" xml:space="preserve">
+    <value>Pelit lähettävät liipaisintehosteita vain DualSenselle. Saat ne valitsemalla profiilissa virtuaalisen DualSensen. Profiilin tehosteet toimivat minkä tahansa virtuaaliohjaimen kanssa</value>
+  </data>
+  <data name="Ui.HxGameTriggers" xml:space="preserve">
+    <value>Pelin tehosteet</value>
+  </data>
+  <data name="Ui.HxGameTriggersTip" xml:space="preserve">
+    <value>Pelit lähettävät niitä, kun profiili käyttää virtuaalista DualSensea</value>
+  </data>
+  <data name="Ui.HxPriority" xml:space="preserve">
+    <value>Kun sekä peli että profiili asettavat tehosteen</value>
+  </data>
+  <data name="Ui.HxGameFirst" xml:space="preserve">
+    <value>Peli ensin</value>
+  </data>
+  <data name="Ui.HxProfileFirst" xml:space="preserve">
+    <value>Profiili ensin</value>
+  </data>
+  <data name="Ui.HxShake" xml:space="preserve">
+    <value>Liipaisimet tärisevät pelin tärinän mukana</value>
+  </data>
+  <data name="Ui.HxRightOnly" xml:space="preserve">
+    <value>Vain R2</value>
+  </data>
+  <data name="Ui.HxLeftOnly" xml:space="preserve">
+    <value>Vain L2</value>
+  </data>
+  <data name="Ui.HxShakeTip" xml:space="preserve">
+    <value>Liipaisin tärisee kahvojen mukana voimakkaamman moottorin voimalla. Sen ajan tämä korvaa liipaisimen oman tehosteen</value>
+  </data>
+  <data name="Ui.HxBothTriggers" xml:space="preserve">
+    <value>Molemmat liipaisimet</value>
+  </data>
+  <data name="Ui.HxPreset" xml:space="preserve">
+    <value>Valmis tehoste</value>
+  </data>
+  <data name="Ui.HxPresetNone" xml:space="preserve">
+    <value>Ei valittu</value>
+  </data>
+  <data name="Ui.HxPresetBalancedWeapon" xml:space="preserve">
+    <value>Tavallinen ase</value>
+  </data>
+  <data name="Ui.HxPresetSoftResistance" xml:space="preserve">
+    <value>Pehmeä vastus</value>
+  </data>
+  <data name="Ui.HxPresetFirmResistance" xml:space="preserve">
+    <value>Kova vastus</value>
+  </data>
+  <data name="Ui.HxPresetPistolBreak" xml:space="preserve">
+    <value>Pistooli</value>
+  </data>
+  <data name="Ui.HxPresetRifleBreak" xml:space="preserve">
+    <value>Kivääri</value>
+  </data>
+  <data name="Ui.HxPresetMachineGun" xml:space="preserve">
+    <value>Konekivääri</value>
+  </data>
+  <data name="Ui.HxKindMachineGun" xml:space="preserve">
+    <value>Konekivääri</value>
+  </data>
+  <data name="Ui.HxPresetRoadTexture" xml:space="preserve">
+    <value>Tien pinta</value>
+  </data>
+  <data name="Ui.HxEffect" xml:space="preserve">
+    <value>Tehoste</value>
+  </data>
+  <data name="Ui.HxNoEffect" xml:space="preserve">
+    <value>Ei tehostetta</value>
+  </data>
+  <data name="Ui.HxKindNone" xml:space="preserve">
+    <value>Ei tehostetta</value>
+  </data>
+  <data name="Ui.HxResistance" xml:space="preserve">
+    <value>Vastus</value>
+  </data>
+  <data name="Ui.HxKindResistance" xml:space="preserve">
+    <value>Vastus</value>
+  </data>
+  <data name="Ui.HxWeapon" xml:space="preserve">
+    <value>Ase</value>
+  </data>
+  <data name="Ui.HxKindWeapon" xml:space="preserve">
+    <value>Ase</value>
+  </data>
+  <data name="Ui.HxSlope" xml:space="preserve">
+    <value>Nouseva</value>
+  </data>
+  <data name="Ui.HxBow" xml:space="preserve">
+    <value>Jousi</value>
+  </data>
+  <data name="Ui.HxKindBow" xml:space="preserve">
+    <value>Jousi</value>
+  </data>
+  <data name="Ui.HxCaptured" xml:space="preserve">
+    <value>Otettu pelistä</value>
+  </data>
+  <data name="Ui.HxStrength" xml:space="preserve">
+    <value>Voima, %</value>
+  </data>
+  <data name="Ui.HxStart" xml:space="preserve">
+    <value>Alku</value>
+  </data>
+  <data name="Ui.HxEnd" xml:space="preserve">
+    <value>Loppu</value>
+  </data>
+  <data name="Ui.HxTestStart" xml:space="preserve">
+    <value>Aloita testi</value>
+  </data>
+  <data name="Ui.HxTestStop" xml:space="preserve">
+    <value>Lopeta testi</value>
+  </data>
+  <data name="Ui.HxTestTip" xml:space="preserve">
+    <value>Ohjaimen liipaisimet saavat taulukon tehosteet, vaikka profiili ei olisi käytössä. Painikkeet ja liipaisimet eivät sillä aikaa tee muuta</value>
+  </data>
+  <data name="Ui.HxStrength8" xml:space="preserve">
+    <value>Voima (1–8)</value>
+  </data>
+  <data name="Ui.HxEndStrength" xml:space="preserve">
+    <value>Voima lopussa (1–8)</value>
+  </data>
+  <data name="Ui.HxSnap" xml:space="preserve">
+    <value>Rekyylin voima (1–8)</value>
+  </data>
+  <data name="Ui.HxFrequency" xml:space="preserve">
+    <value>Taajuus, Hz</value>
+  </data>
+  <data name="Ui.HxCaptureTip" xml:space="preserve">
+    <value>Aiheuta tehoste pelissä ja paina sitten painiketta</value>
+  </data>
+  <data name="Ui.HxCapture" xml:space="preserve">
+    <value>Ota pelin viimeisin tehoste</value>
+  </data>
+  <data name="Ui.HxNothingCaptured" xml:space="preserve">
+    <value>Peli ei ole vielä lähettänyt tehosteita. Profiilin on käytettävä virtuaalista DualSensea</value>
+  </data>
+  <data name="Ui.HxGameHaptics" xml:space="preserve">
+    <value>HD-tärinä äänen kautta</value>
+  </data>
+  <data name="Ui.HxGameHapticsTip" xml:space="preserve">
+    <value>Pelit lähettävät sen äänenä. DualSense toistaa sen suoraan, muut ohjaimet käyttävät tavallisia moottoreita</value>
+  </data>
+  <data name="Ui.HxSmooth" xml:space="preserve">
+    <value>Pehmeä tavallinen tärinä</value>
+  </data>
+  <data name="Ui.HxSmoothTip" xml:space="preserve">
+    <value>DualSense soittaa kaksi ääntä moottorien jäljittelyn sijaan</value>
+  </data>
+  <data name="Ui.HxSmoothStrength" xml:space="preserve">
+    <value>Pehmeän tärinän voima, %</value>
+  </data>
+  <data name="Ui.HxSound" xml:space="preserve">
+    <value>Tärinä äänestä</value>
+  </data>
+  <data name="Ui.HxSoundNote" xml:space="preserve">
+    <value>Ohjain tärisee basson mukana: räjähdykset, moottorit, musiikki. Toimii kaikilla ohjaimilla</value>
+  </data>
+  <data name="Ui.HxSource" xml:space="preserve">
+    <value>Mitä kuunnellaan</value>
+  </data>
+  <data name="Ui.HxAllSound" xml:space="preserve">
+    <value>Kaikki ohjelmat</value>
+  </data>
+  <data name="Ui.HxForeground" xml:space="preserve">
+    <value>Aktiivinen ikkuna</value>
+  </data>
+  <data name="Ui.HxFullScreen" xml:space="preserve">
+    <value>Koko näytön ikkuna</value>
+  </data>
+  <data name="Ui.HxSmoothnessNote" xml:space="preserve">
+    <value>Pienempi antaa erillisiä iskuja, suurempi jatkuvaa jyrinää</value>
+  </data>
+  <data name="Ui.HxMix" xml:space="preserve">
+    <value>Kun peli itse tärisyttää</value>
+  </data>
+  <data name="Ui.HxWhenSilent" xml:space="preserve">
+    <value>Ole hiljaa</value>
+  </data>
+  <data name="Ui.HxTogether" xml:space="preserve">
+    <value>Lisää päälle</value>
+  </data>
+  <data name="Ui.HxReplace" xml:space="preserve">
+    <value>Korvaa</value>
+  </data>
+  <data name="Ui.HxTone" xml:space="preserve">
+    <value>Tasainen hurina</value>
+  </data>
+  <data name="Ui.HxBass" xml:space="preserve">
+    <value>Basso</value>
+  </data>
+  <data name="Ui.HxResponse" xml:space="preserve">
+    <value>Iskujen vahvistus, %</value>
+  </data>
+  <data name="Ui.HxFullRange" xml:space="preserve">
+    <value>Kaikki ääni</value>
+  </data>
+  <data name="Ui.HxHitsOnly" xml:space="preserve">
+    <value>Vain iskut</value>
+  </data>
+  <data name="Ui.HxCutoff" xml:space="preserve">
+    <value>Taajuudet enintään, Hz</value>
+  </data>
+  <data name="Ui.HxSmoothness" xml:space="preserve">
+    <value>Pehmeys, ms</value>
+  </data>
+  <data name="Ui.HxGate" xml:space="preserve">
+    <value>Hiljaisuuden kynnys, %</value>
+  </data>
+  <data name="Ui.HxFromGame" xml:space="preserve">
+    <value>Pelistä</value>
+  </data>
+  <data name="Ui.HxFromSound" xml:space="preserve">
+    <value>Äänestä</value>
+  </data>
+  <data name="Ui.HxMotors" xml:space="preserve">
+    <value>Moottorit</value>
+  </data>
+  <data name="Ui.HxTestNoGame" xml:space="preserve">
+    <value>Näet pelin tehosteet valitsemalla profiilissa virtuaalisen DualSensen</value>
+  </data>
+  <data name="Ui.HxKindGallop" xml:space="preserve">
+    <value>Laukka</value>
+  </data>
+  <data name="Ui.HxKindVibration" xml:space="preserve">
+    <value>Tärinä</value>
+  </data>
+  <data name="Ui.HxKindOther" xml:space="preserve">
+    <value>Muu tehoste</value>
+  </data>
+  <data name="Ui.HxOwnerNone" xml:space="preserve">
+    <value>Ei asetettu</value>
+  </data>
+  <data name="Ui.HxOwnerGame" xml:space="preserve">
+    <value>Pelin asettama</value>
+  </data>
+  <data name="Ui.HxOwnerProfile" xml:space="preserve">
+    <value>Profiilin asettama</value>
+  </data>
+  <data name="Ui.HxOwnerRumble" xml:space="preserve">
+    <value>Seuraa pelin tärinää</value>
+  </data>
+  <data name="Ui.SupportTip" xml:space="preserve">
+    <value>Tuki kytkeytyy itsestään, kun liität ohjaimen ensimmäisen kerran. Poista se käytöstä, jos ohjainta hallitsee toinen ohjelma, kuten Steam</value>
+  </data>
+  <data name="Ui.Advanced" xml:space="preserve">
+    <value>Lisäasetukset</value>
+  </data>
+  <data name="Ui.SteamFolderTip" xml:space="preserve">
+    <value>Ylimääräinen pelikansio. Steam-kirjastot löytyvät ilman sitäkin</value>
+  </data>
+  <data name="Ui.AbsMonitorTip" xml:space="preserve">
+    <value>Näyttö, jolla kohdistin liikkuu. Vaikuttaa vain, jos profiilin kosketuslevy on absoluuttisen hiiren tilassa tai toiminto on määritetty sauvalle tai painikkeelle</value>
+  </data>
+  <data name="Ui.PrimaryMonitor" xml:space="preserve">
+    <value>ensisijainen</value>
+  </data>
+  <data name="Ui.OscTip" xml:space="preserve">
+    <value>OSC on musiikki- ja lavaohjelmien verkkoprotokolla. Sen avulla toinen ohjelma voi painaa ohjaimen painikkeita ja vastaanottaa sen syötteen</value>
+  </data>
+  <data name="Ui.UdpTip" xml:space="preserve">
+    <value>Lähettää gyroskoopin ja painikkeet DSU:ta (Cemuhook) tukeville ohjelmille: emulaattoreille Cemu, Dolphin ja Ryujinx</value>
+  </data>
+  <data name="Ui.Dsx" xml:space="preserve">
+    <value>DSX-pelimodit</value>
+  </data>
+  <data name="Ui.DsxTip" xml:space="preserve">
+    <value>DSX-sovellukselle tehdyt modit ohjaavat liipaisimia ja valoa. Liipaisimet vaativat DualSensen, valon väri vaihtuu myös DualShock 4:ssä</value>
+  </data>
+  <data name="Ui.DsxEnable" xml:space="preserve">
+    <value>Ota vastaan modien komentoja</value>
+  </data>
+  <data name="Ui.DsxPortTip" xml:space="preserve">
+    <value>Sama kuin modissa, yleensä 6969</value>
+  </data>
+  <data name="Ui.DsxOff" xml:space="preserve">
+    <value>Pois</value>
+  </data>
+  <data name="Ui.DsxListening" xml:space="preserve">
+    <value>Valmiina osoitteessa 127.0.0.1, portti {0}</value>
+  </data>
+  <data name="Ui.DsxPortBusy" xml:space="preserve">
+    <value>Porttia {0} käyttää toinen ohjelma, esimerkiksi DSX tai toinen DS4Windowsin versio. Sulje se tai valitse toinen numero</value>
+  </data>
+  <data name="Ui.HxOwnerMod" xml:space="preserve">
+    <value>Modin asettama</value>
+  </data>
+  <data name="Ui.LinkProfileTip" xml:space="preserve">
+    <value>Ohjain aloittaa aina valitulla profiililla, vaikka se liitettäisiin toisena tai toisen jälkeen</value>
+  </data>
+  <data name="Ui.PadHide" xml:space="preserve">
+    <value>Piilota ohjain</value>
+  </data>
+  <data name="Ui.PadHideTip" xml:space="preserve">
+    <value>Pelit näkevät vain virtuaaliohjaimen, joten syöte ei tule kahteen kertaan</value>
+  </data>
+  <data name="Ui.Emulation" xml:space="preserve">
+    <value>Emuloitu ohjain</value>
+  </data>
+  <data name="Ui.EmulationTip" xml:space="preserve">
+    <value>Ohjain, jonka pelit näkevät. Tallennetaan profiiliin</value>
+  </data>
+  <data name="Ui.NoEmulation" xml:space="preserve">
+    <value>Ei emulointia</value>
+  </data>
+  <data name="Ui.CustomLight" xml:space="preserve">
+    <value>Oma valo</value>
+  </data>
+  <data name="Ui.CustomLightTip" xml:space="preserve">
+    <value>Vain tämän ohjaimen väri profiilin värin sijaan</value>
+  </data>
+  <data name="Ui.EditProfile" xml:space="preserve">
+    <value>Muokkaa profiilia</value>
+  </data>
+  <data name="Ui.Red" xml:space="preserve">
+    <value>Punainen</value>
+  </data>
+  <data name="Ui.Green" xml:space="preserve">
+    <value>Vihreä</value>
+  </data>
+  <data name="Ui.Blue" xml:space="preserve">
+    <value>Sininen</value>
+  </data>
+  <data name="Ui.ColorPresets" xml:space="preserve">
+    <value>Valmiit värit</value>
+  </data>
+  <data name="Ui.FindChoose" xml:space="preserve">
+    <value>Valitse ohjelmat, jotka tarvitsevat oman profiilin</value>
+  </data>
+  <data name="Ui.FindAdd" xml:space="preserve">
+    <value>Lisää</value>
+  </data>
+  <data name="Ui.FindNothing" xml:space="preserve">
+    <value>Uusia ohjelmia ei löytynyt</value>
+  </data>
+  <data name="Ui.FindDenied" xml:space="preserve">
+    <value>Windows ei sallinut näiden kansioiden lukemista, joten niiden ohjelmat ohitettiin:
+{0}</value>
+  </data>
+  <data name="Ui.HideFromList" xml:space="preserve">
+    <value>Piilota</value>
+  </data>
+  <data name="Ui.AddPinned" xml:space="preserve">
+    <value>Lisää Käynnistä-valikkoon kiinnitetyt ohjelmat</value>
+  </data>
+  <data name="Ui.RecordPress" xml:space="preserve">
+    <value>Paina ohjaimen painikkeita…</value>
+  </data>
+  <data name="Ui.RecordNoPad" xml:space="preserve">
+    <value>Liitä ensin ohjain ja käynnistä palvelu.</value>
+  </data>
+  <data name="Ui.ReturnButtons" xml:space="preserve">
+    <value>Painikkeet, jotka palauttavat edellisen profiilin</value>
+  </data>
+  <data name="Ui.ReleaseButtons" xml:space="preserve">
+    <value>Painikkeet, jotka vapauttavat näppäimen</value>
+  </data>
+  <data name="Ui.ReturnOnReleaseNote" xml:space="preserve">
+    <value>Profiili on käytössä vain, kun painikkeita pidetään pohjassa</value>
+  </data>
+  <data name="Ui.WheelCalibrationNote" xml:space="preserve">
+    <value>Gyroskooppi-osion ratille: keskikohta, 90° vasemmalle ja oikealle</value>
+  </data>
+  <data name="Ui.GyroActionNote" xml:space="preserve">
+    <value>Aseta ohjain tasaiselle alustalle: ajelehtiminen mitataan uudelleen</value>
+  </data>
+  <data name="Ui.NotRecorded" xml:space="preserve">
+    <value>Ei tallennettu</value>
+  </data>
+  <data name="Ui.MacroScanCodeNote" xml:space="preserve">
+    <value>Peleille, jotka ohittavat tavalliset näppäinpainallukset</value>
+  </data>
+  <data name="Ui.MacroReleaseNote" xml:space="preserve">
+    <value>Makro alkaa, kun laukaisinpainikkeet vapautetaan</value>
+  </data>
+  <data name="Ui.MacroSyncNote" xml:space="preserve">
+    <value>Samojen painikkeiden makrot suoritetaan vuorotellen, ei yhtä aikaa</value>
+  </data>
+  <data name="Ui.MacroKeepKeysNote" xml:space="preserve">
+    <value>Makron pohjaan jättämät näppäimet pysyvät pohjassa sen jälkeenkin</value>
+  </data>
+  <data name="Ui.MacroRepeatNote" xml:space="preserve">
+    <value>Makro alkaa alusta niin kauan kuin laukaisinpainikkeita pidetään</value>
+  </data>
+  <data name="Ui.MacroEdit" xml:space="preserve">
+    <value>Muokkaa</value>
+  </data>
+  <data name="Ui.MacroPlay" xml:space="preserve">
+    <value>Suorita makro</value>
+  </data>
+  <data name="Ui.MacroStop" xml:space="preserve">
+    <value>Pysäytä makro</value>
+  </data>
+  <data name="Ui.MacroCountdown" xml:space="preserve">
+    <value>Siirry oikeaan ikkunaan: {0}</value>
+  </data>
+  <data name="Ui.Link" xml:space="preserve">
+    <value>Yhdistä</value>
+  </data>
+  <data name="Ui.Sticks" xml:space="preserve">
+    <value>Sauvat</value>
+  </data>
+  <data name="Ui.TriggersTab" xml:space="preserve">
+    <value>Liipaisimet</value>
+  </data>
+  <data name="Ui.Find" xml:space="preserve">
+    <value>Etsi</value>
+  </data>
+  <data name="Ui.HxTake" xml:space="preserve">
+    <value>Ota</value>
+  </data>
+  <data name="Ui.HxCurve" xml:space="preserve">
+    <value>Voima liipaisimen matkalla</value>
+  </data>
+  <data name="Ui.TiltX" xml:space="preserve">
+    <value>X: vasen / oikea</value>
+  </data>
+  <data name="Ui.TiltZ" xml:space="preserve">
+    <value>Z: eteen / taakse</value>
+  </data>
+  <data name="Ui.Use" xml:space="preserve">
+    <value>Käytä</value>
+  </data>
+  <data name="Ui.CurveType" xml:space="preserve">
+    <value>Käyrän tyyppi</value>
+  </data>
+  <data name="Ui.OuterInvert" xml:space="preserve">
+    <value>Käännä ulkokehä</value>
+  </data>
+  <data name="DeltaAcceleration" xml:space="preserve">
+    <value>Hiiren kiihdytys nopeassa liikkeessä</value>
+  </data>
+  <data name="EasingDuration" xml:space="preserve">
+    <value>Hidastumisaika, s</value>
+  </data>
+  <data name="Ui.InvertHorizontal" xml:space="preserve">
+    <value>Vaakasuunnassa</value>
+  </data>
+  <data name="Ui.InvertVertical" xml:space="preserve">
+    <value>Pystysuunnassa</value>
+  </data>
+  <data name="Ui.InvertBoth" xml:space="preserve">
+    <value>Molemmat akselit</value>
+  </data>
+  <data name="Ui.XAxisNote" xml:space="preserve">
+    <value>Mikä ohjaimen liike tekee sen</value>
+  </data>
+  <data name="Ui.TurnsGyroNote" xml:space="preserve">
+    <value>Pois: painikkeet keskeyttävät sen</value>
+  </data>
+  <data name="Ui.GyroToggle" xml:space="preserve">
+    <value>Päälle yhdellä painalluksella</value>
+  </data>
+  <data name="Ui.GyroToggleNote" xml:space="preserve">
+    <value>Sammuta painamalla uudelleen. Painiketta ei tarvitse pitää pohjassa</value>
+  </data>
+  <data name="Ui.WheelNote" xml:space="preserve">
+    <value>Ohjaimen kallistus kääntää rattia. Valitse akseli, jolle se lähetetään</value>
+  </data>
+  <data name="Ui.WheelCalibration" xml:space="preserve">
+    <value>Ratin kalibrointi</value>
+  </data>
+  <data name="Ui.GyroDeadZoneNote" xml:space="preserve">
+    <value>Hitaat liikkeet, jotka ohitetaan</value>
+  </data>
+  <data name="Ui.GyroJitterNote" xml:space="preserve">
+    <value>Pehmentää pieniä liikkeitä, jotta käsien tärinä ei häiritse</value>
+  </data>
+  <data name="Ui.StickDeadZoneNote" xml:space="preserve">
+    <value>Nopeus, jolla sauva alkaa liikkua</value>
+  </data>
+  <data name="Ui.StickMaxZoneNote" xml:space="preserve">
+    <value>Nopeus, jolla se on täysin käännetty</value>
+  </data>
+  <data name="Ui.MinimumNote" xml:space="preserve">
+    <value>Pienin kallistus, jolla pelin kuollut alue ylittyy</value>
+  </data>
+  <data name="Ui.SwipeSpeedNote" xml:space="preserve">
+    <value>Hitaampia liikkeitä ei lasketa pyyhkäisyiksi</value>
+  </data>
+  <data name="Ui.PassClickNote" xml:space="preserve">
+    <value>Jos emuloidaan DualShock 4:ää tai DualSensea</value>
+  </data>
+  <data name="Ui.TouchTapNote" xml:space="preserve">
+    <value>Lyhyt napautus painaa hiiren vasenta painiketta</value>
+  </data>
+  <data name="Ui.StickTrackballNote" xml:space="preserve">
+    <value>Sauva ei palaa heti, kun sormi nostetaan</value>
+  </data>
+  <data name="Ui.AbsZoneNote" xml:space="preserve">
+    <value>Mikä osa kosketuslevystä vastaa koko näyttöä</value>
+  </data>
+  <data name="Ui.Unchanged" xml:space="preserve">
+    <value>Ennallaan</value>
+  </data>
+  <data name="Ui.RainbowNote" xml:space="preserve">
+    <value>Värit vaihtuvat kierrossa</value>
+  </data>
+  <data name="Ui.DebouncingNote" xml:space="preserve">
+    <value>Auttaa, kun kulunut painike painaa kahdesti</value>
+  </data>
+  <data name="Ui.PollRateNote" xml:space="preserve">
+    <value>Tulee voimaan tallennettaessa</value>
+  </data>
+  <data name="Ui.LaunchProgram" xml:space="preserve">
+    <value>Käynnistä ohjelma</value>
+  </data>
+  <data name="Ui.LaunchProgramNote" xml:space="preserve">
+    <value>Yhdessä tämän profiilin kanssa</value>
+  </data>
+  <data name="Ui.DualSenseRumble" xml:space="preserve">
+    <value>DualSensen tärinä</value>
+  </data>
+  <data name="Ui.EmulatedNote" xml:space="preserve">
+    <value>Minkä ohjaimen pelit näkevät. Tulee voimaan tallennettaessa</value>
+  </data>
+  <data name="Ui.HapticPowerNote" xml:space="preserve">
+    <value>Säädetään itse ohjaimessa</value>
+  </data>
+  <data name="Ui.ColorByBatteryNote" xml:space="preserve">
+    <value>Väri vaihtuu pehmeästi akun tyhjentyessä. Sateenkaaren värit haalistuvat</value>
+  </data>
+  <data name="Ui.HxCardNote" xml:space="preserve">
+    <value>Muuttaa profiilia ja vaikuttaa heti</value>
+  </data>
+  <data name="Ui.MotorTest" xml:space="preserve">
+    <value>Moottoritesti</value>
+  </data>
+  <data name="Ui.MotorTestNote" xml:space="preserve">
+    <value>Seuraavaan painallukseen tai alla olevan ajan loppuun. Vaatii ohjaimen</value>
+  </data>
+  <data name="Ui.MotorStrong" xml:space="preserve">
+    <value>Voimakas</value>
+  </data>
+  <data name="Ui.MotorSoft" xml:space="preserve">
+    <value>Heikko</value>
+  </data>
+  <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
+    <value>Virtuaaliohjaimen liipaisimet</value>
+  </data>
+  <data name="Ui.NoModifier" xml:space="preserve">
+    <value>Ei muokkauspainiketta</value>
+  </data>
+  <data name="Ui.ActionTitle" xml:space="preserve">
+    <value>{0} — nyt {1}</value>
+  </data>
+  <data name="Ui.MouseMoveNote" xml:space="preserve">
+    <value>Osoitin liikkuu, kun painiketta tai sauvaa pidetään</value>
+  </data>
+  <data name="Ui.MousePlace" xml:space="preserve">
+    <value>Paikka näytöllä</value>
+  </data>
+  <data name="Ui.MousePlaceNote" xml:space="preserve">
+    <value>Osoitin seuraa sauvan asentoa</value>
+  </data>
+  <data name="Ui.ExtraRumble" xml:space="preserve">
+    <value>Tärinä, kun painike on pohjassa</value>
+  </data>
+  <data name="Ui.StrongMotor" xml:space="preserve">
+    <value>Voimakas moottori, %</value>
+  </data>
+  <data name="Ui.WeakMotor" xml:space="preserve">
+    <value>Heikko moottori, %</value>
+  </data>
+  <data name="Ui.ExtraCheck" xml:space="preserve">
+    <value>Kokeile</value>
+  </data>
+  <data name="Ui.ExtraCheckNote" xml:space="preserve">
+    <value>Vaatii liitetyn ohjaimen</value>
+  </data>
+  <data name="Ui.ExtraCheckStart" xml:space="preserve">
+    <value>Tärisytä</value>
+  </data>
+  <data name="Ui.ExtraLightNote" xml:space="preserve">
+    <value>Toinen väri, kun painike on pohjassa</value>
+  </data>
+  <data name="Ui.ExtraFlash" xml:space="preserve">
+    <value>Vilkkuminen</value>
+  </data>
+  <data name="Ui.ExtraFlashNote" xml:space="preserve">
+    <value>0 — tasainen valo</value>
+  </data>
+  <data name="Ui.ExtraColors" xml:space="preserve">
+    <value>Valopalkin makro</value>
+  </data>
+  <data name="Ui.ExtraColorsNote" xml:space="preserve">
+    <value>Yksi painallus toistaa tallennetut värit peräkkäin</value>
+  </data>
+  <data name="Ui.ExtraMouse" xml:space="preserve">
+    <value>Muuta hiiren herkkyyttä</value>
+  </data>
+  <data name="Ui.ExtraMouseNote" xml:space="preserve">
+    <value>Painikkeilla ja sauvoilla ohjatulle osoittimelle, kun tätä painiketta pidetään</value>
+  </data>
+  <data name="Ui.ExtraEdit" xml:space="preserve">
+    <value>Muuta</value>
+  </data>
+  <data name="Ui.ModifierHint" xml:space="preserve">
+    <value>Muokkaat tavallista toimintoa. Lisää toinen valitsemalla muokkauspainike: kun sitä pidetään, toinen toiminto korvaa tavallisen.</value>
+  </data>
+  <data name="Ui.ModifierHintOn" xml:space="preserve">
+    <value>Muokkaat toimintoa, kun pidetään {0}. Poista se valitsemalla ”Oletus” ja sitten ”Tallenna”.</value>
+  </data>
+  <data name="Ui.AddColor" xml:space="preserve">
+    <value>Lisää väri</value>
+  </data>
+  <data name="HidHide" xml:space="preserve">
+    <value>HidHide</value>
+  </data>
+  <data name="HidHideConfigClient" xml:space="preserve">
+    <value>HidHiden määritysohjelma</value>
+  </data>
+  <data name="ChangeOnNewDeviceConn" xml:space="preserve">
+    <value>Muutokset tulevat voimaan, kun laite liitetään</value>
+  </data>
+  <data name="DS4BTPollRate" xml:space="preserve">
+    <value>DS4:n kyselytaajuus BT:n kautta</value>
+  </data>
+  <data name="DualSRumbleModeLegacy" xml:space="preserve">
+    <value>Vanha</value>
+  </data>
+  <data name="Accept" xml:space="preserve">
+    <value>Hyväksy</value>
+  </data>
+  <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
+    <value>Katkaise Bluetooth pysäytettäessä</value>
+  </data>
+  <data name="FlashLightbarAtHighLatency" xml:space="preserve">
+    <value>Vilkuta valopalkkia suurella viiveellä</value>
+  </data>
+  <data name="IconChoice" xml:space="preserve">
+    <value>Kuvake</value>
+  </data>
+  <data name="MinimizeToTaskbar" xml:space="preserve">
+    <value>Pienennä tehtäväpalkkiin</value>
+  </data>
+  <data name="MinimizeToTaskbarTip" xml:space="preserve">
+    <value>Pienennä tehtäväpalkkiin ilmaisinalueen sijaan</value>
+  </data>
+  <data name="OutputSlots" xml:space="preserve">
+    <value>Virtuaaliset paikat</value>
+  </data>
+  <data name="Plug" xml:space="preserve">
+    <value>Liitä</value>
+  </data>
+  <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
+    <value>Palauta oletusprofiili tuntemattomille ohjelmille</value>
+  </data>
+  <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
+    <value>Vaihda profiilia pyyhkäisemällä kosketuslevyä</value>
+  </data>
+  <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
+    <value>Poista DualGate väliaikaisesti käytöstä</value>
+  </data>
+  <data name="Unplug" xml:space="preserve">
+    <value>Irrota</value>
+  </data>
+  <data name="AppTheme" xml:space="preserve">
+    <value>Sovelluksen teema</value>
+  </data>
+  <data name="CheckEvery" xml:space="preserve">
+    <value>Tarkistusväli</value>
+  </data>
+  <data name="OscServerHeading" xml:space="preserve">
+    <value>Ulkoinen OSC-ohjaus ja valvonta</value>
+  </data>
+  <data name="EnableOscServer" xml:space="preserve">
+    <value>Ota ohjauspalvelin käyttöön</value>
+  </data>
+  <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
+    <value>Tulkitse valvontaviestit</value>
+  </data>
+  <data name="EnableOscSender" xml:space="preserve">
+    <value>Ota valvontapalvelu käyttöön</value>
+  </data>
+  <data name="ControllerSupportDS4" xml:space="preserve">
+    <value>DS4-ohjainten tuki</value>
+  </data>
+  <data name="ControllerSupportDualSense" xml:space="preserve">
+    <value>DualSense-ohjainten tuki</value>
+  </data>
+  <data name="ControllerSupportJoyCon" xml:space="preserve">
+    <value>JoyCon-ohjainten tuki</value>
+  </data>
+  <data name="ControllerSupportSwitchPro" xml:space="preserve">
+    <value>Switch Pro -ohjainten tuki</value>
+  </data>
+  <data name="Copycat" xml:space="preserve">
+    <value>Kopio-ohjain</value>
+  </data>
+  <data name="DeviceOptions" xml:space="preserve">
+    <value>Laitteen asetukset</value>
+  </data>
+  <data name="EnableVerboseLog" xml:space="preserve">
+    <value>Yksityiskohtainen loki</value>
+  </data>
+  <data name="UseCustomSteamFolder" xml:space="preserve">
+    <value>Käytä toista Steam-kansiota</value>
+  </data>
+  <data name="Utils" xml:space="preserve">
+    <value>Työkalut</value>
+  </data>
+  <data name="RunAs" xml:space="preserve">
+    <value>Suoritustapa</value>
+  </data>
+  <data name="WakeupFromSuspend" xml:space="preserve">
+    <value>Palautuminen lepotilasta</value>
+  </data>
+  <data name="ControllerSupportDS3" xml:space="preserve">
+    <value>DS3-ohjainten tuki</value>
+  </data>
+  <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
+    <value>Näytä profiilin vaihto</value>
+  </data>
+  <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
+    <value>Loki + ilmoitus</value>
+  </data>
+  <data name="Notification" xml:space="preserve">
+    <value>Ilmoitus</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Vaalea</value>
+  </data>
+  <data name="Analog" xml:space="preserve">
+    <value>Vain analoginen</value>
+  </data>
+  <data name="Buttons" xml:space="preserve">
+    <value>Vain painikkeet</value>
+  </data>
+  <data name="DS4OutputTriggersDefault" xml:space="preserve">
+    <value>Analoginen + painikkeet</value>
+  </data>
+  <data name="DeadZone" xml:space="preserve">
+    <value>Kuollut alue</value>
+  </data>
+  <data name="MaxZone" xml:space="preserve">
+    <value>Enimmäisalue</value>
+  </data>
+  <data name="AntiDeadZone" xml:space="preserve">
+    <value>Kuolleen alueen kompensointi</value>
+  </data>
+  <data name="Axial" xml:space="preserve">
+    <value>Akseleittain</value>
+  </data>
+  <data name="Controls" xml:space="preserve">
+    <value>Ohjaus</value>
+  </data>
+  <data name="Cubic" xml:space="preserve">
+    <value>Kuutiollinen</value>
+  </data>
+  <data name="DeadZoneType" xml:space="preserve">
+    <value>Kuolleen alueen muoto</value>
+  </data>
+  <data name="EaseoutCubic" xml:space="preserve">
+    <value>Hidastuva kuutiollinen</value>
+  </data>
+  <data name="EaseoutQuad" xml:space="preserve">
+    <value>Hidastuva neliöllinen</value>
+  </data>
+  <data name="EnhancedPrecision" xml:space="preserve">
+    <value>Parannettu tarkkuus</value>
+  </data>
+  <data name="FlickStick" xml:space="preserve">
+    <value>Flick Stick</value>
+  </data>
+  <data name="Linear" xml:space="preserve">
+    <value>Lineaarinen</value>
+  </data>
+  <data name="MaxOutput" xml:space="preserve">
+    <value>Suurin ulostulo</value>
+  </data>
+  <data name="OutputCurve" xml:space="preserve">
+    <value>Ulostulokäyrä</value>
+  </data>
+  <data name="OutputMode" xml:space="preserve">
+    <value>Ulostulotila</value>
+  </data>
+  <data name="Quadratic" xml:space="preserve">
+    <value>Neliöllinen</value>
+  </data>
+  <data name="Radial" xml:space="preserve">
+    <value>Säteittäinen</value>
+  </data>
+  <data name="SquareStick" xml:space="preserve">
+    <value>Neliön muotoinen sauva</value>
+  </data>
+  <data name="VerticalScale" xml:space="preserve">
+    <value>Pystysuuntainen skaala</value>
+  </data>
+  <data name="AntiSnapback" xml:space="preserve">
+    <value>Sauvan kimmahduksen esto</value>
+  </data>
+  <data name="AntiSnapbackTiming" xml:space="preserve">
+    <value>Kimmahduksen eston aika</value>
+  </data>
+  <data name="Touchpad" xml:space="preserve">
+    <value>Kosketuslevy</value>
+  </data>
+  <data name="ViGEm117MinNeeded" xml:space="preserve">
+    <value>Toimii vain ViGEmBus 1.17.333.0:lla tai uudemmalla</value>
+  </data>
+  <data name="AbsoluteMouse" xml:space="preserve">
+    <value>Absoluuttinen hiiri</value>
+  </data>
+  <data name="AbsoluteMouseOptions" xml:space="preserve">
+    <value>Absoluuttisen hiiren asetukset</value>
+  </data>
+  <data name="AntiRadius" xml:space="preserve">
+    <value>Sisäsäde</value>
+  </data>
+  <data name="BindingWin.RecordAMacro" xml:space="preserve">
+    <value>Tallenna makro</value>
+  </data>
+  <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
+    <value>Valitse muokkauspainike</value>
+  </data>
+  <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
+    <value>Sytytä Home-valo</value>
+  </data>
+  <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
+    <value>Parin gyroskoopin lähde</value>
+  </data>
+  <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
+    <value>Yhdistämistila</value>
+  </data>
+  <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
+    <value>Mute-valon tila</value>
+  </data>
+  <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
+    <value>Pelaajavalon tila</value>
+  </data>
+  <data name="DirectionalSwipe" xml:space="preserve">
+    <value>Suuntapyyhkäisyt</value>
+  </data>
+  <data name="EnableTouchpadToggle" xml:space="preserve">
+    <value>Salli kosketuslevyn kytkeminen</value>
+  </data>
+  <data name="Extra" xml:space="preserve">
+    <value>Lisät</value>
+  </data>
+  <data name="FullBtnPull" xml:space="preserve">
+    <value>Pohjaan</value>
+  </data>
+  <data name="Fuzz" xml:space="preserve">
+    <value>Kohinasuodin</value>
+  </data>
+  <data name="GyroControlsAccel" xml:space="preserve">
+    <value>Ohjaus (kiihtyvyysanturi)</value>
+  </data>
+  <data name="Heavy" xml:space="preserve">
+    <value>Voimakas</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Korkeus</value>
+  </data>
+  <data name="HipFireDelay" xml:space="preserve">
+    <value>Lonkalta ammunnan viive</value>
+  </data>
+  <data name="IdleDisconnect" xml:space="preserve">
+    <value>Katkaise käyttämättömänä</value>
+  </data>
+  <data name="LangPackControl.UseLangPack" xml:space="preserve">
+    <value>Kieli</value>
+  </data>
+  <data name="Lightbar" xml:space="preserve">
+    <value>Valopalkki</value>
+  </data>
+  <data name="LinkProfileId" xml:space="preserve">
+    <value>Yhdistä profiili ohjaimeen</value>
+  </data>
+  <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
+    <value>Absoluuttisen hiiren näyttö</value>
+  </data>
+  <data name="MainWin.EnableServer" xml:space="preserve">
+    <value>Palvelin päälle</value>
+  </data>
+  <data name="MaxTravel" xml:space="preserve">
+    <value>Pisin matka</value>
+  </data>
+  <data name="MinFactor" xml:space="preserve">
+    <value>Pienin kerroin</value>
+  </data>
+  <data name="MinTravel" xml:space="preserve">
+    <value>Lyhin matka</value>
+  </data>
+  <data name="MouseAcceleration" xml:space="preserve">
+    <value>Hiiren kiihdytys</value>
+  </data>
+  <data name="MouseJoystick" xml:space="preserve">
+    <value>Sauva hiirenä</value>
+  </data>
+  <data name="MouseSensitivity" xml:space="preserve">
+    <value>Hiiren herkkyys</value>
+  </data>
+  <data name="Multiplier" xml:space="preserve">
+    <value>Kerroin</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Muut</value>
+  </data>
+  <data name="OuterBind" xml:space="preserve">
+    <value>Ulkokehän toiminto</value>
+  </data>
+  <data name="OuterBtnDead" xml:space="preserve">
+    <value>Ulkokehän kynnys</value>
+  </data>
+  <data name="Passthru" xml:space="preserve">
+    <value>Suoraan läpi</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Portti</value>
+  </data>
+  <data name="RecordBox.AddRumble" xml:space="preserve">
+    <value>Lisää tärinä</value>
+  </data>
+  <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
+    <value>Muuta valopalkin väriä</value>
+  </data>
+  <data name="RecordBox.FifthMB" xml:space="preserve">
+    <value>Hiiren 5. painike</value>
+  </data>
+  <data name="RecordBox.FourthMB" xml:space="preserve">
+    <value>Hiiren 4. painike</value>
+  </data>
+  <data name="RecordBox.InsertWait" xml:space="preserve">
+    <value>Lisää odotus</value>
+  </data>
+  <data name="RecordBox.LoadPreset" xml:space="preserve">
+    <value>Lataa valmis</value>
+  </data>
+  <data name="RecordBox.MacroOrder" xml:space="preserve">
+    <value>Makro</value>
+  </data>
+  <data name="RecordBox.PlayOnce" xml:space="preserve">
+    <value>Toista kerran</value>
+  </data>
+  <data name="RecordBox.RecordDelays" xml:space="preserve">
+    <value>Tallenna viiveet</value>
+  </data>
+  <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
+    <value>Toista pidettäessä</value>
+  </data>
+  <data name="RecordBox.SavePreset" xml:space="preserve">
+    <value>Tallenna valmiiksi</value>
+  </data>
+  <data name="RecordBox.UseActionToRecord" xml:space="preserve">
+    <value>Käytä tallennukseen näppäimistöä/hiirtä ja ohjainta 1</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Kierto</value>
+  </data>
+  <data name="ScanCode" xml:space="preserve">
+    <value>Näppäinkoodi</value>
+  </data>
+  <data name="SelectedProfile" xml:space="preserve">
+    <value>Valittu profiili</value>
+  </data>
+  <data name="ShiftModifier" xml:space="preserve">
+    <value>Muokkauspainikkeen kanssa</value>
+  </data>
+  <data name="SnapToCenter" xml:space="preserve">
+    <value>Palaa keskelle</value>
+  </data>
+  <data name="TestHeavy" xml:space="preserve">
+    <value>Testaa voimakasta moottoria</value>
+  </data>
+  <data name="TestLight" xml:space="preserve">
+    <value>Testaa heikkoa moottoria</value>
+  </data>
+  <data name="Toggle" xml:space="preserve">
+    <value>Vaihtokytkin</value>
+  </data>
+  <data name="TwoStageMode" xml:space="preserve">
+    <value>Kaksivaiheinen liipaisin</value>
+  </data>
+  <data name="UDPServer" xml:space="preserve">
+    <value>UDP-palvelin</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Ei määritetty</value>
+  </data>
+  <data name="UseSmoothing" xml:space="preserve">
+    <value>Käytä tasoitusta</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Leveys</value>
+  </data>
+  <data name="XCenter" xml:space="preserve">
+    <value>X-keskikohta</value>
+  </data>
+  <data name="YCenter" xml:space="preserve">
+    <value>Y-keskikohta</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiivinen</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="OutputSlotMan.InputNum" xml:space="preserve">
+    <value>Syöte nro</value>
+  </data>
+  <data name="OutputSlotMan.XInputNum" xml:space="preserve">
+    <value>XInput nro</value>
+  </data>
+  <data name="PresetOptWin.OutputController" xml:space="preserve">
+    <value>Kohdeohjain</value>
+  </data>
+  <data name="Requested" xml:space="preserve">
+    <value>Pyydetty</value>
+  </data>
+  <data name="Appdata" xml:space="preserve">
+    <value>AppData</value>
+  </data>
+  <data name="ProgramFolder" xml:space="preserve">
+    <value>Ohjelman kansio</value>
+  </data>
+  <data name="Welcome.BluetoothSettings" xml:space="preserve">
+    <value>Bluetooth-asetukset</value>
+  </data>
+  <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
+    <value>Tarkista akku</value>
+  </data>
+  <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
+    <value>Katkaise Bluetooth</value>
+  </data>
+  <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
+    <value>Kaksoispainallus</value>
+  </data>
+  <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
+    <value>Pito</value>
+  </data>
+  <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
+    <value>Säilytä näppäinten tila</value>
+  </data>
+  <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
+    <value>Käynnistä ohjelma</value>
+  </data>
+  <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
+    <value>Lataa profiili</value>
+  </data>
+  <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
+    <value>Makro tallennettu</value>
+  </data>
+  <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
+    <value>Monitoimintopainike</value>
+  </data>
+  <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
+    <value>painamalla palautuspainiketta</value>
+  </data>
+  <data name="SpecialActionEdit.PressKey" xml:space="preserve">
+    <value>Paina/vaihda näppäintä</value>
+  </data>
+  <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
+    <value>vapauttamalla palautuspainike</value>
+  </data>
+  <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
+    <value>Toista pidettäessä</value>
+  </data>
+  <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
+    <value>Suorita, kun laukaisin vapautetaan</value>
+  </data>
+  <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
+    <value>-Valitse toiminto-</value>
+  </data>
+  <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
+    <value>Kalibroi gyroskooppiratti</value>
+  </data>
+  <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
+    <value>Suorita vuorotellen</value>
+  </data>
+  <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
+    <value>Yksi painallus</value>
+  </data>
+  <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
+    <value>Palauta, kun laukaisin vapautetaan</value>
+  </data>
+  <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
+    <value>Poista näppäin käytöstä</value>
+  </data>
+  <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
+    <value>valopalkilla</value>
+  </data>
+  <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
+    <value>ilmoituksella</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Oma</value>
+  </data>
+  <data name="ControllerSupportMoonlight" xml:space="preserve">
+    <value>Virtuaaliohjainten tuki</value>
+  </data>
+  <data name="AdvancedSupport" xml:space="preserve">
+    <value>Laajennettu tuki</value>
+  </data>
+  <data name="UseDs3PitchRollSim" xml:space="preserve">
+    <value>[KOKEELLINEN] Simuloi DS3-gyroskooppia</value>
+  </data>
+  <data name="StickCalibration" xml:space="preserve">
+    <value>Sauvan kalibrointi</value>
+  </data>
+  <data name="XAxisOffset" xml:space="preserve">
+    <value>X-akselin siirtymä</value>
+  </data>
+  <data name="YAxisOffset" xml:space="preserve">
+    <value>Y-akselin siirtymä</value>
+  </data>
+  <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
+    <value>Kalibroi sauva automaattisesti</value>
+  </data>
+  <data name="ProcessPriority" xml:space="preserve">
+    <value>Prosessin prioriteetti</value>
+  </data>
+  <data name="RealTimeNoAdmin" xml:space="preserve">
+    <value>Reaaliaikainen prioriteetti vaatii sovelluksen suorittamista järjestelmänvalvojana.</value>
+  </data>
+  <data name="ProfileSwitchNotification" xml:space="preserve">
+    <value>Ilmoita profiilin vaihtumisesta</value>
+  </data>
+  <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
+    <value>Kalibroi gyroskooppi</value>
+  </data>
+  <data name="CancelCurrentMacro" xml:space="preserve">
+    <value>Peruuta käynnissä oleva makro</value>
+  </data>
+  <data name="CancelCurrentMacroTooltip" xml:space="preserve">
+    <value>Pysäyttääkö tämä makro parhaillaan suoritettavan</value>
+  </data>
+  <data name="ExportSpecialActions" xml:space="preserve">
+    <value>Vie toiminnot</value>
+  </data>
+  <data name="InverseMotors" xml:space="preserve">
+    <value>Vaihda moottorien paikat</value>
+  </data>
+  <data name="Resources:CloseConfirm" xml:space="preserve">
+    <value>Kaikkien liitettyjen ohjainten yhteys katkaistaan. Jatketaanko?</value>
+  </data>
+  <data name="Resources:Confirm" xml:space="preserve">
+    <value>Vahvista...</value>
+  </data>
+  <data name="Resources:Downloading" xml:space="preserve">
+    <value>Ladataan *number*%</value>
+  </data>
+  <data name="Resources:Installing" xml:space="preserve">
+    <value>Asennetaan...</value>
+  </data>
+  <data name="Resources:Unassigned" xml:space="preserve">
+    <value>Ei määritetty</value>
+  </data>
+  <data name="Resources:FallBack" xml:space="preserve">
+    <value>Palauta</value>
+  </data>
+  <data name="Resources:ProfileCannotRestore" xml:space="preserve">
+    <value>Profiilia *Profile name* ei voi palauttaa.</value>
+  </data>
+  <data name="Resources:DeleteProfile" xml:space="preserve">
+    <value>Poistetaanko profiili?</value>
+  </data>
+  <data name="Resources:MacroScanCodeTip" xml:space="preserve">
+    <value>Käytä makrossa näppäimistön näppäinkoodeja</value>
+  </data>
+  <data name="Resources:SASteeringWheelEmulationCalibrate" xml:space="preserve">
+    <value>Rattiemuloinnin kalibrointi</value>
+  </data>
+  <data name="Resources:EnableTouchToggle" xml:space="preserve">
+    <value>Salli hiiritoiminnon kytkeminen painamalla PS + kosketuslevy.</value>
+  </data>
+  <data name="Resources:TouchpadOffTip" xml:space="preserve">
+    <value>Ota takaisin käyttöön painamalla PS + kosketuslevy</value>
+  </data>
+  <data name="Resources:TapAndHold" xml:space="preserve">
+    <value>Vedä napauttamalla ja pitämällä, yksittäiset napautukset viivästyvät hieman</value>
+  </data>
+  <data name="Resources:BestUsedRightSide" xml:space="preserve">
+    <value>Paras, kun oikeaa puolta käytetään hiirenä</value>
+  </data>
+  <data name="Resources:ActionExists" xml:space="preserve">
+    <value>Tämänniminen toiminto on jo olemassa</value>
+  </data>
+  <data name="StopText" xml:space="preserve">
+    <value>Pysäytä</value>
+  </data>
+  <data name="StartText" xml:space="preserve">
+    <value>Käynnistä</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Tallenna</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Siirrä ylös</value>
+  </data>
+  <data name="Gyro" xml:space="preserve">
+    <value>Gyroskooppi</value>
+  </data>
+  <data name="AutoProfiles" xml:space="preserve">
+    <value>Automaattiset profiilit</value>
+  </data>
+  <data name="Log" xml:space="preserve">
+    <value>Loki</value>
+  </data>
+  <data name="AddPrograms" xml:space="preserve">
+    <value>Lisää ohjelmia</value>
+  </data>
+  <data name="XInputChecker" xml:space="preserve">
+    <value>XInput-tarkistus</value>
+  </data>
+  <data name="CheckUpdateNow" xml:space="preserve">
+    <value>Tarkista päivitykset</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>Tuo</value>
+  </data>
+  <data name="Accel" xml:space="preserve">
+    <value>Kiihtyvyys</value>
+  </data>
+  <data name="Rumble" xml:space="preserve">
+    <value>Tärinä</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Poista</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Tyhjennä</value>
+  </data>
+  <data name="Trigger" xml:space="preserve">
+    <value>Laukaisin</value>
+  </data>
+  <data name="FlickThreshold" xml:space="preserve">
+    <value>Käännöksen kynnys</value>
+  </data>
+  <data name="FlickTime" xml:space="preserve">
+    <value>Käännöksen aika, s</value>
+  </data>
+  <data name="MinAngleThreshold" xml:space="preserve">
+    <value>Pienin kulma, °</value>
+  </data>
+  <data name="RealWorldCalibration" xml:space="preserve">
+    <value>Käännöksen kalibrointi</value>
+  </data>
+  <data name="NewAction" xml:space="preserve">
+    <value>Uusi toiminto</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Muokkaa</value>
+  </data>
+  <data name="PresetIntroText" xml:space="preserve">
+    <value>Valitse, mistä uusi profiili alkaa</value>
+  </data>
+  <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
+    <value>Lähetä ohjaimelle valo ja tärinä. Poista käytöstä, jos ohjain ei tue tätä</value>
+  </data>
+  <data name="EnableOutputDataToDS4" xml:space="preserve">
+    <value>Lähetä tiedot ohjaimelle</value>
+  </data>
+  <data name="RumbleMaxSecsTip" xml:space="preserve">
+    <value>0 — ei automaattista pysäytystä</value>
+  </data>
+  <data name="TouchSlide" xml:space="preserve">
+    <value>Liu'utus</value>
+  </data>
+  <data name="TouchScroll" xml:space="preserve">
+    <value>Vieritys</value>
+  </data>
+  <data name="AddDirectory" xml:space="preserve">
+    <value>Lisää kansio</value>
+  </data>
+  <data name="BrowseOtherPrograms" xml:space="preserve">
+    <value>Valitse muita ohjelmia</value>
+  </data>
+  <data name="HideUnchecked" xml:space="preserve">
+    <value>Piilota valitsemattomat</value>
+  </data>
+  <data name="WindowTitle" xml:space="preserve">
+    <value>Ikkunan otsikko</value>
+  </data>
+  <data name="NewProfile" xml:space="preserve">
+    <value>Uusi profiili</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Vie</value>
+  </data>
+  <data name="RunAtStartup" xml:space="preserve">
+    <value>Käynnistä Windowsin mukana</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>Käynnistä pienennettynä</value>
+  </data>
+  <data name="CloseMinimizes" xml:space="preserve">
+    <value>Pienennä suljettaessa</value>
+  </data>
+  <data name="ShowNotifications" xml:space="preserve">
+    <value>Näytä ilmoitukset</value>
+  </data>
+  <data name="CustomExeName" xml:space="preserve">
+    <value>Oma exe-nimi</value>
+  </data>
+  <data name="CheckUpdateStartup" xml:space="preserve">
+    <value>Tarkista päivitykset käynnistettäessä</value>
+  </data>
+  <data name="DualSRumbleModes_Tip" xml:space="preserve">
+    <value>Tarkka: lähempänä DualShock 4:ää ja Xbox 360:tä, suositeltu. Vanha: vanhalle laiteohjelmistolle</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
+    <value>Käytä myös yleistä tärinän voimakkuutta</value>
+  </data>
+  <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
+    <value>Parempi pitää poissa: yleinen voimakkuus ja DualSensen oma säätö vaikuttavat silloin yhdessä</value>
+  </data>
+  <data name="Ui.SupportXbox" xml:space="preserve">
+    <value>Xbox-ohjainten tuki</value>
+  </data>
+</root>

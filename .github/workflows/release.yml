@@ -1,0 +1,42 @@
+name: .NET Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    #this makes it not run if tests failed.
+    #needs: test
+    steps:
+    - uses: actions/checkout@v5
+      with:
+           ref: ${{ github.event.release.tag_name }}
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v5
+      with:
+        dotnet-version: |
+          8.0.x
+          10.0.x
+    - name: Set envars for versions
+      run: | 
+        TAG=${{ github.event.release.tag_name }}
+        VERSION=${TAG#v}
+        echo Version: $VERSION
+        echo "VERSION=$VERSION" >> $GITHUB_ENV
+        echo "SHORT_VERSION=${VERSION%-*}" >> $GITHUB_ENV
+      shell: bash
+    - name: Test
+      run: dotnet test .\DualGateTests\DualGateTests.csproj -p:Platform=x64
+    - name: Build
+      run: dotnet publish .\DualGate.UI\DualGate.UI.csproj -c Release -p:Platform=x64 -p:AssemblyVersion=${{ env.SHORT_VERSION }} -p:FileVersion=${{ env.SHORT_VERSION }} -p:Version=${{ env.VERSION }} -o .\publish
+    - name: Pack
+      run: Compress-Archive -Path .\publish\* -DestinationPath .\DualGate-${{ env.VERSION }}-x64.zip
+    - name: Upload
+      run: gh release upload ${{ github.event.release.tag_name }} .\DualGate-${{ env.VERSION }}-x64.zip
+      env:
+        GITHUB_TOKEN: ${{ github.TOKEN }}
